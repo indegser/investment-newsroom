@@ -1,0 +1,101 @@
+[
+  {
+    "id": "pred_20260425_b853b6c0",
+    "date": "2026-04-25",
+    "themeId": "ai_inference_infrastructure",
+    "claim": "As AI usage scales, value shifts toward cheaper inference, accelerators, networking, memory, and software that lower serving cost.",
+    "confidence": 0.75,
+    "horizon": "1-6 months",
+    "watchMetrics": [
+      "hyperscaler capex",
+      "AI inference cost per token",
+      "accelerator lead times",
+      "defense budget authorization",
+      "munitions backlog",
+      "NATO procurement announcements",
+      "data-center power contracts",
+      "electrical equipment backlog",
+      "utility interconnection queue"
+    ],
+    "status": "open",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "id": "pred_20260425_04d071ca",
+    "date": "2026-04-25",
+    "themeId": "data_center_power_cooling",
+    "claim": "AI and cloud growth are making secured power, cooling, transformers, and grid interconnection scarce strategic assets.",
+    "confidence": 0.75,
+    "horizon": "1-6 months",
+    "watchMetrics": [
+      "hyperscaler capex",
+      "AI inference cost per token",
+      "accelerator lead times",
+      "data-center power contracts",
+      "electrical equipment backlog",
+      "utility interconnection queue"
+    ],
+    "status": "open",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "id": "pred_20260425_5de426f5",
+    "date": "2026-04-25",
+    "themeId": "defense_rearmament",
+    "claim": "Geopolitical competition is increasing demand for air defense, missiles, drones, sensors, cyber, and resilient supply chains.",
+    "confidence": 0.75,
+    "horizon": "1-6 months",
+    "watchMetrics": [
+      "hyperscaler capex",
+      "AI inference cost per token",
+      "accelerator lead times",
+      "defense budget authorization",
+      "munitions backlog",
+      "NATO procurement announcements",
+      "data-center power contracts",
+      "electrical equipment backlog",
+      "utility interconnection queue"
+    ],
+    "status": "open",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "id": "pred_20260425_047a7b27",
+    "date": "2026-04-25",
+    "themeId": "macro_policy_regime",
+    "claim": "Rates, industrial policy, tariffs, and export controls can redirect capital flows and change sector leadership.",
+    "confidence": 0.75,
+    "horizon": "1-6 months",
+    "watchMetrics": [
+      "hyperscaler capex",
+      "AI inference cost per token",
+      "accelerator lead times",
+      "data-center power contracts",
+      "electrical equipment backlog",
+      "utility interconnection queue"
+    ],
+    "status": "open",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "id": "pred_20260425_1d2c5b10",
+    "date": "2026-04-25",
+    "themeId": "quantum_computing",
+    "claim": "Quantum computing remains a long-duration option; investability improves when error correction and useful logical qubits become measurable.",
+    "confidence": 0.75,
+    "horizon": "12-36 months",
+    "watchMetrics": [
+      "hyperscaler capex",
+      "AI inference cost per token",
+      "accelerator lead times",
+      "data-center power contracts",
+      "electrical equipment backlog",
+      "utility interconnection queue",
+      "logical qubit progress",
+      "error-correction milestones",
+      "government quantum funding"
+    ],
+    "status": "open",
+    "lastReviewed": "2026-04-26"
+  }
+]

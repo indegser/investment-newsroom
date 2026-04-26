@@ -1,0 +1,217 @@
+[
+  {
+    "ticker": "AIQ",
+    "name": "Global X Artificial Intelligence & Technology ETF",
+    "assetType": "ETF",
+    "category": "satellite",
+    "themes": [
+      "ai_inference_infrastructure",
+      "software_platforms"
+    ],
+    "reason": "Broader AI and technology exposure beyond pure semiconductors.",
+    "risk": "Theme-label risk; holdings may not be pure AI monetization beneficiaries.",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "ticker": "AVGO",
+    "name": "Broadcom",
+    "assetType": "Stock",
+    "category": "satellite",
+    "themes": [
+      "custom_ai_asic",
+      "networking"
+    ],
+    "reason": "Custom silicon and networking exposure as hyperscalers optimize inference cost and throughput.",
+    "risk": "Customer concentration and execution risk around custom accelerator programs.",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "ticker": "ETN",
+    "name": "Eaton",
+    "assetType": "Stock",
+    "category": "satellite",
+    "themes": [
+      "electrification",
+      "grid_infrastructure"
+    ],
+    "reason": "Electrical equipment exposure to grid upgrades, data centers, industrial electrification, and resilience spending.",
+    "risk": "Industrial cycle sensitivity and margin risk if order growth normalizes.",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "ticker": "GOOGL",
+    "name": "Alphabet",
+    "assetType": "Stock",
+    "category": "core",
+    "themes": [
+      "quantum_computing",
+      "ai_inference_infrastructure"
+    ],
+    "reason": "Large-scale AI platform, cloud, custom silicon, and quantum research exposure.",
+    "risk": "Regulatory pressure and cloud/AI capex monetization risk.",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "ticker": "GRID",
+    "name": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF",
+    "assetType": "ETF",
+    "category": "satellite",
+    "themes": [
+      "data_center_power_cooling",
+      "grid_infrastructure"
+    ],
+    "reason": "ETF exposure to grid modernization, electrical equipment, and power infrastructure.",
+    "risk": "Not a pure data-center ETF; broader electrification holdings can dilute the theme.",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "ticker": "IBM",
+    "name": "IBM",
+    "assetType": "Stock",
+    "category": "satellite",
+    "themes": [
+      "quantum_computing"
+    ],
+    "reason": "Large-cap quantum platform and roadmap exposure with enterprise cash-flow support.",
+    "risk": "Quantum remains a small part of total revenue and may not affect valuation quickly.",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "ticker": "IONQ",
+    "name": "IonQ",
+    "assetType": "Stock",
+    "category": "speculative",
+    "themes": [
+      "quantum_computing"
+    ],
+    "reason": "Pure-play quantum hardware exposure.",
+    "risk": "High valuation volatility, dilution risk, and uncertain commercial timelines.",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "ticker": "ITA",
+    "name": "iShares U.S. Aerospace & Defense ETF",
+    "assetType": "ETF",
+    "category": "satellite",
+    "themes": [
+      "defense_rearmament"
+    ],
+    "reason": "Broad US aerospace and defense exposure for rearmament and procurement themes.",
+    "risk": "Prime-contractor concentration and US budget timing risk.",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "ticker": "LMT",
+    "name": "Lockheed Martin",
+    "assetType": "Stock",
+    "category": "satellite",
+    "themes": [
+      "defense_rearmament",
+      "missile_defense"
+    ],
+    "reason": "Prime defense exposure to missile defense, aircraft, space, and allied rearmament spending.",
+    "risk": "Budget timing, program execution, and political procurement risk.",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "ticker": "NVDA",
+    "name": "NVIDIA",
+    "assetType": "Stock",
+    "category": "core",
+    "themes": [
+      "ai_inference_infrastructure",
+      "semiconductors"
+    ],
+    "reason": "Central supplier of accelerated compute, networking, and software stack for AI training and inference.",
+    "risk": "Expectations are high; hyperscaler capex slowdown or ASIC substitution could pressure growth.",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "ticker": "QTUM",
+    "name": "Defiance Quantum ETF",
+    "assetType": "ETF",
+    "category": "speculative",
+    "themes": [
+      "quantum_computing"
+    ],
+    "reason": "Diversified quantum and enabling-technology exposure for a long-duration optionality theme.",
+    "risk": "Commercial timelines remain uncertain; many constituents have indirect quantum exposure.",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "ticker": "RTX",
+    "name": "RTX",
+    "assetType": "Stock",
+    "category": "satellite",
+    "themes": [
+      "defense_rearmament",
+      "missile_defense"
+    ],
+    "reason": "Missile defense, sensors, engines, and aerospace-defense exposure.",
+    "risk": "Program execution, engine quality issues, and budget timing.",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "ticker": "SMH",
+    "name": "VanEck Semiconductor ETF",
+    "assetType": "ETF",
+    "category": "core",
+    "themes": [
+      "ai_inference_infrastructure",
+      "semiconductors"
+    ],
+    "reason": "Broad semiconductor exposure tied to AI compute, inference, HBM, foundry, and equipment demand.",
+    "risk": "High valuation sensitivity, semiconductor cycle risk, export-control shocks.",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "ticker": "SOXX",
+    "name": "iShares Semiconductor ETF",
+    "assetType": "ETF",
+    "category": "core",
+    "themes": [
+      "ai_inference_infrastructure",
+      "semiconductors"
+    ],
+    "reason": "Diversified semiconductor exposure across US-listed chip designers, equipment, and related suppliers.",
+    "risk": "Semiconductor cycle and valuation risk.",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "ticker": "VGT",
+    "name": "Vanguard Information Technology ETF",
+    "assetType": "ETF",
+    "category": "core",
+    "themes": [
+      "software_platforms",
+      "ai_productivity"
+    ],
+    "reason": "Low-cost broad US information-technology exposure for platform and software monetization themes.",
+    "risk": "Mega-cap concentration and sensitivity to rate-driven multiple compression.",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "ticker": "VRT",
+    "name": "Vertiv",
+    "assetType": "Stock",
+    "category": "satellite",
+    "themes": [
+      "data_center_power_cooling"
+    ],
+    "reason": "Power and thermal infrastructure supplier for high-density data centers.",
+    "risk": "Backlog quality, supply constraints, and valuation risk if data-center buildout expectations cool.",
+    "lastReviewed": "2026-04-26"
+  },
+  {
+    "ticker": "XAR",
+    "name": "SPDR S&P Aerospace & Defense ETF",
+    "assetType": "ETF",
+    "category": "satellite",
+    "themes": [
+      "defense_rearmament"
+    ],
+    "reason": "More diversified aerospace and defense exposure than many market-cap weighted alternatives.",
+    "risk": "Smaller constituents can add volatility and program-specific risk.",
+    "lastReviewed": "2026-04-26"
+  }
+]

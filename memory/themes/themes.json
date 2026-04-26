@@ -1,0 +1,238 @@
+[
+  {
+    "id": "ai_inference_infrastructure",
+    "name": "AI 추론 인프라",
+    "status": "active",
+    "conviction": "strong",
+    "horizon": "structural",
+    "keyClaim": "AI 사용량이 늘수록 가치는 학습 모델 자체보다 저렴한 추론, 가속기, 네트워킹, 메모리, 서빙 비용을 낮추는 소프트웨어로 이동한다.",
+    "relatedDomains": [
+      "technology",
+      "ai",
+      "semiconductors",
+      "energy"
+    ],
+    "supportingNewsIds": [
+      "6660bed5",
+      "ede05521",
+      "9abd16a4",
+      "7a012948",
+      "5fb05e79",
+      "1406509e",
+      "3f0fbbbe",
+      "c9282cd3"
+    ],
+    "relatedEtfs": [
+      "SMH",
+      "SOXX",
+      "VGT",
+      "AIQ"
+    ],
+    "relatedStocks": [
+      "NVDA",
+      "AVGO",
+      "AMD",
+      "TSM",
+      "ASML",
+      "MU",
+      "MRVL"
+    ],
+    "risks": [
+      "하이퍼스케일러 CAPEX 둔화",
+      "커스텀 ASIC이 마진을 압박",
+      "강한 성장이 이미 밸류에이션에 반영"
+    ],
+    "followUpMetrics": [
+      "hyperscaler capex",
+      "AI inference cost per token",
+      "accelerator lead times",
+      "HBM supply",
+      "foundry utilization",
+      "advanced packaging capacity"
+    ],
+    "lastUpdated": "2026-04-26"
+  },
+  {
+    "id": "data_center_power_cooling",
+    "name": "데이터센터 전력/냉각 병목",
+    "status": "active",
+    "conviction": "strong",
+    "horizon": "structural",
+    "keyClaim": "AI와 클라우드 성장은 확보된 전력, 냉각, 변압기, 전력망 접속을 희소한 전략 자산으로 만들고 있다.",
+    "relatedDomains": [
+      "technology",
+      "ai",
+      "semiconductors",
+      "energy",
+      "macro",
+      "defense",
+      "geopolitics"
+    ],
+    "supportingNewsIds": [
+      "6660bed5",
+      "ede05521",
+      "40f7cf88",
+      "562f8398",
+      "673673ed",
+      "14e7a0c7",
+      "813b948b",
+      "5fb01409"
+    ],
+    "relatedEtfs": [
+      "VGT",
+      "SMH",
+      "GRID"
+    ],
+    "relatedStocks": [
+      "VRT",
+      "ETN",
+      "PWR",
+      "CEG",
+      "NEE"
+    ],
+    "risks": [
+      "인허가 지연",
+      "프로젝트 취소",
+      "장비 수주잔고 정상화"
+    ],
+    "followUpMetrics": [
+      "data-center power contracts",
+      "electrical equipment backlog",
+      "utility interconnection queue"
+    ],
+    "lastUpdated": "2026-04-26"
+  },
+  {
+    "id": "defense_rearmament",
+    "name": "재무장과 분산형 전쟁",
+    "status": "active",
+    "conviction": "strong",
+    "horizon": "structural",
+    "keyClaim": "지정학 경쟁은 방공, 미사일, 드론, 센서, 사이버, 회복력 있는 방산 공급망 수요를 키우고 있다.",
+    "relatedDomains": [
+      "defense",
+      "geopolitics"
+    ],
+    "supportingNewsIds": [
+      "f7ede032",
+      "7b45e619",
+      "d89cc8ec",
+      "14e7a0c7",
+      "269454bb",
+      "a0b1d88f",
+      "d02ba4eb",
+      "3a4ce0b3",
+      "5fb01409",
+      "63e3d6a0",
+      "de141f14",
+      "a7c7579c"
+    ],
+    "relatedEtfs": [
+      "ITA",
+      "XAR",
+      "PPA"
+    ],
+    "relatedStocks": [
+      "LMT",
+      "RTX",
+      "NOC",
+      "GD",
+      "LHX"
+    ],
+    "risks": [
+      "예산 집행 지연",
+      "휴전/평화 협상으로 긴급성 약화",
+      "개별 프로그램 실행 실패"
+    ],
+    "followUpMetrics": [
+      "defense budget authorization",
+      "munitions backlog",
+      "NATO procurement announcements"
+    ],
+    "lastUpdated": "2026-04-26"
+  },
+  {
+    "id": "macro_policy_regime",
+    "name": "거시/정책 레짐 변화",
+    "status": "active",
+    "conviction": "strong",
+    "horizon": "cyclical",
+    "keyClaim": "금리, 산업정책, 관세, 수출통제는 자금 흐름을 바꾸고 시장 주도 섹터를 바꿀 수 있다.",
+    "relatedDomains": [
+      "macro",
+      "policy",
+      "technology",
+      "ai",
+      "semiconductors",
+      "energy"
+    ],
+    "supportingNewsIds": [
+      "9ddfb173",
+      "5369f336",
+      "f2c1db7f"
+    ],
+    "relatedEtfs": [
+      "XLI",
+      "XLF",
+      "IWM",
+      "TLT"
+    ],
+    "relatedStocks": [
+      "JPM",
+      "CAT",
+      "DE",
+      "HON"
+    ],
+    "risks": [
+      "정책 방향 전환",
+      "시장 과잉 반응",
+      "거시 데이터가 정책 서사를 반박"
+    ],
+    "followUpMetrics": [
+      "policy rate path",
+      "inflation trend",
+      "tariff implementation",
+      "earnings revisions by sector"
+    ],
+    "lastUpdated": "2026-04-26"
+  },
+  {
+    "id": "quantum_computing",
+    "name": "양자컴퓨팅 장기 옵션",
+    "status": "active",
+    "conviction": "strong",
+    "horizon": "structural",
+    "keyClaim": "양자컴퓨팅은 아직 장기 옵션 성격이 강하며, 오류정정과 유용한 논리 큐비트가 측정 가능해질 때 투자 가능성이 높아진다.",
+    "relatedDomains": [
+      "quantum",
+      "technology"
+    ],
+    "supportingNewsIds": [
+      "67d9967c",
+      "4887a05c",
+      "6e39d323"
+    ],
+    "relatedEtfs": [
+      "QTUM"
+    ],
+    "relatedStocks": [
+      "IBM",
+      "GOOGL",
+      "MSFT",
+      "IONQ",
+      "RGTI",
+      "QBTS"
+    ],
+    "risks": [
+      "상업적 활용 시점이 멀 수 있음",
+      "순수 양자 기업의 희석 리스크",
+      "벤치마크가 경제적 효용을 증명하지 못할 수 있음"
+    ],
+    "followUpMetrics": [
+      "logical qubit progress",
+      "error-correction milestones",
+      "government quantum funding"
+    ],
+    "lastUpdated": "2026-04-26"
+  }
+]

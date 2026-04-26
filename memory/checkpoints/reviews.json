@@ -1,0 +1,491 @@
+[
+  {
+    "id": "rev_20260425_chk_2bfe5f96",
+    "taskId": "chk_2bfe5f96",
+    "themeId": "quantum_computing",
+    "metric": "error-correction milestones",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "오류정정 이정표와 연결되는 뉴스가 여러 건 확인되어 양자컴퓨팅 장기 옵션 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "df85d031",
+      "657a4b3a",
+      "67d9967c",
+      "1a819021",
+      "2686123d"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_2bfe5f96.md"
+  },
+  {
+    "id": "rev_20260425_chk_3dd76a11",
+    "taskId": "chk_3dd76a11",
+    "themeId": "ai_inference_infrastructure",
+    "metric": "foundry utilization",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "파운드리 가동률와 연결되는 뉴스가 여러 건 확인되어 AI 추론 인프라 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "615117e3",
+      "f84d30c0",
+      "d6375c06",
+      "cfcf8d02",
+      "920aa618"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_3dd76a11.md"
+  },
+  {
+    "id": "rev_20260425_chk_3ecc29ea",
+    "taskId": "chk_3ecc29ea",
+    "themeId": "macro_policy_regime",
+    "metric": "policy rate path",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "정책금리 경로와 연결되는 뉴스가 여러 건 확인되어 거시/정책 레짐 변화 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "920aa618",
+      "24e03193",
+      "9574d35e",
+      "d02ba4eb",
+      "3a4ce0b3"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_3ecc29ea.md"
+  },
+  {
+    "id": "rev_20260425_chk_463ee47f",
+    "taskId": "chk_463ee47f",
+    "themeId": "ai_inference_infrastructure",
+    "metric": "hyperscaler capex",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "하이퍼스케일러 CAPEX와 연결되는 뉴스가 여러 건 확인되어 AI 추론 인프라 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "615117e3",
+      "f84d30c0",
+      "d6375c06",
+      "cfcf8d02",
+      "920aa618"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_463ee47f.md"
+  },
+  {
+    "id": "rev_20260425_chk_464e2769",
+    "taskId": "chk_464e2769",
+    "themeId": "defense_rearmament",
+    "metric": "tariff implementation",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "관세 집행와 연결되는 뉴스가 여러 건 확인되어 재무장과 분산형 전쟁 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "857ad9ff",
+      "3723e31a",
+      "269454bb",
+      "7b45e619",
+      "d89cc8ec"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_464e2769.md"
+  },
+  {
+    "id": "rev_20260425_chk_46968ea3",
+    "taskId": "chk_46968ea3",
+    "themeId": "macro_policy_regime",
+    "metric": "earnings revisions by sector",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "섹터별 이익 추정치와 연결되는 뉴스가 여러 건 확인되어 거시/정책 레짐 변화 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "dc19bf5f",
+      "c490df46",
+      "6f677d49",
+      "f2c1db7f",
+      "b1cfcb75"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_46968ea3.md"
+  },
+  {
+    "id": "rev_20260425_chk_471c1016",
+    "taskId": "chk_471c1016",
+    "themeId": "ai_inference_infrastructure",
+    "metric": "HBM supply",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "HBM 공급와 연결되는 뉴스가 여러 건 확인되어 AI 추론 인프라 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "615117e3",
+      "f84d30c0",
+      "d6375c06",
+      "cfcf8d02",
+      "920aa618"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_471c1016.md"
+  },
+  {
+    "id": "rev_20260425_chk_4749fd26",
+    "taskId": "chk_4749fd26",
+    "themeId": "macro_policy_regime",
+    "metric": "hyperscaler capex",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "하이퍼스케일러 CAPEX와 연결되는 뉴스가 여러 건 확인되어 거시/정책 레짐 변화 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "dc19bf5f",
+      "c490df46",
+      "6f677d49",
+      "f2c1db7f",
+      "b1cfcb75"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_4749fd26.md"
+  },
+  {
+    "id": "rev_20260425_chk_576dfe07",
+    "taskId": "chk_576dfe07",
+    "themeId": "data_center_power_cooling",
+    "metric": "accelerator lead times",
+    "date": "2026-04-25",
+    "verdict": "neutral",
+    "summary": "AI 가속기 리드타임와 연결되는 뉴스는 확인됐지만 방향성을 강하게 바꿀 정도는 아니다.",
+    "evidenceNewsIds": [
+      "377a710a",
+      "64b2bbae"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_576dfe07.md"
+  },
+  {
+    "id": "rev_20260425_chk_5c290601",
+    "taskId": "chk_5c290601",
+    "themeId": "quantum_computing",
+    "metric": "accelerator lead times",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "AI 가속기 리드타임와 연결되는 뉴스가 여러 건 확인되어 양자컴퓨팅 장기 옵션 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "377a710a",
+      "df85d031",
+      "657a4b3a",
+      "67d9967c",
+      "1a819021"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_5c290601.md"
+  },
+  {
+    "id": "rev_20260425_chk_62ae60a5",
+    "taskId": "chk_62ae60a5",
+    "themeId": "quantum_computing",
+    "metric": "logical qubit progress",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "논리 큐비트 진전와 연결되는 뉴스가 여러 건 확인되어 양자컴퓨팅 장기 옵션 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "df85d031",
+      "657a4b3a",
+      "67d9967c",
+      "1a819021",
+      "2686123d"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_62ae60a5.md"
+  },
+  {
+    "id": "rev_20260425_chk_63f1d3dc",
+    "taskId": "chk_63f1d3dc",
+    "themeId": "defense_rearmament",
+    "metric": "policy rate path",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "정책금리 경로와 연결되는 뉴스가 여러 건 확인되어 재무장과 분산형 전쟁 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "920aa618",
+      "24e03193",
+      "9574d35e",
+      "857ad9ff",
+      "3723e31a"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_63f1d3dc.md"
+  },
+  {
+    "id": "rev_20260425_chk_69cab109",
+    "taskId": "chk_69cab109",
+    "themeId": "data_center_power_cooling",
+    "metric": "hyperscaler capex",
+    "date": "2026-04-25",
+    "verdict": "insufficient_data",
+    "summary": "하이퍼스케일러 CAPEX를 확인했지만 오늘 수집된 뉴스에서는 직접 판정할 증거가 부족하다.",
+    "evidenceNewsIds": [],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_69cab109.md"
+  },
+  {
+    "id": "rev_20260425_chk_8e93b2d2",
+    "taskId": "chk_8e93b2d2",
+    "themeId": "data_center_power_cooling",
+    "metric": "AI inference cost per token",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "AI 토큰당 추론 비용와 연결되는 뉴스가 여러 건 확인되어 데이터센터 전력/냉각 병목 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "615117e3",
+      "920aa618",
+      "24e03193",
+      "4c4a0619",
+      "6660bed5"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_8e93b2d2.md"
+  },
+  {
+    "id": "rev_20260425_chk_90f514cf",
+    "taskId": "chk_90f514cf",
+    "themeId": "quantum_computing",
+    "metric": "hyperscaler capex",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "하이퍼스케일러 CAPEX와 연결되는 뉴스가 여러 건 확인되어 양자컴퓨팅 장기 옵션 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "df85d031",
+      "657a4b3a",
+      "67d9967c",
+      "1a819021",
+      "2686123d"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_90f514cf.md"
+  },
+  {
+    "id": "rev_20260425_chk_958ff58f",
+    "taskId": "chk_958ff58f",
+    "themeId": "defense_rearmament",
+    "metric": "NATO procurement announcements",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "NATO 조달 발표와 연결되는 뉴스가 여러 건 확인되어 재무장과 분산형 전쟁 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "857ad9ff",
+      "3723e31a",
+      "269454bb",
+      "7b45e619",
+      "d89cc8ec"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_958ff58f.md"
+  },
+  {
+    "id": "rev_20260425_chk_9b0e8ac8",
+    "taskId": "chk_9b0e8ac8",
+    "themeId": "ai_inference_infrastructure",
+    "metric": "AI inference cost per token",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "AI 토큰당 추론 비용와 연결되는 뉴스가 여러 건 확인되어 AI 추론 인프라 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "615117e3",
+      "f84d30c0",
+      "d6375c06",
+      "cfcf8d02",
+      "920aa618"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_9b0e8ac8.md"
+  },
+  {
+    "id": "rev_20260425_chk_9bcf4f23",
+    "taskId": "chk_9bcf4f23",
+    "themeId": "defense_rearmament",
+    "metric": "defense budget authorization",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "국방예산 승인와 연결되는 뉴스가 여러 건 확인되어 재무장과 분산형 전쟁 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "857ad9ff",
+      "3723e31a",
+      "269454bb",
+      "7b45e619",
+      "d89cc8ec"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_9bcf4f23.md"
+  },
+  {
+    "id": "rev_20260425_chk_9c4c3eaf",
+    "taskId": "chk_9c4c3eaf",
+    "themeId": "macro_policy_regime",
+    "metric": "AI inference cost per token",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "AI 토큰당 추론 비용와 연결되는 뉴스가 여러 건 확인되어 거시/정책 레짐 변화 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "615117e3",
+      "920aa618",
+      "24e03193",
+      "4c4a0619",
+      "6660bed5"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_9c4c3eaf.md"
+  },
+  {
+    "id": "rev_20260425_chk_b8aaf8a2",
+    "taskId": "chk_b8aaf8a2",
+    "themeId": "defense_rearmament",
+    "metric": "inflation trend",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "인플레이션 추세와 연결되는 뉴스가 여러 건 확인되어 재무장과 분산형 전쟁 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "857ad9ff",
+      "3723e31a",
+      "269454bb",
+      "7b45e619",
+      "d89cc8ec"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_b8aaf8a2.md"
+  },
+  {
+    "id": "rev_20260425_chk_c8e633f4",
+    "taskId": "chk_c8e633f4",
+    "themeId": "defense_rearmament",
+    "metric": "munitions backlog",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "탄약/미사일 수주잔고와 연결되는 뉴스가 여러 건 확인되어 재무장과 분산형 전쟁 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "857ad9ff",
+      "3723e31a",
+      "269454bb",
+      "7b45e619",
+      "d89cc8ec"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_c8e633f4.md"
+  },
+  {
+    "id": "rev_20260425_chk_d5a30173",
+    "taskId": "chk_d5a30173",
+    "themeId": "quantum_computing",
+    "metric": "government quantum funding",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "정부 양자컴퓨팅 예산와 연결되는 뉴스가 여러 건 확인되어 양자컴퓨팅 장기 옵션 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "df85d031",
+      "657a4b3a",
+      "67d9967c",
+      "1a819021",
+      "2686123d"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_d5a30173.md"
+  },
+  {
+    "id": "rev_20260425_chk_e3409718",
+    "taskId": "chk_e3409718",
+    "themeId": "quantum_computing",
+    "metric": "AI inference cost per token",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "AI 토큰당 추론 비용와 연결되는 뉴스가 여러 건 확인되어 양자컴퓨팅 장기 옵션 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "615117e3",
+      "920aa618",
+      "24e03193",
+      "4c4a0619",
+      "6660bed5"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_e3409718.md"
+  },
+  {
+    "id": "rev_20260425_chk_e61f264e",
+    "taskId": "chk_e61f264e",
+    "themeId": "data_center_power_cooling",
+    "metric": "data-center power contracts",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "데이터센터 전력 계약와 연결되는 뉴스가 여러 건 확인되어 데이터센터 전력/냉각 병목 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "615117e3",
+      "f84d30c0",
+      "d6375c06",
+      "24e03193",
+      "6660bed5"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_e61f264e.md"
+  },
+  {
+    "id": "rev_20260425_chk_e7286bbb",
+    "taskId": "chk_e7286bbb",
+    "themeId": "ai_inference_infrastructure",
+    "metric": "advanced packaging capacity",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "첨단 패키징 용량와 연결되는 뉴스가 여러 건 확인되어 AI 추론 인프라 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "615117e3",
+      "f84d30c0",
+      "d6375c06",
+      "cfcf8d02",
+      "920aa618"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_e7286bbb.md"
+  },
+  {
+    "id": "rev_20260425_chk_ee261cc7",
+    "taskId": "chk_ee261cc7",
+    "themeId": "data_center_power_cooling",
+    "metric": "utility interconnection queue",
+    "date": "2026-04-25",
+    "verdict": "insufficient_data",
+    "summary": "전력망 접속 대기열를 확인했지만 오늘 수집된 뉴스에서는 직접 판정할 증거가 부족하다.",
+    "evidenceNewsIds": [],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_ee261cc7.md"
+  },
+  {
+    "id": "rev_20260425_chk_f146a8d4",
+    "taskId": "chk_f146a8d4",
+    "themeId": "macro_policy_regime",
+    "metric": "inflation trend",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "인플레이션 추세와 연결되는 뉴스가 여러 건 확인되어 거시/정책 레짐 변화 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "dc19bf5f",
+      "c490df46",
+      "6f677d49",
+      "f2c1db7f",
+      "b1cfcb75"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_f146a8d4.md"
+  },
+  {
+    "id": "rev_20260425_chk_f3fd8451",
+    "taskId": "chk_f3fd8451",
+    "themeId": "ai_inference_infrastructure",
+    "metric": "accelerator lead times",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "AI 가속기 리드타임와 연결되는 뉴스가 여러 건 확인되어 AI 추론 인프라 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "615117e3",
+      "f84d30c0",
+      "d6375c06",
+      "cfcf8d02",
+      "920aa618"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_f3fd8451.md"
+  },
+  {
+    "id": "rev_20260425_chk_fa785403",
+    "taskId": "chk_fa785403",
+    "themeId": "data_center_power_cooling",
+    "metric": "electrical equipment backlog",
+    "date": "2026-04-25",
+    "verdict": "insufficient_data",
+    "summary": "전력 장비 수주잔고를 확인했지만 오늘 수집된 뉴스에서는 직접 판정할 증거가 부족하다.",
+    "evidenceNewsIds": [],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_fa785403.md"
+  },
+  {
+    "id": "rev_20260425_chk_fc5d6a1b",
+    "taskId": "chk_fc5d6a1b",
+    "themeId": "macro_policy_regime",
+    "metric": "tariff implementation",
+    "date": "2026-04-25",
+    "verdict": "reinforcing",
+    "summary": "관세 집행와 연결되는 뉴스가 여러 건 확인되어 거시/정책 레짐 변화 테마를 강화하는 증거로 기록한다.",
+    "evidenceNewsIds": [
+      "dc19bf5f",
+      "c490df46",
+      "6f677d49",
+      "f2c1db7f",
+      "b1cfcb75"
+    ],
+    "resultPath": "/Users/indegser/Github/investement/memory/checkpoint_reviews/2026-04-25/chk_fc5d6a1b.md"
+  }
+]
