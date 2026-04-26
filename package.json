@@ -1,0 +1,14 @@
+{
+  "name": "investment-newsroom",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Codex-orchestrated investment newsroom and editorial image generation system.",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "validate:agents": "$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 scripts/validate_agent_toml.py .codex/config.toml .codex/agents/*.toml",
+    "image": "npm run build && node dist/cli.js image",
+    "newsroom": "npm run build && node dist/cli.js newsroom"
+  },
+  "devDependencies": {}
+}
