@@ -1,0 +1,40 @@
+topics:
+  - id: ai_infrastructure
+    name: AI infrastructure
+    description: AI inference, data centers, accelerators, memory, power, networking, and cloud capacity.
+    keywords:
+      - AI inference
+      - GPU
+      - HBM
+      - data center
+      - power grid
+      - accelerator
+    sources:
+      - id: nvidia_blog
+        name: NVIDIA Blog
+        type: rss
+        url: https://feeds.feedburner.com/nvidiablog
+      - id: semianalysis
+        name: SemiAnalysis
+        type: substack
+        url: https://www.semianalysis.com/feed
+
+  - id: defense_autonomy
+    name: Defense autonomy
+    description: Drones, missiles, autonomy, electronic warfare, defense procurement, and distributed warfare.
+    keywords:
+      - drone
+      - missile
+      - autonomy
+      - electronic warfare
+      - defense procurement
+    sources:
+      - id: defense_news
+        name: Defense News
+        type: rss
+        url: https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml
+
+settings:
+  maxItemsPerSource: 12
+  minRelevanceScore: 7
+  digestLimit: 8
