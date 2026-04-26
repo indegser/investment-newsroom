@@ -1,0 +1,1599 @@
+{
+  "runId": "daily_2026-04-25T04-08-41-642Z",
+  "mode": "daily",
+  "createdAt": "2026-04-25T04:08:41.642Z",
+  "news": [
+    {
+      "id": "857ad9ff",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "Ukraine to field 25,000 ground robots in push to replace soldiers for frontline logistics",
+      "url": "https://www.defensenews.com/unmanned/2026/04/24/ukraine-to-field-25000-ground-robots-in-push-to-replace-soldiers-for-frontline-logistics/",
+      "publishedAt": "Fri, 24 Apr 2026 18:19:15 +0000",
+      "summary": "Ground robots ran more than 9,000 frontline missions in March, triple November's count, and captured their first Russian position last summer.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "ai",
+        "robot"
+      ]
+    },
+    {
+      "id": "3723e31a",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "US Air Force aims to double F-15EX Eagle fleet",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/04/24/us-air-force-aims-to-double-f-15ex-eagle-fleet/",
+      "publishedAt": "Fri, 24 Apr 2026 18:04:20 +0000",
+      "summary": "The U.S. Air Force plans to boost the number of F-15EX Eagle II aircraft in its inventory to 267.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "id": "269454bb",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "Why the US Marine Corps wants a new anti-tank loitering munition",
+      "url": "https://www.defensenews.com/news/your-military/2026/04/24/why-the-us-marine-corps-wants-a-new-anti-tank-loitering-munition/",
+      "publishedAt": "Fri, 24 Apr 2026 16:33:26 +0000",
+      "summary": "The service wants the kamikaze drone to have a range of at least around 15 miles and be light enough to be carried by two dismounted Marines.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "drone"
+      ]
+    },
+    {
+      "id": "7b45e619",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "The US military wants a fleet of missile-killing laser drones",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/04/24/the-us-military-wants-a-fleet-of-missile-killing-laser-drones/",
+      "publishedAt": "Fri, 24 Apr 2026 16:00:27 +0000",
+      "summary": "The U.S. military is once again pursuing flying directed energy weapons to counter threats to American airspace.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "ai",
+        "missile",
+        "drone",
+        "energy"
+      ]
+    },
+    {
+      "id": "d89cc8ec",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "Italy forgoes $14 billion deficit spending on defense amid wobbling economy",
+      "url": "https://www.defensenews.com/global/europe/2026/04/24/italy-forgoes-14-billion-deficit-spending-on-defense-amid-wobbling-economy/",
+      "publishedAt": "Fri, 24 Apr 2026 15:16:48 +0000",
+      "summary": "“Today we have other priorities. I have the priority of energy costs and the priority of responding to the needs of citizens,\" said the prime minister.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "ai",
+        "defense",
+        "energy"
+      ]
+    },
+    {
+      "id": "77f89122",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "Three’s company: Trio of US carriers operating in Middle East for first time in decades",
+      "url": "https://www.defensenews.com/news/your-military/2026/04/24/threes-company-trio-of-us-carriers-operating-in-middle-east-for-first-time-in-decades/",
+      "publishedAt": "Fri, 24 Apr 2026 14:47:39 +0000",
+      "summary": "Three U.S. aircraft carriers are operating in Central Command's area of responsibility for the first time since 2003.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "id": "a0b1d88f",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "ArianeGroup studying ballistic-missile production in Germany: Les Echos",
+      "url": "https://www.defensenews.com/global/europe/2026/04/24/arianegroup-studying-ballistic-missile-production-in-germany-les-echos/",
+      "publishedAt": "Fri, 24 Apr 2026 13:10:39 +0000",
+      "summary": "“Everyone in Europe is convinced that we need options for conventional ballistic missile for deep strike given the expansion of conflicts,” Bruneau said.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "ai",
+        "missile"
+      ]
+    },
+    {
+      "id": "aa19a92b",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "NATO eyes Swedish-Canadian jet for AWACS role in shift away from Boeing",
+      "url": "https://www.defensenews.com/global/europe/2026/04/24/nato-eyes-swedish-canadian-jet-for-awacs-role-in-shift-away-from-boeing/",
+      "publishedAt": "Fri, 24 Apr 2026 10:26:42 +0000",
+      "summary": "The political momentum behind the GlobalEye had been building for a while.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "d02ba4eb",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "Australia awards contracts for counter-drone tech based on lasers, interceptors",
+      "url": "https://www.defensenews.com/global/asia-pacific/2026/04/24/australia-awards-contracts-for-counter-drone-tech-based-on-lasers-interceptors/",
+      "publishedAt": "Fri, 24 Apr 2026 09:59:41 +0000",
+      "summary": "Both products will eventually integrate into a command-and-control system developed under the Army’s umbrella Land 156 counter-unmanned aerial system push.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "drone",
+        "rate"
+      ]
+    },
+    {
+      "id": "af4c9bcd",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "US Navy is reviewing cost of future Ford-class carriers to ensure they ‘make sense’",
+      "url": "https://www.defensenews.com/news/your-navy/2026/04/23/us-navy-is-reviewing-cost-of-future-ford-class-carriers-to-ensure-they-make-sense/",
+      "publishedAt": "Thu, 23 Apr 2026 19:01:05 +0000",
+      "summary": "The service is looking at how superior Ford-class carriers are to Nimitz-class carriers, said the recently ousted Navy Secretary John Phelan.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "id": "f7ede032",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "In first, Ukrainian unmanned vessel launches interceptor to knock out Shahed drone",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/04/23/in-first-ukrainian-unmanned-vessel-launches-interceptor-to-knock-out-shahed-drone/",
+      "publishedAt": "Thu, 23 Apr 2026 18:17:26 +0000",
+      "summary": "Ukraine unleashed a powerful new defense against Shahed drones that could blunt Russia's ability to force concessions in future negotiations.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "ai",
+        "power",
+        "defense",
+        "drone"
+      ]
+    },
+    {
+      "id": "3a4ce0b3",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "US Marine Corps, Navy join forces to combat insufficient amphibious fleet size",
+      "url": "https://www.defensenews.com/news/your-military/2026/04/23/us-marine-corps-navy-join-forces-to-combat-insufficient-amphibious-fleet-size/",
+      "publishedAt": "Thu, 23 Apr 2026 15:27:18 +0000",
+      "summary": "The two services will work together to boost the country's amphibious fleet size and availability after the readiness rate of its ships dropped in 2025.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "ai",
+        "rate"
+      ]
+    },
+    {
+      "id": "284aaf78",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Federal Reserve Board announces approval of application by OceanFirst Financial Corp.",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260424a.htm",
+      "publishedAt": "Fri, 24 Apr 2026 20:00:00 GMT",
+      "summary": "Federal Reserve Board announces approval of application by OceanFirst Financial Corp.",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "2ce93c41",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Federal Reserve Board announces approval of application by Banco de Credito del Peru",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260424b.htm",
+      "publishedAt": "Fri, 24 Apr 2026 20:00:00 GMT",
+      "summary": "Federal Reserve Board announces approval of application by Banco de Credito del Peru",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "e95be044",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Agencies finalize changes to enhance community bank leverage ratio",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260423a.htm",
+      "publishedAt": "Thu, 23 Apr 2026 19:30:00 GMT",
+      "summary": "Agencies finalize changes to enhance community bank leverage ratio",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "874343fc",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Federal Reserve Board issues enforcement action with former employee of First Financial Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260422a.htm",
+      "publishedAt": "Wed, 22 Apr 2026 15:00:00 GMT",
+      "summary": "Federal Reserve Board issues enforcement action with former employee of First Financial Bank",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "ffd96bcd",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Federal Reserve Board issues enforcement action with Community Bankshares, Inc.",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260416a.htm",
+      "publishedAt": "Thu, 16 Apr 2026 15:00:00 GMT",
+      "summary": "Federal Reserve Board issues enforcement action with Community Bankshares, Inc.",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "9ddfb173",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Minutes of the Board’s discount rate meetings on February 9 and March 18, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260414a.htm",
+      "publishedAt": "Tue, 14 Apr 2026 18:00:00 GMT",
+      "summary": "Minutes of the Board’s discount rate meetings on February 9 and March 18, 2026",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": [
+        "rate"
+      ]
+    },
+    {
+      "id": "724fa97c",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Federal Reserve Board announces approval of application by Burke & Herbert Financial Services Corp.",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260410a.htm",
+      "publishedAt": "Fri, 10 Apr 2026 20:15:00 GMT",
+      "summary": "Federal Reserve Board announces approval of application by Burke & Herbert Financial Services Corp.",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "2d225951",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Federal Reserve Board announces termination of enforcement actions with Crédit Agricole S.A. and Crédit Agricole Corporate and Investment Bank, Mega International Commercial Bank Co., Ltd, and the Goldman Sachs Group, Inc.",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260409a.htm",
+      "publishedAt": "Thu, 9 Apr 2026 15:00:00 GMT",
+      "summary": "Federal Reserve Board announces termination of enforcement actions with Cr&eacute;dit Agricole S.A. and Cr&eacute;dit Agricole Corporate and Investment Bank, Mega International Commercial Bank Co., Ltd, and the Goldman Sachs Group, Inc.",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": [
+        "rate"
+      ]
+    },
+    {
+      "id": "cb48a739",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Minutes of the Federal Open Market Committee, March 17–18, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260408a.htm",
+      "publishedAt": "Wed, 8 Apr 2026 18:00:00 GMT",
+      "summary": "Minutes of the Federal Open Market Committee, March 17–18, 2026",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "2043742d",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Federal Reserve Board invites public comment on proposal that would allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20260408a.htm",
+      "publishedAt": "Wed, 8 Apr 2026 15:30:00 GMT",
+      "summary": "Federal Reserve Board invites public comment on proposal that would allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "1aa48f47",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Federal Reserve Board issues enforcement action with former employee of United Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260403a.htm",
+      "publishedAt": "Fri, 3 Apr 2026 15:00:00 GMT",
+      "summary": "Federal Reserve Board issues enforcement action with former employee of United Bank",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "8feb19ae",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Federal Reserve Board announces it has made the joint findings with the Office of the Comptroller of the Currency required for the OCC to approve a request by Morgan Stanley Bank, N.A., for an exemption under section 23A of the Federal Reserve Act",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260326a.htm",
+      "publishedAt": "Thu, 26 Mar 2026 21:00:00 GMT",
+      "summary": "Federal Reserve Board announces it has made the joint findings with the Office of the Comptroller of the Currency required for the OCC to approve a request by Morgan Stanley Bank, N.A., for an exemption under section 23A of the Federal Reserve Act",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    }
+  ],
+  "signals": [
+    {
+      "newsId": "7b45e619",
+      "title": "The US military wants a fleet of missile-killing laser drones",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Security competition is pushing defense spending toward distributed systems, air defense, sensors, and munitions.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "missile defense",
+        "radars",
+        "munitions",
+        "unmanned systems",
+        "sensors",
+        "defense electronics"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers",
+        "defense primes",
+        "munitions suppliers",
+        "sensor and radar vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements"
+      ],
+      "importance": 10
+    },
+    {
+      "newsId": "d02ba4eb",
+      "title": "Australia awards contracts for counter-drone tech based on lasers, interceptors",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Security competition is pushing defense spending toward distributed systems, air defense, sensors, and munitions.",
+      "horizon": "cyclical",
+      "affectedIndustries": [
+        "unmanned systems",
+        "sensors",
+        "defense electronics",
+        "banks",
+        "real estate",
+        "long-duration growth"
+      ],
+      "beneficiaries": [
+        "defense primes",
+        "munitions suppliers",
+        "sensor and radar vendors"
+      ],
+      "pressuredGroups": [
+        "long-duration growth assets",
+        "leveraged balance sheets"
+      ],
+      "followUpMetrics": [
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements"
+      ],
+      "importance": 10
+    },
+    {
+      "newsId": "f7ede032",
+      "title": "In first, Ukrainian unmanned vessel launches interceptor to knock out Shahed drone",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Compute growth is turning electricity, cooling, and grid access into strategic bottlenecks.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "utilities",
+        "electrical equipment",
+        "grid infrastructure",
+        "defense primes",
+        "aerospace",
+        "munitions",
+        "unmanned systems",
+        "sensors",
+        "defense electronics"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers",
+        "electrical equipment",
+        "cooling systems",
+        "utilities",
+        "defense primes",
+        "munitions suppliers",
+        "sensor and radar vendors"
+      ],
+      "pressuredGroups": [
+        "data-center developers without secured power"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "importance": 10
+    },
+    {
+      "newsId": "d89cc8ec",
+      "title": "Italy forgoes $14 billion deficit spending on defense amid wobbling economy",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Security competition is pushing defense spending toward distributed systems, air defense, sensors, and munitions.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "defense primes",
+        "aerospace",
+        "munitions"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers",
+        "defense primes",
+        "munitions suppliers",
+        "sensor and radar vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements"
+      ],
+      "importance": 9
+    },
+    {
+      "newsId": "a0b1d88f",
+      "title": "ArianeGroup studying ballistic-missile production in Germany: Les Echos",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Security competition is pushing defense spending toward distributed systems, air defense, sensors, and munitions.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "missile defense",
+        "radars",
+        "munitions"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers",
+        "defense primes",
+        "munitions suppliers",
+        "sensor and radar vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements"
+      ],
+      "importance": 8
+    },
+    {
+      "newsId": "3a4ce0b3",
+      "title": "US Marine Corps, Navy join forces to combat insufficient amphibious fleet size",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Security competition is pushing defense spending toward distributed systems, air defense, sensors, and munitions.",
+      "horizon": "cyclical",
+      "affectedIndustries": [
+        "banks",
+        "real estate",
+        "long-duration growth"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "long-duration growth assets",
+        "leveraged balance sheets"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 8
+    },
+    {
+      "newsId": "9ddfb173",
+      "title": "Minutes of the Board’s discount rate meetings on February 9 and March 18, 2026",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "cyclical",
+      "affectedIndustries": [
+        "banks",
+        "real estate",
+        "long-duration growth"
+      ],
+      "beneficiaries": [
+        "companies with pricing power or policy support"
+      ],
+      "pressuredGroups": [
+        "long-duration growth assets",
+        "leveraged balance sheets"
+      ],
+      "followUpMetrics": [],
+      "importance": 8
+    },
+    {
+      "newsId": "2d225951",
+      "title": "Federal Reserve Board announces termination of enforcement actions with Crédit Agricole S.A. and Crédit Agricole Corporate and Investment Bank, Mega International Commercial Bank Co., Ltd, and the Goldman Sachs Group, Inc.",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "cyclical",
+      "affectedIndustries": [
+        "banks",
+        "real estate",
+        "long-duration growth"
+      ],
+      "beneficiaries": [
+        "companies with pricing power or policy support"
+      ],
+      "pressuredGroups": [
+        "long-duration growth assets",
+        "leveraged balance sheets"
+      ],
+      "followUpMetrics": [],
+      "importance": 8
+    },
+    {
+      "newsId": "269454bb",
+      "title": "Why the US Marine Corps wants a new anti-tank loitering munition",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Security competition is pushing defense spending toward distributed systems, air defense, sensors, and munitions.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "unmanned systems",
+        "sensors",
+        "defense electronics"
+      ],
+      "beneficiaries": [
+        "defense primes",
+        "munitions suppliers",
+        "sensor and radar vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements"
+      ],
+      "importance": 7
+    },
+    {
+      "newsId": "857ad9ff",
+      "title": "Ukraine to field 25,000 ground robots in push to replace soldiers for frontline logistics",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Security competition is pushing defense spending toward distributed systems, air defense, sensors, and munitions.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 5
+    },
+    {
+      "newsId": "3723e31a",
+      "title": "US Air Force aims to double F-15EX Eagle fleet",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Security competition is pushing defense spending toward distributed systems, air defense, sensors, and munitions.",
+      "horizon": "cyclical",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 4
+    },
+    {
+      "newsId": "77f89122",
+      "title": "Three’s company: Trio of US carriers operating in Middle East for first time in decades",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Security competition is pushing defense spending toward distributed systems, air defense, sensors, and munitions.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 4
+    },
+    {
+      "newsId": "af4c9bcd",
+      "title": "US Navy is reviewing cost of future Ford-class carriers to ensure they ‘make sense’",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Security competition is pushing defense spending toward distributed systems, air defense, sensors, and munitions.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 4
+    },
+    {
+      "newsId": "284aaf78",
+      "title": "Federal Reserve Board announces approval of application by OceanFirst Financial Corp.",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "companies with pricing power or policy support"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [],
+      "importance": 4
+    },
+    {
+      "newsId": "2ce93c41",
+      "title": "Federal Reserve Board announces approval of application by Banco de Credito del Peru",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "companies with pricing power or policy support"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [],
+      "importance": 4
+    },
+    {
+      "newsId": "e95be044",
+      "title": "Agencies finalize changes to enhance community bank leverage ratio",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "companies with pricing power or policy support"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [],
+      "importance": 4
+    },
+    {
+      "newsId": "874343fc",
+      "title": "Federal Reserve Board issues enforcement action with former employee of First Financial Bank",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "companies with pricing power or policy support"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [],
+      "importance": 4
+    },
+    {
+      "newsId": "ffd96bcd",
+      "title": "Federal Reserve Board issues enforcement action with Community Bankshares, Inc.",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "companies with pricing power or policy support"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [],
+      "importance": 4
+    },
+    {
+      "newsId": "724fa97c",
+      "title": "Federal Reserve Board announces approval of application by Burke & Herbert Financial Services Corp.",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "companies with pricing power or policy support"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [],
+      "importance": 4
+    },
+    {
+      "newsId": "cb48a739",
+      "title": "Minutes of the Federal Open Market Committee, March 17–18, 2026",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "companies with pricing power or policy support"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [],
+      "importance": 4
+    },
+    {
+      "newsId": "2043742d",
+      "title": "Federal Reserve Board invites public comment on proposal that would allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "companies with pricing power or policy support"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [],
+      "importance": 4
+    },
+    {
+      "newsId": "1aa48f47",
+      "title": "Federal Reserve Board issues enforcement action with former employee of United Bank",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "companies with pricing power or policy support"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [],
+      "importance": 4
+    },
+    {
+      "newsId": "8feb19ae",
+      "title": "Federal Reserve Board announces it has made the joint findings with the Office of the Comptroller of the Currency required for the OCC to approve a request by Morgan Stanley Bank, N.A., for an exemption under section 23A of the Federal Reserve Act",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "companies with pricing power or policy support"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [],
+      "importance": 4
+    },
+    {
+      "newsId": "aa19a92b",
+      "title": "NATO eyes Swedish-Canadian jet for AWACS role in shift away from Boeing",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Security competition is pushing defense spending toward distributed systems, air defense, sensors, and munitions.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "companies with pricing power or policy support"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [],
+      "importance": 3
+    }
+  ],
+  "themes": [
+    {
+      "id": "ai_inference_infrastructure",
+      "name": "AI Inference Infrastructure",
+      "status": "active",
+      "conviction": "strong",
+      "horizon": "event",
+      "keyClaim": "As AI usage scales, value shifts toward cheaper inference, accelerators, networking, memory, and software that lower serving cost.",
+      "relatedDomains": [
+        "defense",
+        "geopolitics"
+      ],
+      "supportingNewsIds": [
+        "7b45e619",
+        "d02ba4eb",
+        "f7ede032",
+        "d89cc8ec",
+        "a0b1d88f",
+        "3a4ce0b3",
+        "269454bb",
+        "857ad9ff",
+        "3723e31a",
+        "77f89122",
+        "af4c9bcd",
+        "aa19a92b"
+      ],
+      "relatedEtfs": [
+        "SMH",
+        "SOXX",
+        "VGT",
+        "AIQ"
+      ],
+      "relatedStocks": [
+        "NVDA",
+        "AVGO",
+        "AMD",
+        "TSM",
+        "ASML",
+        "MU",
+        "MRVL"
+      ],
+      "risks": [
+        "Hyperscaler capex slows",
+        "custom ASICs pressure margins",
+        "valuation already discounts strong growth"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "lastUpdated": "2026-04-25"
+    },
+    {
+      "id": "data_center_power_cooling",
+      "name": "Data-Center Power and Cooling Bottleneck",
+      "status": "active",
+      "conviction": "strong",
+      "horizon": "event",
+      "keyClaim": "AI and cloud growth are making secured power, cooling, transformers, and grid interconnection scarce strategic assets.",
+      "relatedDomains": [
+        "defense",
+        "geopolitics",
+        "macro",
+        "policy"
+      ],
+      "supportingNewsIds": [
+        "f7ede032",
+        "9ddfb173",
+        "2d225951",
+        "284aaf78",
+        "2ce93c41",
+        "e95be044",
+        "874343fc",
+        "ffd96bcd",
+        "724fa97c",
+        "cb48a739",
+        "2043742d",
+        "1aa48f47",
+        "8feb19ae",
+        "aa19a92b"
+      ],
+      "relatedEtfs": [
+        "VGT",
+        "SMH",
+        "GRID"
+      ],
+      "relatedStocks": [
+        "VRT",
+        "ETN",
+        "PWR",
+        "CEG",
+        "NEE"
+      ],
+      "risks": [
+        "Permitting delays",
+        "project cancellations",
+        "equipment backlogs normalize"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "lastUpdated": "2026-04-25"
+    },
+    {
+      "id": "defense_rearmament",
+      "name": "Defense Rearmament and Distributed Warfare",
+      "status": "active",
+      "conviction": "strong",
+      "horizon": "event",
+      "keyClaim": "Geopolitical competition is increasing demand for air defense, missiles, drones, sensors, cyber, and resilient supply chains.",
+      "relatedDomains": [
+        "defense",
+        "geopolitics"
+      ],
+      "supportingNewsIds": [
+        "7b45e619",
+        "d02ba4eb",
+        "f7ede032",
+        "d89cc8ec",
+        "a0b1d88f",
+        "3a4ce0b3",
+        "269454bb",
+        "857ad9ff",
+        "3723e31a",
+        "77f89122",
+        "af4c9bcd",
+        "aa19a92b"
+      ],
+      "relatedEtfs": [
+        "ITA",
+        "XAR",
+        "PPA"
+      ],
+      "relatedStocks": [
+        "LMT",
+        "RTX",
+        "NOC",
+        "GD",
+        "LHX"
+      ],
+      "risks": [
+        "Budget delays",
+        "peace negotiations reduce urgency",
+        "program execution failures"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "lastUpdated": "2026-04-25"
+    },
+    {
+      "id": "macro_policy_regime",
+      "name": "Macro and Policy Regime Shift",
+      "status": "active",
+      "conviction": "strong",
+      "horizon": "event",
+      "keyClaim": "Rates, industrial policy, tariffs, and export controls can redirect capital flows and change sector leadership.",
+      "relatedDomains": [
+        "defense",
+        "geopolitics",
+        "macro",
+        "policy"
+      ],
+      "supportingNewsIds": [
+        "f7ede032",
+        "9ddfb173",
+        "2d225951",
+        "284aaf78",
+        "2ce93c41",
+        "e95be044",
+        "874343fc",
+        "ffd96bcd",
+        "724fa97c",
+        "cb48a739",
+        "2043742d",
+        "1aa48f47",
+        "8feb19ae",
+        "aa19a92b"
+      ],
+      "relatedEtfs": [
+        "XLI",
+        "XLF",
+        "IWM",
+        "TLT"
+      ],
+      "relatedStocks": [
+        "JPM",
+        "CAT",
+        "DE",
+        "HON"
+      ],
+      "risks": [
+        "Policy reversals",
+        "market overreaction",
+        "macro data contradicts the policy narrative"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "lastUpdated": "2026-04-25"
+    }
+  ],
+  "mappings": [
+    {
+      "themeId": "ai_inference_infrastructure",
+      "themeName": "AI Inference Infrastructure",
+      "etfs": [
+        {
+          "ticker": "SMH",
+          "name": "VanEck Semiconductor ETF",
+          "assetType": "ETF",
+          "category": "core",
+          "themes": [
+            "ai_inference_infrastructure",
+            "semiconductors"
+          ],
+          "reason": "Broad semiconductor exposure tied to AI compute, inference, HBM, foundry, and equipment demand.",
+          "risk": "High valuation sensitivity, semiconductor cycle risk, export-control shocks.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "VGT",
+          "name": "Vanguard Information Technology ETF",
+          "assetType": "ETF",
+          "category": "core",
+          "themes": [
+            "software_platforms",
+            "ai_productivity"
+          ],
+          "reason": "Low-cost broad US information-technology exposure for platform and software monetization themes.",
+          "risk": "Mega-cap concentration and sensitivity to rate-driven multiple compression.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "stocks": [
+        {
+          "ticker": "NVDA",
+          "name": "NVIDIA",
+          "assetType": "Stock",
+          "category": "core",
+          "themes": [
+            "ai_inference_infrastructure",
+            "semiconductors"
+          ],
+          "reason": "Central supplier of accelerated compute, networking, and software stack for AI training and inference.",
+          "risk": "Expectations are high; hyperscaler capex slowdown or ASIC substitution could pressure growth.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "AVGO",
+          "name": "Broadcom",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "custom_ai_asic",
+            "networking"
+          ],
+          "reason": "Custom silicon and networking exposure as hyperscalers optimize inference cost and throughput.",
+          "risk": "Customer concentration and execution risk around custom accelerator programs.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "exposureNote": "Core names provide direct exposure, but position sizing should reflect valuation and capex-cycle risk."
+    },
+    {
+      "themeId": "data_center_power_cooling",
+      "themeName": "Data-Center Power and Cooling Bottleneck",
+      "etfs": [
+        {
+          "ticker": "SMH",
+          "name": "VanEck Semiconductor ETF",
+          "assetType": "ETF",
+          "category": "core",
+          "themes": [
+            "ai_inference_infrastructure",
+            "semiconductors"
+          ],
+          "reason": "Broad semiconductor exposure tied to AI compute, inference, HBM, foundry, and equipment demand.",
+          "risk": "High valuation sensitivity, semiconductor cycle risk, export-control shocks.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "VGT",
+          "name": "Vanguard Information Technology ETF",
+          "assetType": "ETF",
+          "category": "core",
+          "themes": [
+            "software_platforms",
+            "ai_productivity"
+          ],
+          "reason": "Low-cost broad US information-technology exposure for platform and software monetization themes.",
+          "risk": "Mega-cap concentration and sensitivity to rate-driven multiple compression.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "stocks": [
+        {
+          "ticker": "VRT",
+          "name": "Vertiv",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "data_center_power_cooling"
+          ],
+          "reason": "Power and thermal infrastructure supplier for high-density data centers.",
+          "risk": "Backlog quality, supply constraints, and valuation risk if data-center buildout expectations cool.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "ETN",
+          "name": "Eaton",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "electrification",
+            "grid_infrastructure"
+          ],
+          "reason": "Electrical equipment exposure to grid upgrades, data centers, industrial electrification, and resilience spending.",
+          "risk": "Industrial cycle sensitivity and margin risk if order growth normalizes.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "exposureNote": "This theme is less about model quality and more about physical bottlenecks: power, cooling, grid access, and equipment backlog."
+    },
+    {
+      "themeId": "defense_rearmament",
+      "themeName": "Defense Rearmament and Distributed Warfare",
+      "etfs": [],
+      "stocks": [
+        {
+          "ticker": "LMT",
+          "name": "Lockheed Martin",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "defense_rearmament",
+            "missile_defense"
+          ],
+          "reason": "Prime defense exposure to missile defense, aircraft, space, and allied rearmament spending.",
+          "risk": "Budget timing, program execution, and political procurement risk.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "exposureNote": "ETF exposure can reduce program-specific risk; single names require monitoring budget timing and backlog quality."
+    }
+  ],
+  "risks": [
+    {
+      "themeId": "ai_inference_infrastructure",
+      "themeName": "AI Inference Infrastructure",
+      "counterArguments": [
+        "The narrative may already be reflected in prices.",
+        "Revenue exposure may be weaker than the headline theme suggests.",
+        "Hyperscalers may optimize capex faster than suppliers expect.",
+        "Custom ASICs could redistribute profit pools."
+      ],
+      "overheatingSignals": [
+        "Theme conviction is strong; compare that with price momentum before adding exposure.",
+        "ETF inflows accelerate while earnings revisions stop improving.",
+        "Companies start using the theme heavily in marketing without matching order or margin evidence."
+      ],
+      "waitFor": [
+        "Evidence in hyperscaler capex",
+        "Evidence in AI inference cost per token",
+        "Evidence in accelerator lead times",
+        "Evidence in defense budget authorization",
+        "Evidence in munitions backlog"
+      ]
+    },
+    {
+      "themeId": "data_center_power_cooling",
+      "themeName": "Data-Center Power and Cooling Bottleneck",
+      "counterArguments": [
+        "The narrative may already be reflected in prices.",
+        "Revenue exposure may be weaker than the headline theme suggests.",
+        "Power constraints can delay projects rather than immediately increase supplier revenue.",
+        "Backlogs may normalize after a buildout surge."
+      ],
+      "overheatingSignals": [
+        "Theme conviction is strong; compare that with price momentum before adding exposure.",
+        "ETF inflows accelerate while earnings revisions stop improving.",
+        "Companies start using the theme heavily in marketing without matching order or margin evidence."
+      ],
+      "waitFor": [
+        "Evidence in hyperscaler capex",
+        "Evidence in AI inference cost per token",
+        "Evidence in accelerator lead times",
+        "Evidence in data-center power contracts",
+        "Evidence in electrical equipment backlog"
+      ]
+    },
+    {
+      "themeId": "defense_rearmament",
+      "themeName": "Defense Rearmament and Distributed Warfare",
+      "counterArguments": [
+        "The narrative may already be reflected in prices.",
+        "Revenue exposure may be weaker than the headline theme suggests.",
+        "Budget authorization does not always translate into timely procurement.",
+        "Program-specific execution risk can overwhelm the macro thesis."
+      ],
+      "overheatingSignals": [
+        "Theme conviction is strong; compare that with price momentum before adding exposure.",
+        "ETF inflows accelerate while earnings revisions stop improving.",
+        "Companies start using the theme heavily in marketing without matching order or margin evidence."
+      ],
+      "waitFor": [
+        "Evidence in hyperscaler capex",
+        "Evidence in AI inference cost per token",
+        "Evidence in accelerator lead times",
+        "Evidence in defense budget authorization",
+        "Evidence in munitions backlog"
+      ]
+    },
+    {
+      "themeId": "macro_policy_regime",
+      "themeName": "Macro and Policy Regime Shift",
+      "counterArguments": [
+        "The narrative may already be reflected in prices.",
+        "Revenue exposure may be weaker than the headline theme suggests."
+      ],
+      "overheatingSignals": [
+        "Theme conviction is strong; compare that with price momentum before adding exposure.",
+        "ETF inflows accelerate while earnings revisions stop improving.",
+        "Companies start using the theme heavily in marketing without matching order or margin evidence."
+      ],
+      "waitFor": [
+        "Evidence in hyperscaler capex",
+        "Evidence in AI inference cost per token",
+        "Evidence in accelerator lead times",
+        "Evidence in data-center power contracts",
+        "Evidence in electrical equipment backlog"
+      ]
+    }
+  ],
+  "predictionsOpened": [
+    {
+      "id": "pred_20260425_b853b6c0",
+      "date": "2026-04-25",
+      "themeId": "ai_inference_infrastructure",
+      "claim": "As AI usage scales, value shifts toward cheaper inference, accelerators, networking, memory, and software that lower serving cost.",
+      "confidence": 0.75,
+      "horizon": "1-6 months",
+      "watchMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "pred_20260425_04d071ca",
+      "date": "2026-04-25",
+      "themeId": "data_center_power_cooling",
+      "claim": "AI and cloud growth are making secured power, cooling, transformers, and grid interconnection scarce strategic assets.",
+      "confidence": 0.75,
+      "horizon": "1-6 months",
+      "watchMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "pred_20260425_5de426f5",
+      "date": "2026-04-25",
+      "themeId": "defense_rearmament",
+      "claim": "Geopolitical competition is increasing demand for air defense, missiles, drones, sensors, cyber, and resilient supply chains.",
+      "confidence": 0.75,
+      "horizon": "1-6 months",
+      "watchMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "pred_20260425_047a7b27",
+      "date": "2026-04-25",
+      "themeId": "macro_policy_regime",
+      "claim": "Rates, industrial policy, tariffs, and export controls can redirect capital flows and change sector leadership.",
+      "confidence": 0.75,
+      "horizon": "1-6 months",
+      "watchMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "status": "open"
+    }
+  ],
+  "feedback": [],
+  "reportPath": "/Users/indegser/Github/investement/memory/daily_briefs/2026-04-25.md"
+}

@@ -1,0 +1,1276 @@
+{
+  "runId": "manual_2026-04-25T04-26-20-477Z",
+  "mode": "manual",
+  "createdAt": "2026-04-25T04:26:20.476Z",
+  "query": "quantum computing",
+  "news": [
+    {
+      "id": "df85d031",
+      "date": "2026-04-25",
+      "sourceId": "google_news_quantum",
+      "sourceName": "Google News: Quantum Computing",
+      "sourceReliability": "medium",
+      "title": "Quantum computing nears its ‘ChatGPT moment’ - CTech",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhU1FRNjhTRUx0WlNPNlF2eUF5b2JBTnNHNndJemNkWGlRNWtCbW5iY0VLaFd6U3VPU21JLVdmT09pUjJOaWZGcDhOMXpZaEN6ZTctR1llWV9kQnFxeV9SVTMteE5FbmRiTG1J?oc=5",
+      "publishedAt": "Thu, 23 Apr 2026 06:51:00 GMT",
+      "summary": "Quantum computing nears its ‘ChatGPT moment’ &nbsp;&nbsp; CTech",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "keywords": [
+        "quantum"
+      ]
+    },
+    {
+      "id": "657a4b3a",
+      "date": "2026-04-25",
+      "sourceId": "google_news_quantum",
+      "sourceName": "Google News: Quantum Computing",
+      "sourceReliability": "medium",
+      "title": "Cisco Introduces Universal Quantum Switch, Advancing the Path to a Quantum Network - Cisco Newsroom",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObUVIRzZCNndPaEc3VzExTVV2QkhLWGtCYWpIZkFZU3p2Z0E2TkUxV0puRUlOZWpuOEUxVGEwMl9wbFg5SXh3aHZsdjBkaENGaEloaUJ5SjVZZnd1TUYtaU5laFBOd2t2d056dXVLXzVLY19nSHYwWDlJWGNQMmcxc3QwSGZYMmRweUd1TE1yZmkzYUJ2LWhtNE8yS21pdEQxaWdyVjBOcG80dzhqZWhKSmtHaVBzczhGQlgtNUY4cU51T2ZyZHg4OVlkd3VnMmVPblVzR1RMOHJWMUNZ?oc=5",
+      "publishedAt": "Thu, 23 Apr 2026 13:03:30 GMT",
+      "summary": "Cisco Introduces Universal Quantum Switch, Advancing the Path to a Quantum Network &nbsp;&nbsp; Cisco Newsroom",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "keywords": [
+        "quantum"
+      ]
+    },
+    {
+      "id": "67d9967c",
+      "date": "2026-04-25",
+      "sourceId": "google_news_quantum",
+      "sourceName": "Google News: Quantum Computing",
+      "sourceReliability": "medium",
+      "title": "We might finally know how to use quantum computers to boost AI - New Scientist",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZllGa1VDaUYxd2hTQ2NEYUdkYnB2eGhUZ0hva3dSZHZCdWsxZUFKN3ViVklQV1lINHA2NlpidlQtMzF3SjRod19CNElIMjY1OWkyM1Bqakl2dzVZRWVBQWRRVE9yQXB4OGNxa2xCOElvemQ1WGdiNHNpMWc3ZmU2RWRkenRuX05rSDNMSWVxR3RGYW4yRUt0QU9WdDRRTnZXUEtNU2RDQ2VKQ2V4?oc=5",
+      "publishedAt": "Mon, 20 Apr 2026 11:00:52 GMT",
+      "summary": "We might finally know how to use quantum computers to boost AI &nbsp;&nbsp; New Scientist",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "keywords": [
+        "ai",
+        "quantum"
+      ]
+    },
+    {
+      "id": "1a819021",
+      "date": "2026-04-25",
+      "sourceId": "google_news_quantum",
+      "sourceName": "Google News: Quantum Computing",
+      "sourceReliability": "medium",
+      "title": "Overview of 10+ Quantum Companies in Germany – 2026 - The Quantum Insider",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYnNyRnQwM1hnOXlHc0J1Tlp5YVZpYVFCMmJ2eHIzN2dKUkZrTkZzQTRvcGpsLXRiTExYRktfRUdkMF9JdDVYaE5qYjh4S29sekQyQmR6UHB5Y1Q3TUt2VGxFbHkySDZzYjRDMGVSNUZWVFZTMFRlQlBNLXBaUzRzVldDUG5yWVE?oc=5",
+      "publishedAt": "Mon, 20 Apr 2026 07:00:00 GMT",
+      "summary": "Overview of 10+ Quantum Companies in Germany – 2026 &nbsp;&nbsp; The Quantum Insider",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "keywords": [
+        "quantum"
+      ]
+    },
+    {
+      "id": "2686123d",
+      "date": "2026-04-25",
+      "sourceId": "google_news_quantum",
+      "sourceName": "Google News: Quantum Computing",
+      "sourceReliability": "medium",
+      "title": "How Quantum Computing Threatens Cryptography - Philadelphia Federal Reserve Bank",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0xTOG9YTHNNTVhpMURWX2JDZ1Y3bi1KQ1p0cFFhZmNnUEpfLUtKNVBqdk5neTNmeXdkXzdiOFFWQjg0RUtMMmh1MUpYc2pZaG1TTkYtNG5wLW14UGdUQmhRTVgxWk5nbDVpSFVwMVJ2Y3BZSnN0MjEtb3ZpQXV1NWc3bzJhbzJmNkd4T2lkaE84UjNVZmJxd3VxYTBaWkh0SVV1bmtySi1tSVlGLVR5SFF1MzVTRmxnTlE?oc=5",
+      "publishedAt": "Tue, 21 Apr 2026 17:43:48 GMT",
+      "summary": "How Quantum Computing Threatens Cryptography &nbsp;&nbsp; Philadelphia Federal Reserve Bank",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "keywords": [
+        "quantum"
+      ]
+    },
+    {
+      "id": "d56e691b",
+      "date": "2026-04-25",
+      "sourceId": "google_news_quantum",
+      "sourceName": "Google News: Quantum Computing",
+      "sourceReliability": "medium",
+      "title": "IBM seeks to bring next-gen quantum computing to Mid-Hudson Valley - Mid Hudson News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYUgtVzhmRk9HTzM0dzFmUno3OWJ4X3djQ2FrZkRuaTdTMjdjWUxLU2Npb0pFQWNMbm5VdFh5OXI0azdaTEpiNzNkUUFYSmFZVG1jdnFvOUhzS0UtTDhiaFo1M2ZfQXhFTWlsQUF4OVV3ZklQcDFGaV9qenExQ25BaWk1c1lrcVhNWXFJTlFOOXNpMXhRemFfdy0ybjNqaC1aV0xxb0xyU1M1Zw?oc=5",
+      "publishedAt": "Sun, 19 Apr 2026 09:03:38 GMT",
+      "summary": "IBM seeks to bring next-gen quantum computing to Mid-Hudson Valley &nbsp;&nbsp; Mid Hudson News",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "keywords": [
+        "quantum"
+      ]
+    },
+    {
+      "id": "6e39d323",
+      "date": "2026-04-25",
+      "sourceId": "google_news_quantum",
+      "sourceName": "Google News: Quantum Computing",
+      "sourceReliability": "medium",
+      "title": "AI automates quantum dot voltage tuning for scaling up quantum computing - Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85Y3RlRG1BOTRNMTd2QUdmVTVweWtXUDgzRGxQNVZLeGVtOFEwallvenVybGZPNHQ3bmViSFh1X0tBVjVDV1czR1dVUXA1ZjlyYlVXYVlXT3Y0MjFINm13R2ZxT2djdEZKRTlvVUNvcTIxeXV3dnc?oc=5",
+      "publishedAt": "Thu, 23 Apr 2026 22:00:01 GMT",
+      "summary": "AI automates quantum dot voltage tuning for scaling up quantum computing &nbsp;&nbsp; Phys.org",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "keywords": [
+        "ai",
+        "quantum"
+      ]
+    },
+    {
+      "id": "64b2bbae",
+      "date": "2026-04-25",
+      "sourceId": "google_news_quantum",
+      "sourceName": "Google News: Quantum Computing",
+      "sourceReliability": "medium",
+      "title": "IBM proposes major quantum computing plant expansion in Poughkeepsie - Times Union",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaW8tVnVhRzVXTnUtM0Eyc3JPRkxfS1lIdG5rb05CTHpnU09xck8tU0gxQjQyNHQ0Qjg0amxSZnlXUm50UEhmWThrR2JUb21oai1kUWJlZUljYU9ZOFdnSlhmaEpRZnFmbW56UE43Z3VhdHJSbGpWZlRxMEM0VHZObGJIY1dqVWdYYjRGblhNY2tXNk9tYjAycl9TbW8wd2Jpel82WDdMVy1mM0xmdDNaRExoNFltVDQ?oc=5",
+      "publishedAt": "Tue, 21 Apr 2026 10:06:16 GMT",
+      "summary": "IBM proposes major quantum computing plant expansion in Poughkeepsie &nbsp;&nbsp; Times Union",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "keywords": [
+        "quantum"
+      ]
+    },
+    {
+      "id": "12859339",
+      "date": "2026-04-25",
+      "sourceId": "google_news_quantum",
+      "sourceName": "Google News: Quantum Computing",
+      "sourceReliability": "medium",
+      "title": "Coinbase Quantum Advisory Council Publishes Position Paper on Quantum Computing and Blockchain - Coinbase",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbDgxVldZcU93VFRlYlJHS3VNcmtQTnBMTEU1U0NneUY3U0RLaWdaRnRvZDNVdFJoTzNRdDJDMDgxTzd5SVEwOU1OWklwbkczY2pPalNiTzBLNndQUWlKSk1KYUY4Y2NqaDMtQ2syc25hQmxjSmVwOEtNQ3VQZ1pKMk50NmVWTXlnVThJSnhLcmhoM2VSSG1IYkZ2YXpGcWJCTU9LMTc2R29idzJrN0sycko1Qmp6VUpzSGVBb0RaQ21Gdw?oc=5",
+      "publishedAt": "Tue, 21 Apr 2026 14:00:00 GMT",
+      "summary": "Coinbase Quantum Advisory Council Publishes Position Paper on Quantum Computing and Blockchain &nbsp;&nbsp; Coinbase",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "keywords": [
+        "quantum"
+      ]
+    },
+    {
+      "id": "364a249c",
+      "date": "2026-04-25",
+      "sourceId": "google_news_quantum",
+      "sourceName": "Google News: Quantum Computing",
+      "sourceReliability": "medium",
+      "title": "Physics Colloquium to spotlight real-world quantum computing applications - Illinois State University News",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVkF1bnRiTEpKYmNYZ1gycUk2Z01KQktjMm14b3VVUXhGSFVQQkJYUWJXaVJCYzhJYlZ2NmNESl94SUhIdGFaZmYwTU9Sa3R6eFJ1azFZcS1HTUZvQ01uTUpUSFdseWFyZW40OU1Ja2hiZDZZaEZ2UjN5S2V1dGo3cXoxVTFiOUVadlpqMEdoc3VDaC1vci03dHppd19ZQXFEbWVkaDVCU1BWWTFZTUE1U1czcw?oc=5",
+      "publishedAt": "Wed, 22 Apr 2026 17:09:26 GMT",
+      "summary": "Physics Colloquium to spotlight real-world quantum computing applications &nbsp;&nbsp; Illinois State University News",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "keywords": [
+        "quantum"
+      ]
+    },
+    {
+      "id": "d583e0d7",
+      "date": "2026-04-25",
+      "sourceId": "google_news_quantum",
+      "sourceName": "Google News: Quantum Computing",
+      "sourceReliability": "medium",
+      "title": "Why is quantum computing seen as a challenge to Bitcoin? - Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV2lmTVV2aEVMdlozVUNUcVdsMWYzQ1NMREJJZzJwYzQyUjEwT0lNWDlzVGZkdm9oYTBZNUZtbFpwa25sSjh5cTRHQUhzbWYtcUM4aW9mdm05aUk5T2t1TkJQQmRRU0gwZkJKdGlqOUNjZ3FEVEhZVkQyaGVLSDkxVl8yVFczbndIeGZjOUtDbWFZdHVjV1pWM3JrM3hTX2IxOFJXVERHZjNvVWc?oc=5",
+      "publishedAt": "Mon, 20 Apr 2026 07:00:00 GMT",
+      "summary": "Why is quantum computing seen as a challenge to Bitcoin? &nbsp;&nbsp; Investing.com",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "keywords": [
+        "quantum"
+      ]
+    },
+    {
+      "id": "3eb97482",
+      "date": "2026-04-25",
+      "sourceId": "google_news_quantum",
+      "sourceName": "Google News: Quantum Computing",
+      "sourceReliability": "medium",
+      "title": "SDT Launches Korea’s First Commercial Quantum-AI Hybrid Data Center via NVIDIA NVQLink - Quantum Computing Report",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcnFTRXB4WDNXQUh2Vi1DaDREbmgwbkh3dVRnektMeXBoWWJHdnhTVDZqakN5SWNESkkyYkc3NFBTX1p2MFNuaUx6ZF85TVl3TXBRUGZHV1ZVcl9HRmJRWm5vQ3d6VjNHeEpHY29kZW5aUmdEZlpVb2UxdHJscFI4czhuRVpKbm9QVlBKWnVjaVRzLVR2cUtfRGQ2NTI2QXY3S1RDTDBGVW1EN2lWMFZmVEQ2Q1ZNM3lwc2t0STd30gHDAUFVX3lxTE1nVEczd0hkQWZqcGk3UU1YVGpYbVJwd1hhOTFYM291LW9LZDBOVFZwTHZzNXh2bWwydXk3d2pYYXRWMjBDRVVvckh3YWFzeWVJTUExNExHSFFNNlE1VkJpTVB3V2x6VFBoeE5FR3I3SVhRMTFCUHo1N1h1M2dnTVF1bVl1N1FPOG5Qc2s4SE9XSzFXeVBfZTh5Wnhlak1NNHMxQXpsR3NsR2JOdG9YbEJyeTF4WVg5WGppSGc2cVlHaFIzdw?oc=5",
+      "publishedAt": "Sat, 18 Apr 2026 22:37:43 GMT",
+      "summary": "SDT Launches Korea’s First Commercial Quantum-AI Hybrid Data Center via NVIDIA NVQLink &nbsp;&nbsp; Quantum Computing Report",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "keywords": [
+        "ai",
+        "quantum",
+        "data center"
+      ]
+    }
+  ],
+  "sourceErrors": [],
+  "signals": [
+    {
+      "newsId": "3eb97482",
+      "title": "SDT Launches Korea’s First Commercial Quantum-AI Hybrid Data Center via NVIDIA NVQLink - Quantum Computing Report",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "changeDirection": "Compute growth is turning electricity, cooling, and grid access into strategic bottlenecks.",
+      "horizon": "structural",
+      "affectedIndustries": [
+        "data centers",
+        "power equipment",
+        "cooling",
+        "quantum computing",
+        "cybersecurity",
+        "advanced research tools"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers",
+        "electrical equipment",
+        "cooling systems",
+        "utilities",
+        "large research platforms",
+        "quantum hardware specialists",
+        "cybersecurity vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "importance": 10
+    },
+    {
+      "newsId": "67d9967c",
+      "title": "We might finally know how to use quantum computers to boost AI - New Scientist",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "changeDirection": "Quantum remains a long-duration option where progress should be judged by error correction and useful logical qubits.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "quantum computing",
+        "cybersecurity",
+        "advanced research tools"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers",
+        "large research platforms",
+        "quantum hardware specialists",
+        "cybersecurity vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "logical qubit progress",
+        "error-correction milestones",
+        "government quantum funding"
+      ],
+      "importance": 7
+    },
+    {
+      "newsId": "6e39d323",
+      "title": "AI automates quantum dot voltage tuning for scaling up quantum computing - Phys.org",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "changeDirection": "Quantum remains a long-duration option where progress should be judged by error correction and useful logical qubits.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "quantum computing",
+        "cybersecurity",
+        "advanced research tools"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers",
+        "large research platforms",
+        "quantum hardware specialists",
+        "cybersecurity vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "logical qubit progress",
+        "error-correction milestones",
+        "government quantum funding"
+      ],
+      "importance": 7
+    },
+    {
+      "newsId": "df85d031",
+      "title": "Quantum computing nears its ‘ChatGPT moment’ - CTech",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "changeDirection": "Quantum remains a long-duration option where progress should be judged by error correction and useful logical qubits.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "quantum computing",
+        "cybersecurity",
+        "advanced research tools"
+      ],
+      "beneficiaries": [
+        "large research platforms",
+        "quantum hardware specialists",
+        "cybersecurity vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "logical qubit progress",
+        "error-correction milestones",
+        "government quantum funding"
+      ],
+      "importance": 6
+    },
+    {
+      "newsId": "657a4b3a",
+      "title": "Cisco Introduces Universal Quantum Switch, Advancing the Path to a Quantum Network - Cisco Newsroom",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "changeDirection": "Quantum remains a long-duration option where progress should be judged by error correction and useful logical qubits.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "quantum computing",
+        "cybersecurity",
+        "advanced research tools"
+      ],
+      "beneficiaries": [
+        "large research platforms",
+        "quantum hardware specialists",
+        "cybersecurity vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "logical qubit progress",
+        "error-correction milestones",
+        "government quantum funding"
+      ],
+      "importance": 6
+    },
+    {
+      "newsId": "1a819021",
+      "title": "Overview of 10+ Quantum Companies in Germany – 2026 - The Quantum Insider",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "changeDirection": "Quantum remains a long-duration option where progress should be judged by error correction and useful logical qubits.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "quantum computing",
+        "cybersecurity",
+        "advanced research tools"
+      ],
+      "beneficiaries": [
+        "large research platforms",
+        "quantum hardware specialists",
+        "cybersecurity vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "logical qubit progress",
+        "error-correction milestones",
+        "government quantum funding"
+      ],
+      "importance": 6
+    },
+    {
+      "newsId": "2686123d",
+      "title": "How Quantum Computing Threatens Cryptography - Philadelphia Federal Reserve Bank",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "changeDirection": "Quantum remains a long-duration option where progress should be judged by error correction and useful logical qubits.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "quantum computing",
+        "cybersecurity",
+        "advanced research tools"
+      ],
+      "beneficiaries": [
+        "large research platforms",
+        "quantum hardware specialists",
+        "cybersecurity vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "logical qubit progress",
+        "error-correction milestones",
+        "government quantum funding"
+      ],
+      "importance": 6
+    },
+    {
+      "newsId": "d56e691b",
+      "title": "IBM seeks to bring next-gen quantum computing to Mid-Hudson Valley - Mid Hudson News",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "changeDirection": "Quantum remains a long-duration option where progress should be judged by error correction and useful logical qubits.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "quantum computing",
+        "cybersecurity",
+        "advanced research tools"
+      ],
+      "beneficiaries": [
+        "large research platforms",
+        "quantum hardware specialists",
+        "cybersecurity vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "logical qubit progress",
+        "error-correction milestones",
+        "government quantum funding"
+      ],
+      "importance": 6
+    },
+    {
+      "newsId": "64b2bbae",
+      "title": "IBM proposes major quantum computing plant expansion in Poughkeepsie - Times Union",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "changeDirection": "Quantum remains a long-duration option where progress should be judged by error correction and useful logical qubits.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "quantum computing",
+        "cybersecurity",
+        "advanced research tools"
+      ],
+      "beneficiaries": [
+        "large research platforms",
+        "quantum hardware specialists",
+        "cybersecurity vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "logical qubit progress",
+        "error-correction milestones",
+        "government quantum funding"
+      ],
+      "importance": 6
+    },
+    {
+      "newsId": "12859339",
+      "title": "Coinbase Quantum Advisory Council Publishes Position Paper on Quantum Computing and Blockchain - Coinbase",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "changeDirection": "Quantum remains a long-duration option where progress should be judged by error correction and useful logical qubits.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "quantum computing",
+        "cybersecurity",
+        "advanced research tools"
+      ],
+      "beneficiaries": [
+        "large research platforms",
+        "quantum hardware specialists",
+        "cybersecurity vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "logical qubit progress",
+        "error-correction milestones",
+        "government quantum funding"
+      ],
+      "importance": 6
+    },
+    {
+      "newsId": "364a249c",
+      "title": "Physics Colloquium to spotlight real-world quantum computing applications - Illinois State University News",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "changeDirection": "Quantum remains a long-duration option where progress should be judged by error correction and useful logical qubits.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "quantum computing",
+        "cybersecurity",
+        "advanced research tools"
+      ],
+      "beneficiaries": [
+        "large research platforms",
+        "quantum hardware specialists",
+        "cybersecurity vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "logical qubit progress",
+        "error-correction milestones",
+        "government quantum funding"
+      ],
+      "importance": 6
+    },
+    {
+      "newsId": "d583e0d7",
+      "title": "Why is quantum computing seen as a challenge to Bitcoin? - Investing.com",
+      "domains": [
+        "quantum",
+        "technology"
+      ],
+      "changeDirection": "Quantum remains a long-duration option where progress should be judged by error correction and useful logical qubits.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "quantum computing",
+        "cybersecurity",
+        "advanced research tools"
+      ],
+      "beneficiaries": [
+        "large research platforms",
+        "quantum hardware specialists",
+        "cybersecurity vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "logical qubit progress",
+        "error-correction milestones",
+        "government quantum funding"
+      ],
+      "importance": 6
+    }
+  ],
+  "themes": [
+    {
+      "id": "ai_inference_infrastructure",
+      "name": "AI 추론 인프라",
+      "status": "active",
+      "conviction": "strong",
+      "horizon": "structural",
+      "keyClaim": "AI 사용량이 늘수록 가치는 학습 모델 자체보다 저렴한 추론, 가속기, 네트워킹, 메모리, 서빙 비용을 낮추는 소프트웨어로 이동한다.",
+      "relatedDomains": [
+        "technology",
+        "ai",
+        "semiconductors",
+        "energy"
+      ],
+      "supportingNewsIds": [
+        "6660bed5",
+        "ede05521",
+        "9abd16a4",
+        "7a012948",
+        "5fb05e79",
+        "1406509e",
+        "98988bf0",
+        "8583de4e"
+      ],
+      "relatedEtfs": [
+        "SMH",
+        "SOXX",
+        "VGT",
+        "AIQ"
+      ],
+      "relatedStocks": [
+        "NVDA",
+        "AVGO",
+        "AMD",
+        "TSM",
+        "ASML",
+        "MU",
+        "MRVL"
+      ],
+      "risks": [
+        "하이퍼스케일러 CAPEX 둔화",
+        "커스텀 ASIC이 마진을 압박",
+        "강한 성장이 이미 밸류에이션에 반영"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "HBM supply",
+        "foundry utilization",
+        "advanced packaging capacity",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "lastUpdated": "2026-04-25"
+    },
+    {
+      "id": "data_center_power_cooling",
+      "name": "데이터센터 전력/냉각 병목",
+      "status": "active",
+      "conviction": "strong",
+      "horizon": "structural",
+      "keyClaim": "AI와 클라우드 성장은 확보된 전력, 냉각, 변압기, 전력망 접속을 희소한 전략 자산으로 만들고 있다.",
+      "relatedDomains": [
+        "technology",
+        "ai",
+        "semiconductors",
+        "quantum",
+        "energy",
+        "macro",
+        "defense",
+        "geopolitics"
+      ],
+      "supportingNewsIds": [
+        "6660bed5",
+        "3eb97482",
+        "ede05521",
+        "40f7cf88",
+        "562f8398",
+        "192b6691",
+        "8583de4e",
+        "750bd60f",
+        "813b948b",
+        "5fb01409"
+      ],
+      "relatedEtfs": [
+        "VGT",
+        "SMH",
+        "GRID"
+      ],
+      "relatedStocks": [
+        "VRT",
+        "ETN",
+        "PWR",
+        "CEG",
+        "NEE"
+      ],
+      "risks": [
+        "인허가 지연",
+        "프로젝트 취소",
+        "장비 수주잔고 정상화"
+      ],
+      "followUpMetrics": [
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue",
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements"
+      ],
+      "lastUpdated": "2026-04-25"
+    },
+    {
+      "id": "defense_rearmament",
+      "name": "재무장과 분산형 전쟁",
+      "status": "active",
+      "conviction": "strong",
+      "horizon": "cyclical",
+      "keyClaim": "지정학 경쟁은 방공, 미사일, 드론, 센서, 사이버, 회복력 있는 방산 공급망 수요를 키우고 있다.",
+      "relatedDomains": [
+        "defense",
+        "geopolitics"
+      ],
+      "supportingNewsIds": [
+        "f7ede032",
+        "7b45e619",
+        "d89cc8ec",
+        "269454bb",
+        "a0b1d88f",
+        "d02ba4eb",
+        "3a4ce0b3",
+        "5fb01409",
+        "c4ff8918",
+        "63e3d6a0",
+        "de141f14",
+        "a7c7579c"
+      ],
+      "relatedEtfs": [
+        "ITA",
+        "XAR",
+        "PPA"
+      ],
+      "relatedStocks": [
+        "LMT",
+        "RTX",
+        "NOC",
+        "GD",
+        "LHX"
+      ],
+      "risks": [
+        "예산 집행 지연",
+        "휴전/평화 협상으로 긴급성 약화",
+        "개별 프로그램 실행 실패"
+      ],
+      "followUpMetrics": [
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "lastUpdated": "2026-04-25"
+    },
+    {
+      "id": "macro_policy_regime",
+      "name": "거시/정책 레짐 변화",
+      "status": "active",
+      "conviction": "moderate",
+      "horizon": "cyclical",
+      "keyClaim": "금리, 산업정책, 관세, 수출통제는 자금 흐름을 바꾸고 시장 주도 섹터를 바꿀 수 있다.",
+      "relatedDomains": [
+        "macro",
+        "policy",
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "supportingNewsIds": [
+        "9ddfb173",
+        "5369f336"
+      ],
+      "relatedEtfs": [
+        "XLI",
+        "XLF",
+        "IWM",
+        "TLT"
+      ],
+      "relatedStocks": [
+        "JPM",
+        "CAT",
+        "DE",
+        "HON"
+      ],
+      "risks": [
+        "정책 방향 전환",
+        "시장 과잉 반응",
+        "거시 데이터가 정책 서사를 반박"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "HBM supply",
+        "foundry utilization",
+        "advanced packaging capacity"
+      ],
+      "lastUpdated": "2026-04-25"
+    },
+    {
+      "id": "quantum_computing",
+      "name": "양자컴퓨팅 장기 옵션",
+      "status": "active",
+      "conviction": "strong",
+      "horizon": "structural",
+      "keyClaim": "양자컴퓨팅은 아직 장기 옵션 성격이 강하며, 오류정정과 유용한 논리 큐비트가 측정 가능해질 때 투자 가능성이 높아진다.",
+      "relatedDomains": [
+        "quantum",
+        "technology"
+      ],
+      "supportingNewsIds": [
+        "3eb97482",
+        "67d9967c",
+        "6e39d323",
+        "df85d031",
+        "657a4b3a",
+        "1a819021",
+        "2686123d",
+        "d56e691b",
+        "64b2bbae",
+        "12859339",
+        "364a249c",
+        "d583e0d7"
+      ],
+      "relatedEtfs": [
+        "QTUM"
+      ],
+      "relatedStocks": [
+        "IBM",
+        "GOOGL",
+        "MSFT",
+        "IONQ",
+        "RGTI",
+        "QBTS"
+      ],
+      "risks": [
+        "상업적 활용 시점이 멀 수 있음",
+        "순수 양자 기업의 희석 리스크",
+        "벤치마크가 경제적 효용을 증명하지 못할 수 있음"
+      ],
+      "followUpMetrics": [
+        "logical qubit progress",
+        "error-correction milestones",
+        "government quantum funding",
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "lastUpdated": "2026-04-25"
+    }
+  ],
+  "mappings": [
+    {
+      "themeId": "ai_inference_infrastructure",
+      "themeName": "AI 추론 인프라",
+      "etfs": [
+        {
+          "ticker": "SMH",
+          "name": "VanEck Semiconductor ETF",
+          "assetType": "ETF",
+          "category": "core",
+          "themes": [
+            "ai_inference_infrastructure",
+            "semiconductors"
+          ],
+          "reason": "Broad semiconductor exposure tied to AI compute, inference, HBM, foundry, and equipment demand.",
+          "risk": "High valuation sensitivity, semiconductor cycle risk, export-control shocks.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "SOXX",
+          "name": "iShares Semiconductor ETF",
+          "assetType": "ETF",
+          "category": "core",
+          "themes": [
+            "ai_inference_infrastructure",
+            "semiconductors"
+          ],
+          "reason": "Diversified semiconductor exposure across US-listed chip designers, equipment, and related suppliers.",
+          "risk": "Semiconductor cycle and valuation risk.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "VGT",
+          "name": "Vanguard Information Technology ETF",
+          "assetType": "ETF",
+          "category": "core",
+          "themes": [
+            "software_platforms",
+            "ai_productivity"
+          ],
+          "reason": "Low-cost broad US information-technology exposure for platform and software monetization themes.",
+          "risk": "Mega-cap concentration and sensitivity to rate-driven multiple compression.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "AIQ",
+          "name": "Global X Artificial Intelligence & Technology ETF",
+          "assetType": "ETF",
+          "category": "satellite",
+          "themes": [
+            "ai_inference_infrastructure",
+            "software_platforms"
+          ],
+          "reason": "Broader AI and technology exposure beyond pure semiconductors.",
+          "risk": "Theme-label risk; holdings may not be pure AI monetization beneficiaries.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "stocks": [
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet",
+          "assetType": "Stock",
+          "category": "core",
+          "themes": [
+            "quantum_computing",
+            "ai_inference_infrastructure"
+          ],
+          "reason": "Large-scale AI platform, cloud, custom silicon, and quantum research exposure.",
+          "risk": "Regulatory pressure and cloud/AI capex monetization risk.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "NVDA",
+          "name": "NVIDIA",
+          "assetType": "Stock",
+          "category": "core",
+          "themes": [
+            "ai_inference_infrastructure",
+            "semiconductors"
+          ],
+          "reason": "Central supplier of accelerated compute, networking, and software stack for AI training and inference.",
+          "risk": "Expectations are high; hyperscaler capex slowdown or ASIC substitution could pressure growth.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "AVGO",
+          "name": "Broadcom",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "custom_ai_asic",
+            "networking"
+          ],
+          "reason": "Custom silicon and networking exposure as hyperscalers optimize inference cost and throughput.",
+          "risk": "Customer concentration and execution risk around custom accelerator programs.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "exposureNote": "핵심 종목은 노출도가 높지만, 밸류에이션과 CAPEX 사이클 리스크를 반영해 비중을 조절해야 한다."
+    },
+    {
+      "themeId": "data_center_power_cooling",
+      "themeName": "데이터센터 전력/냉각 병목",
+      "etfs": [
+        {
+          "ticker": "SMH",
+          "name": "VanEck Semiconductor ETF",
+          "assetType": "ETF",
+          "category": "core",
+          "themes": [
+            "ai_inference_infrastructure",
+            "semiconductors"
+          ],
+          "reason": "Broad semiconductor exposure tied to AI compute, inference, HBM, foundry, and equipment demand.",
+          "risk": "High valuation sensitivity, semiconductor cycle risk, export-control shocks.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "VGT",
+          "name": "Vanguard Information Technology ETF",
+          "assetType": "ETF",
+          "category": "core",
+          "themes": [
+            "software_platforms",
+            "ai_productivity"
+          ],
+          "reason": "Low-cost broad US information-technology exposure for platform and software monetization themes.",
+          "risk": "Mega-cap concentration and sensitivity to rate-driven multiple compression.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "GRID",
+          "name": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF",
+          "assetType": "ETF",
+          "category": "satellite",
+          "themes": [
+            "data_center_power_cooling",
+            "grid_infrastructure"
+          ],
+          "reason": "ETF exposure to grid modernization, electrical equipment, and power infrastructure.",
+          "risk": "Not a pure data-center ETF; broader electrification holdings can dilute the theme.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "stocks": [
+        {
+          "ticker": "ETN",
+          "name": "Eaton",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "electrification",
+            "grid_infrastructure"
+          ],
+          "reason": "Electrical equipment exposure to grid upgrades, data centers, industrial electrification, and resilience spending.",
+          "risk": "Industrial cycle sensitivity and margin risk if order growth normalizes.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "VRT",
+          "name": "Vertiv",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "data_center_power_cooling"
+          ],
+          "reason": "Power and thermal infrastructure supplier for high-density data centers.",
+          "risk": "Backlog quality, supply constraints, and valuation risk if data-center buildout expectations cool.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "exposureNote": "이 테마의 핵심은 모델 성능보다 물리적 병목이다. 전력, 냉각, 전력망 접속, 장비 수주잔고를 봐야 한다."
+    },
+    {
+      "themeId": "defense_rearmament",
+      "themeName": "재무장과 분산형 전쟁",
+      "etfs": [
+        {
+          "ticker": "ITA",
+          "name": "iShares U.S. Aerospace & Defense ETF",
+          "assetType": "ETF",
+          "category": "satellite",
+          "themes": [
+            "defense_rearmament"
+          ],
+          "reason": "Broad US aerospace and defense exposure for rearmament and procurement themes.",
+          "risk": "Prime-contractor concentration and US budget timing risk.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "XAR",
+          "name": "SPDR S&P Aerospace & Defense ETF",
+          "assetType": "ETF",
+          "category": "satellite",
+          "themes": [
+            "defense_rearmament"
+          ],
+          "reason": "More diversified aerospace and defense exposure than many market-cap weighted alternatives.",
+          "risk": "Smaller constituents can add volatility and program-specific risk.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "stocks": [
+        {
+          "ticker": "LMT",
+          "name": "Lockheed Martin",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "defense_rearmament",
+            "missile_defense"
+          ],
+          "reason": "Prime defense exposure to missile defense, aircraft, space, and allied rearmament spending.",
+          "risk": "Budget timing, program execution, and political procurement risk.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "RTX",
+          "name": "RTX",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "defense_rearmament",
+            "missile_defense"
+          ],
+          "reason": "Missile defense, sensors, engines, and aerospace-defense exposure.",
+          "risk": "Program execution, engine quality issues, and budget timing.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "exposureNote": "ETF는 개별 프로그램 리스크를 줄일 수 있다. 개별주는 예산 집행 시점과 수주잔고의 질을 확인해야 한다."
+    },
+    {
+      "themeId": "quantum_computing",
+      "themeName": "양자컴퓨팅 장기 옵션",
+      "etfs": [
+        {
+          "ticker": "QTUM",
+          "name": "Defiance Quantum ETF",
+          "assetType": "ETF",
+          "category": "speculative",
+          "themes": [
+            "quantum_computing"
+          ],
+          "reason": "Diversified quantum and enabling-technology exposure for a long-duration optionality theme.",
+          "risk": "Commercial timelines remain uncertain; many constituents have indirect quantum exposure.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "stocks": [
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet",
+          "assetType": "Stock",
+          "category": "core",
+          "themes": [
+            "quantum_computing",
+            "ai_inference_infrastructure"
+          ],
+          "reason": "Large-scale AI platform, cloud, custom silicon, and quantum research exposure.",
+          "risk": "Regulatory pressure and cloud/AI capex monetization risk.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "IBM",
+          "name": "IBM",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "quantum_computing"
+          ],
+          "reason": "Large-cap quantum platform and roadmap exposure with enterprise cash-flow support.",
+          "risk": "Quantum remains a small part of total revenue and may not affect valuation quickly.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "IONQ",
+          "name": "IonQ",
+          "assetType": "Stock",
+          "category": "speculative",
+          "themes": [
+            "quantum_computing"
+          ],
+          "reason": "Pure-play quantum hardware exposure.",
+          "risk": "High valuation volatility, dilution risk, and uncertain commercial timelines.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "exposureNote": "상업화 이정표가 더 명확해지기 전까지는 ETF나 작은 위성 포지션으로 보는 편이 적절하다."
+    }
+  ],
+  "risks": [
+    {
+      "themeId": "ai_inference_infrastructure",
+      "themeName": "AI 추론 인프라",
+      "counterArguments": [
+        "이 서사는 이미 가격에 반영됐을 수 있다.",
+        "헤드라인 테마보다 실제 매출 노출도가 약할 수 있다.",
+        "하이퍼스케일러가 공급사 예상보다 빠르게 CAPEX를 최적화할 수 있다.",
+        "커스텀 ASIC이 이익 풀을 재분배할 수 있다."
+      ],
+      "overheatingSignals": [
+        "테마 확신도는 strong이다. 노출을 늘리기 전 가격 모멘텀과 비교해야 한다.",
+        "ETF 자금 유입은 빨라지는데 이익 추정치 개선이 멈춘다.",
+        "기업들이 실제 수주나 마진 근거 없이 테마를 마케팅 문구로 과도하게 사용한다."
+      ],
+      "waitFor": [
+        "hyperscaler capex에서 확인 가능한 증거",
+        "AI inference cost per token에서 확인 가능한 증거",
+        "accelerator lead times에서 확인 가능한 증거",
+        "HBM supply에서 확인 가능한 증거",
+        "foundry utilization에서 확인 가능한 증거"
+      ]
+    },
+    {
+      "themeId": "data_center_power_cooling",
+      "themeName": "데이터센터 전력/냉각 병목",
+      "counterArguments": [
+        "이 서사는 이미 가격에 반영됐을 수 있다.",
+        "헤드라인 테마보다 실제 매출 노출도가 약할 수 있다.",
+        "전력 제약은 공급사 매출 증가보다 프로젝트 지연으로 먼저 나타날 수 있다.",
+        "건설 붐 이후 수주잔고가 정상화될 수 있다."
+      ],
+      "overheatingSignals": [
+        "테마 확신도는 strong이다. 노출을 늘리기 전 가격 모멘텀과 비교해야 한다.",
+        "ETF 자금 유입은 빨라지는데 이익 추정치 개선이 멈춘다.",
+        "기업들이 실제 수주나 마진 근거 없이 테마를 마케팅 문구로 과도하게 사용한다."
+      ],
+      "waitFor": [
+        "data-center power contracts에서 확인 가능한 증거",
+        "electrical equipment backlog에서 확인 가능한 증거",
+        "utility interconnection queue에서 확인 가능한 증거",
+        "hyperscaler capex에서 확인 가능한 증거",
+        "AI inference cost per token에서 확인 가능한 증거"
+      ]
+    },
+    {
+      "themeId": "defense_rearmament",
+      "themeName": "재무장과 분산형 전쟁",
+      "counterArguments": [
+        "이 서사는 이미 가격에 반영됐을 수 있다.",
+        "헤드라인 테마보다 실제 매출 노출도가 약할 수 있다.",
+        "예산 승인과 실제 조달 집행 사이에는 시차가 있다.",
+        "개별 프로그램 실행 리스크가 거시 논리를 압도할 수 있다."
+      ],
+      "overheatingSignals": [
+        "테마 확신도는 strong이다. 노출을 늘리기 전 가격 모멘텀과 비교해야 한다.",
+        "ETF 자금 유입은 빨라지는데 이익 추정치 개선이 멈춘다.",
+        "기업들이 실제 수주나 마진 근거 없이 테마를 마케팅 문구로 과도하게 사용한다."
+      ],
+      "waitFor": [
+        "defense budget authorization에서 확인 가능한 증거",
+        "munitions backlog에서 확인 가능한 증거",
+        "NATO procurement announcements에서 확인 가능한 증거",
+        "data-center power contracts에서 확인 가능한 증거",
+        "electrical equipment backlog에서 확인 가능한 증거"
+      ]
+    },
+    {
+      "themeId": "macro_policy_regime",
+      "themeName": "거시/정책 레짐 변화",
+      "counterArguments": [
+        "이 서사는 이미 가격에 반영됐을 수 있다.",
+        "헤드라인 테마보다 실제 매출 노출도가 약할 수 있다."
+      ],
+      "overheatingSignals": [
+        "테마 확신도는 moderate이다. 노출을 늘리기 전 가격 모멘텀과 비교해야 한다.",
+        "ETF 자금 유입은 빨라지는데 이익 추정치 개선이 멈춘다.",
+        "기업들이 실제 수주나 마진 근거 없이 테마를 마케팅 문구로 과도하게 사용한다."
+      ],
+      "waitFor": [
+        "hyperscaler capex에서 확인 가능한 증거",
+        "AI inference cost per token에서 확인 가능한 증거",
+        "accelerator lead times에서 확인 가능한 증거",
+        "HBM supply에서 확인 가능한 증거",
+        "foundry utilization에서 확인 가능한 증거"
+      ]
+    },
+    {
+      "themeId": "quantum_computing",
+      "themeName": "양자컴퓨팅 장기 옵션",
+      "counterArguments": [
+        "이 서사는 이미 가격에 반영됐을 수 있다.",
+        "헤드라인 테마보다 실제 매출 노출도가 약할 수 있다.",
+        "기술 진전이 투자 기간 안에 상업 매출로 이어지지 않을 수 있다.",
+        "순수 양자 기업은 규모에 도달하기 전 주주 희석이 발생할 수 있다."
+      ],
+      "overheatingSignals": [
+        "테마 확신도는 strong이다. 노출을 늘리기 전 가격 모멘텀과 비교해야 한다.",
+        "ETF 자금 유입은 빨라지는데 이익 추정치 개선이 멈춘다.",
+        "기업들이 실제 수주나 마진 근거 없이 테마를 마케팅 문구로 과도하게 사용한다."
+      ],
+      "waitFor": [
+        "logical qubit progress에서 확인 가능한 증거",
+        "error-correction milestones에서 확인 가능한 증거",
+        "government quantum funding에서 확인 가능한 증거",
+        "hyperscaler capex에서 확인 가능한 증거",
+        "AI inference cost per token에서 확인 가능한 증거"
+      ]
+    }
+  ],
+  "predictionsOpened": [],
+  "feedback": [],
+  "reportPath": "/Users/indegser/Github/investement/memory/manual_reports/2026-04-25_quantum-computing.md"
+}

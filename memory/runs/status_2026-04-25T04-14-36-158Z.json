@@ -1,0 +1,671 @@
+{
+  "runId": "status_2026-04-25T04-14-36-158Z",
+  "mode": "status",
+  "createdAt": "2026-04-25T04:14:36.158Z",
+  "news": [],
+  "sourceErrors": [],
+  "signals": [],
+  "themes": [
+    {
+      "id": "ai_inference_infrastructure",
+      "name": "AI Inference Infrastructure",
+      "status": "active",
+      "conviction": "strong",
+      "horizon": "structural",
+      "keyClaim": "As AI usage scales, value shifts toward cheaper inference, accelerators, networking, memory, and software that lower serving cost.",
+      "relatedDomains": [
+        "technology",
+        "ai",
+        "semiconductors",
+        "energy"
+      ],
+      "supportingNewsIds": [
+        "6660bed5",
+        "ede05521",
+        "9abd16a4",
+        "7a012948",
+        "5fb05e79",
+        "1406509e",
+        "8583de4e",
+        "c9282cd3",
+        "3f0fbbbe"
+      ],
+      "relatedEtfs": [
+        "SMH",
+        "SOXX",
+        "VGT",
+        "AIQ"
+      ],
+      "relatedStocks": [
+        "NVDA",
+        "AVGO",
+        "AMD",
+        "TSM",
+        "ASML",
+        "MU",
+        "MRVL"
+      ],
+      "risks": [
+        "Hyperscaler capex slows",
+        "custom ASICs pressure margins",
+        "valuation already discounts strong growth"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "HBM supply",
+        "foundry utilization",
+        "advanced packaging capacity",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "lastUpdated": "2026-04-25"
+    },
+    {
+      "id": "data_center_power_cooling",
+      "name": "Data-Center Power and Cooling Bottleneck",
+      "status": "active",
+      "conviction": "strong",
+      "horizon": "structural",
+      "keyClaim": "AI and cloud growth are making secured power, cooling, transformers, and grid interconnection scarce strategic assets.",
+      "relatedDomains": [
+        "technology",
+        "ai",
+        "semiconductors",
+        "quantum",
+        "energy",
+        "macro",
+        "defense",
+        "geopolitics"
+      ],
+      "supportingNewsIds": [
+        "6660bed5",
+        "3eb97482",
+        "ede05521",
+        "40f7cf88",
+        "562f8398",
+        "192b6691",
+        "8583de4e",
+        "813b948b",
+        "5fb01409"
+      ],
+      "relatedEtfs": [
+        "VGT",
+        "SMH",
+        "GRID"
+      ],
+      "relatedStocks": [
+        "VRT",
+        "ETN",
+        "PWR",
+        "CEG",
+        "NEE"
+      ],
+      "risks": [
+        "Permitting delays",
+        "project cancellations",
+        "equipment backlogs normalize"
+      ],
+      "followUpMetrics": [
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue",
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements"
+      ],
+      "lastUpdated": "2026-04-25"
+    },
+    {
+      "id": "defense_rearmament",
+      "name": "Defense Rearmament and Distributed Warfare",
+      "status": "active",
+      "conviction": "strong",
+      "horizon": "event",
+      "keyClaim": "Geopolitical competition is increasing demand for air defense, missiles, drones, sensors, cyber, and resilient supply chains.",
+      "relatedDomains": [
+        "defense",
+        "geopolitics"
+      ],
+      "supportingNewsIds": [
+        "f7ede032",
+        "7b45e619",
+        "d89cc8ec",
+        "269454bb",
+        "a0b1d88f",
+        "d02ba4eb",
+        "3a4ce0b3",
+        "5fb01409",
+        "c4ff8918",
+        "63e3d6a0",
+        "de141f14",
+        "a7c7579c"
+      ],
+      "relatedEtfs": [
+        "ITA",
+        "XAR",
+        "PPA"
+      ],
+      "relatedStocks": [
+        "LMT",
+        "RTX",
+        "NOC",
+        "GD",
+        "LHX"
+      ],
+      "risks": [
+        "Budget delays",
+        "peace negotiations reduce urgency",
+        "program execution failures"
+      ],
+      "followUpMetrics": [
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "lastUpdated": "2026-04-25"
+    },
+    {
+      "id": "macro_policy_regime",
+      "name": "Macro and Policy Regime Shift",
+      "status": "active",
+      "conviction": "moderate",
+      "horizon": "cyclical",
+      "keyClaim": "Rates, industrial policy, tariffs, and export controls can redirect capital flows and change sector leadership.",
+      "relatedDomains": [
+        "macro",
+        "policy",
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "supportingNewsIds": [
+        "9ddfb173",
+        "5369f336"
+      ],
+      "relatedEtfs": [
+        "XLI",
+        "XLF",
+        "IWM",
+        "TLT"
+      ],
+      "relatedStocks": [
+        "JPM",
+        "CAT",
+        "DE",
+        "HON"
+      ],
+      "risks": [
+        "Policy reversals",
+        "market overreaction",
+        "macro data contradicts the policy narrative"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "HBM supply",
+        "foundry utilization",
+        "advanced packaging capacity"
+      ],
+      "lastUpdated": "2026-04-25"
+    },
+    {
+      "id": "quantum_computing",
+      "name": "Quantum Computing Optionality",
+      "status": "active",
+      "conviction": "strong",
+      "horizon": "structural",
+      "keyClaim": "Quantum computing remains a long-duration option; investability improves when error correction and useful logical qubits become measurable.",
+      "relatedDomains": [
+        "quantum",
+        "technology"
+      ],
+      "supportingNewsIds": [
+        "3eb97482",
+        "67d9967c",
+        "6e39d323"
+      ],
+      "relatedEtfs": [
+        "QTUM"
+      ],
+      "relatedStocks": [
+        "IBM",
+        "GOOGL",
+        "MSFT",
+        "IONQ",
+        "RGTI",
+        "QBTS"
+      ],
+      "risks": [
+        "Commercial use cases remain too distant",
+        "pure-play dilution risk",
+        "benchmarks are not economically useful"
+      ],
+      "followUpMetrics": [
+        "logical qubit progress",
+        "error-correction milestones",
+        "government quantum funding",
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "lastUpdated": "2026-04-25"
+    }
+  ],
+  "mappings": [
+    {
+      "themeId": "ai_inference_infrastructure",
+      "themeName": "AI Inference Infrastructure",
+      "etfs": [
+        {
+          "ticker": "SMH",
+          "name": "VanEck Semiconductor ETF",
+          "assetType": "ETF",
+          "category": "core",
+          "themes": [
+            "ai_inference_infrastructure",
+            "semiconductors"
+          ],
+          "reason": "Broad semiconductor exposure tied to AI compute, inference, HBM, foundry, and equipment demand.",
+          "risk": "High valuation sensitivity, semiconductor cycle risk, export-control shocks.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "SOXX",
+          "name": "iShares Semiconductor ETF",
+          "assetType": "ETF",
+          "category": "core",
+          "themes": [
+            "ai_inference_infrastructure",
+            "semiconductors"
+          ],
+          "reason": "Diversified semiconductor exposure across US-listed chip designers, equipment, and related suppliers.",
+          "risk": "Semiconductor cycle and valuation risk.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "VGT",
+          "name": "Vanguard Information Technology ETF",
+          "assetType": "ETF",
+          "category": "core",
+          "themes": [
+            "software_platforms",
+            "ai_productivity"
+          ],
+          "reason": "Low-cost broad US information-technology exposure for platform and software monetization themes.",
+          "risk": "Mega-cap concentration and sensitivity to rate-driven multiple compression.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "AIQ",
+          "name": "Global X Artificial Intelligence & Technology ETF",
+          "assetType": "ETF",
+          "category": "satellite",
+          "themes": [
+            "ai_inference_infrastructure",
+            "software_platforms"
+          ],
+          "reason": "Broader AI and technology exposure beyond pure semiconductors.",
+          "risk": "Theme-label risk; holdings may not be pure AI monetization beneficiaries.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "stocks": [
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet",
+          "assetType": "Stock",
+          "category": "core",
+          "themes": [
+            "quantum_computing",
+            "ai_inference_infrastructure"
+          ],
+          "reason": "Large-scale AI platform, cloud, custom silicon, and quantum research exposure.",
+          "risk": "Regulatory pressure and cloud/AI capex monetization risk.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "NVDA",
+          "name": "NVIDIA",
+          "assetType": "Stock",
+          "category": "core",
+          "themes": [
+            "ai_inference_infrastructure",
+            "semiconductors"
+          ],
+          "reason": "Central supplier of accelerated compute, networking, and software stack for AI training and inference.",
+          "risk": "Expectations are high; hyperscaler capex slowdown or ASIC substitution could pressure growth.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "AVGO",
+          "name": "Broadcom",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "custom_ai_asic",
+            "networking"
+          ],
+          "reason": "Custom silicon and networking exposure as hyperscalers optimize inference cost and throughput.",
+          "risk": "Customer concentration and execution risk around custom accelerator programs.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "exposureNote": "Core names provide direct exposure, but position sizing should reflect valuation and capex-cycle risk."
+    },
+    {
+      "themeId": "data_center_power_cooling",
+      "themeName": "Data-Center Power and Cooling Bottleneck",
+      "etfs": [
+        {
+          "ticker": "SMH",
+          "name": "VanEck Semiconductor ETF",
+          "assetType": "ETF",
+          "category": "core",
+          "themes": [
+            "ai_inference_infrastructure",
+            "semiconductors"
+          ],
+          "reason": "Broad semiconductor exposure tied to AI compute, inference, HBM, foundry, and equipment demand.",
+          "risk": "High valuation sensitivity, semiconductor cycle risk, export-control shocks.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "VGT",
+          "name": "Vanguard Information Technology ETF",
+          "assetType": "ETF",
+          "category": "core",
+          "themes": [
+            "software_platforms",
+            "ai_productivity"
+          ],
+          "reason": "Low-cost broad US information-technology exposure for platform and software monetization themes.",
+          "risk": "Mega-cap concentration and sensitivity to rate-driven multiple compression.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "GRID",
+          "name": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF",
+          "assetType": "ETF",
+          "category": "satellite",
+          "themes": [
+            "data_center_power_cooling",
+            "grid_infrastructure"
+          ],
+          "reason": "ETF exposure to grid modernization, electrical equipment, and power infrastructure.",
+          "risk": "Not a pure data-center ETF; broader electrification holdings can dilute the theme.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "stocks": [
+        {
+          "ticker": "ETN",
+          "name": "Eaton",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "electrification",
+            "grid_infrastructure"
+          ],
+          "reason": "Electrical equipment exposure to grid upgrades, data centers, industrial electrification, and resilience spending.",
+          "risk": "Industrial cycle sensitivity and margin risk if order growth normalizes.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "VRT",
+          "name": "Vertiv",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "data_center_power_cooling"
+          ],
+          "reason": "Power and thermal infrastructure supplier for high-density data centers.",
+          "risk": "Backlog quality, supply constraints, and valuation risk if data-center buildout expectations cool.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "exposureNote": "This theme is less about model quality and more about physical bottlenecks: power, cooling, grid access, and equipment backlog."
+    },
+    {
+      "themeId": "defense_rearmament",
+      "themeName": "Defense Rearmament and Distributed Warfare",
+      "etfs": [
+        {
+          "ticker": "ITA",
+          "name": "iShares U.S. Aerospace & Defense ETF",
+          "assetType": "ETF",
+          "category": "satellite",
+          "themes": [
+            "defense_rearmament"
+          ],
+          "reason": "Broad US aerospace and defense exposure for rearmament and procurement themes.",
+          "risk": "Prime-contractor concentration and US budget timing risk.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "XAR",
+          "name": "SPDR S&P Aerospace & Defense ETF",
+          "assetType": "ETF",
+          "category": "satellite",
+          "themes": [
+            "defense_rearmament"
+          ],
+          "reason": "More diversified aerospace and defense exposure than many market-cap weighted alternatives.",
+          "risk": "Smaller constituents can add volatility and program-specific risk.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "stocks": [
+        {
+          "ticker": "LMT",
+          "name": "Lockheed Martin",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "defense_rearmament",
+            "missile_defense"
+          ],
+          "reason": "Prime defense exposure to missile defense, aircraft, space, and allied rearmament spending.",
+          "risk": "Budget timing, program execution, and political procurement risk.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "RTX",
+          "name": "RTX",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "defense_rearmament",
+            "missile_defense"
+          ],
+          "reason": "Missile defense, sensors, engines, and aerospace-defense exposure.",
+          "risk": "Program execution, engine quality issues, and budget timing.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "exposureNote": "ETF exposure can reduce program-specific risk; single names require monitoring budget timing and backlog quality."
+    },
+    {
+      "themeId": "quantum_computing",
+      "themeName": "Quantum Computing Optionality",
+      "etfs": [
+        {
+          "ticker": "QTUM",
+          "name": "Defiance Quantum ETF",
+          "assetType": "ETF",
+          "category": "speculative",
+          "themes": [
+            "quantum_computing"
+          ],
+          "reason": "Diversified quantum and enabling-technology exposure for a long-duration optionality theme.",
+          "risk": "Commercial timelines remain uncertain; many constituents have indirect quantum exposure.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "stocks": [
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet",
+          "assetType": "Stock",
+          "category": "core",
+          "themes": [
+            "quantum_computing",
+            "ai_inference_infrastructure"
+          ],
+          "reason": "Large-scale AI platform, cloud, custom silicon, and quantum research exposure.",
+          "risk": "Regulatory pressure and cloud/AI capex monetization risk.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "IBM",
+          "name": "IBM",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "quantum_computing"
+          ],
+          "reason": "Large-cap quantum platform and roadmap exposure with enterprise cash-flow support.",
+          "risk": "Quantum remains a small part of total revenue and may not affect valuation quickly.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "IONQ",
+          "name": "IonQ",
+          "assetType": "Stock",
+          "category": "speculative",
+          "themes": [
+            "quantum_computing"
+          ],
+          "reason": "Pure-play quantum hardware exposure.",
+          "risk": "High valuation volatility, dilution risk, and uncertain commercial timelines.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "exposureNote": "Use ETF exposure or small satellite positions unless milestones show clearer commercial traction."
+    }
+  ],
+  "risks": [
+    {
+      "themeId": "ai_inference_infrastructure",
+      "themeName": "AI Inference Infrastructure",
+      "counterArguments": [
+        "The narrative may already be reflected in prices.",
+        "Revenue exposure may be weaker than the headline theme suggests.",
+        "Hyperscalers may optimize capex faster than suppliers expect.",
+        "Custom ASICs could redistribute profit pools."
+      ],
+      "overheatingSignals": [
+        "Theme conviction is strong; compare that with price momentum before adding exposure.",
+        "ETF inflows accelerate while earnings revisions stop improving.",
+        "Companies start using the theme heavily in marketing without matching order or margin evidence."
+      ],
+      "waitFor": [
+        "Evidence in hyperscaler capex",
+        "Evidence in AI inference cost per token",
+        "Evidence in accelerator lead times",
+        "Evidence in HBM supply",
+        "Evidence in foundry utilization"
+      ]
+    },
+    {
+      "themeId": "data_center_power_cooling",
+      "themeName": "Data-Center Power and Cooling Bottleneck",
+      "counterArguments": [
+        "The narrative may already be reflected in prices.",
+        "Revenue exposure may be weaker than the headline theme suggests.",
+        "Power constraints can delay projects rather than immediately increase supplier revenue.",
+        "Backlogs may normalize after a buildout surge."
+      ],
+      "overheatingSignals": [
+        "Theme conviction is strong; compare that with price momentum before adding exposure.",
+        "ETF inflows accelerate while earnings revisions stop improving.",
+        "Companies start using the theme heavily in marketing without matching order or margin evidence."
+      ],
+      "waitFor": [
+        "Evidence in data-center power contracts",
+        "Evidence in electrical equipment backlog",
+        "Evidence in utility interconnection queue",
+        "Evidence in hyperscaler capex",
+        "Evidence in AI inference cost per token"
+      ]
+    },
+    {
+      "themeId": "defense_rearmament",
+      "themeName": "Defense Rearmament and Distributed Warfare",
+      "counterArguments": [
+        "The narrative may already be reflected in prices.",
+        "Revenue exposure may be weaker than the headline theme suggests.",
+        "Budget authorization does not always translate into timely procurement.",
+        "Program-specific execution risk can overwhelm the macro thesis."
+      ],
+      "overheatingSignals": [
+        "Theme conviction is strong; compare that with price momentum before adding exposure.",
+        "ETF inflows accelerate while earnings revisions stop improving.",
+        "Companies start using the theme heavily in marketing without matching order or margin evidence."
+      ],
+      "waitFor": [
+        "Evidence in defense budget authorization",
+        "Evidence in munitions backlog",
+        "Evidence in NATO procurement announcements",
+        "Evidence in data-center power contracts",
+        "Evidence in electrical equipment backlog"
+      ]
+    },
+    {
+      "themeId": "macro_policy_regime",
+      "themeName": "Macro and Policy Regime Shift",
+      "counterArguments": [
+        "The narrative may already be reflected in prices.",
+        "Revenue exposure may be weaker than the headline theme suggests."
+      ],
+      "overheatingSignals": [
+        "Theme conviction is moderate; compare that with price momentum before adding exposure.",
+        "ETF inflows accelerate while earnings revisions stop improving.",
+        "Companies start using the theme heavily in marketing without matching order or margin evidence."
+      ],
+      "waitFor": [
+        "Evidence in hyperscaler capex",
+        "Evidence in AI inference cost per token",
+        "Evidence in accelerator lead times",
+        "Evidence in HBM supply",
+        "Evidence in foundry utilization"
+      ]
+    },
+    {
+      "themeId": "quantum_computing",
+      "themeName": "Quantum Computing Optionality",
+      "counterArguments": [
+        "The narrative may already be reflected in prices.",
+        "Revenue exposure may be weaker than the headline theme suggests.",
+        "Technical progress may not become commercial revenue within the investment horizon.",
+        "Pure-play quantum firms can dilute shareholders before reaching scale."
+      ],
+      "overheatingSignals": [
+        "Theme conviction is strong; compare that with price momentum before adding exposure.",
+        "ETF inflows accelerate while earnings revisions stop improving.",
+        "Companies start using the theme heavily in marketing without matching order or margin evidence."
+      ],
+      "waitFor": [
+        "Evidence in logical qubit progress",
+        "Evidence in error-correction milestones",
+        "Evidence in government quantum funding",
+        "Evidence in hyperscaler capex",
+        "Evidence in AI inference cost per token"
+      ]
+    }
+  ],
+  "predictionsOpened": [],
+  "feedback": []
+}

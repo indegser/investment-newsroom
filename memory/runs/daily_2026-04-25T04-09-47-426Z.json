@@ -1,0 +1,2305 @@
+{
+  "runId": "daily_2026-04-25T04-09-47-426Z",
+  "mode": "daily",
+  "createdAt": "2026-04-25T04:09:47.425Z",
+  "news": [
+    {
+      "id": "615117e3",
+      "date": "2026-04-25",
+      "sourceId": "nvidia_blog",
+      "sourceName": "NVIDIA Blog",
+      "sourceReliability": "high",
+      "title": "OpenAI’s New GPT-5.5 Powers Codex on NVIDIA Infrastructure — and NVIDIA Is Already Putting It to Work",
+      "url": "https://blogs.nvidia.com/blog/openai-codex-gpt-5-5-ai-agents/",
+      "publishedAt": "Thu, 23 Apr 2026 18:57:55 +0000",
+      "summary": "AI agents have revolutionized developer workflows, and their next frontier is knowledge work: processing information, solving complex problems, coming up with new ideas and driving innovation. Codex, OpenAI’s agentic coding application, is enabling this new frontier. It’s now powered by GPT-5.5, OpenAI’s latest frontier model, which runs on NVIDIA GB200 NVL72 rack-scale systems. Over 10,000 [&#8230;]",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "keywords": [
+        "ai",
+        "power"
+      ]
+    },
+    {
+      "id": "f84d30c0",
+      "date": "2026-04-25",
+      "sourceId": "nvidia_blog",
+      "sourceName": "NVIDIA Blog",
+      "sourceReliability": "high",
+      "title": "Tag, You’re It: GeForce NOW Levels Up Game Discovery With Xbox Game Pass and Ubisoft+ Labels",
+      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-in-app-labels/",
+      "publishedAt": "Thu, 23 Apr 2026 13:00:51 +0000",
+      "summary": "GeForce NOW is doubling down on what matters most: gamers. This week’s upgrades bring smarter libraries, making it easier than ever for gamers to turn a PC collection into a cloud-powered flex. It starts with giving existing libraries time to shine. Gamers can bring the games they love to the cloud, stream them with high [&#8230;]",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "keywords": [
+        "power"
+      ]
+    },
+    {
+      "id": "d6375c06",
+      "date": "2026-04-25",
+      "sourceId": "nvidia_blog",
+      "sourceName": "NVIDIA Blog",
+      "sourceReliability": "high",
+      "title": "Making Sense of the Early Universe",
+      "url": "https://blogs.nvidia.com/blog/ai-gpu-early-universe-astronomy/",
+      "publishedAt": "Thu, 23 Apr 2026 13:00:22 +0000",
+      "summary": "This Spring Astronomy Day, here’s a look at how AI and GPUs are helping astronomers work through unprecedented volumes of cosmic data.",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "id": "cfcf8d02",
+      "date": "2026-04-25",
+      "sourceId": "nvidia_blog",
+      "sourceName": "NVIDIA Blog",
+      "sourceReliability": "high",
+      "title": "From Rainforests to Recycling Plants: 5 Ways NVIDIA AI Is Protecting the Planet",
+      "url": "https://blogs.nvidia.com/blog/earth-day-2026-ai-accelerated-computing/",
+      "publishedAt": "Wed, 22 Apr 2026 13:00:42 +0000",
+      "summary": "Across climate, conservation, disaster monitoring and recycling, NVIDIA AI is enabling applications protecting the planet.",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "id": "920aa618",
+      "date": "2026-04-25",
+      "sourceId": "nvidia_blog",
+      "sourceName": "NVIDIA Blog",
+      "sourceReliability": "high",
+      "title": "NVIDIA and Google Cloud Collaborate to Advance Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/google-cloud-agentic-physical-ai-factories/",
+      "publishedAt": "Wed, 22 Apr 2026 12:00:42 +0000",
+      "summary": "NVIDIA and Google Cloud have collaborated for more than a decade, co‑engineering a full‑stack AI platform that spans every technology layer — from performance‑optimized libraries and frameworks to enterprise‑grade cloud services. This foundation enables developers, startups and enterprises to push agentic and physical AI out of the lab and into production — from agents that [&#8230;]",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "keywords": [
+        "ai",
+        "rate"
+      ]
+    },
+    {
+      "id": "24e03193",
+      "date": "2026-04-25",
+      "sourceId": "nvidia_blog",
+      "sourceName": "NVIDIA Blog",
+      "sourceReliability": "high",
+      "title": "Autonomous AI at Scale: Adobe Agents Unlock Breakthrough Creative Intelligence With NVIDIA and WPP",
+      "url": "https://blogs.nvidia.com/blog/adobe-ai-agents-nvidia-wpp/",
+      "publishedAt": "Mon, 20 Apr 2026 13:00:50 +0000",
+      "summary": "AI agents are transforming how work gets done across all industries, accelerating everything from content creation to decision-making. NVIDIA’s expanded strategic collaborations with Adobe and WPP are bringing agentic AI to the center of enterprise marketing operations across creative production and customer experience orchestration. As demand for personalized customer experiences surges, brands require intelligent systems [&#8230;]",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "keywords": [
+        "ai",
+        "rate"
+      ]
+    },
+    {
+      "id": "4c4a0619",
+      "date": "2026-04-25",
+      "sourceId": "nvidia_blog",
+      "sourceName": "NVIDIA Blog",
+      "sourceReliability": "high",
+      "title": "NVIDIA and Partners Showcase the Future of AI-Driven Manufacturing at Hannover Messe 2026",
+      "url": "https://blogs.nvidia.com/blog/ai-manufacturing-hannover-messe/",
+      "publishedAt": "Mon, 20 Apr 2026 08:30:55 +0000",
+      "summary": "Manufacturing is at an inflection point. Across every major industrial economy, the pressure to do more with less — due to faster design cycles, leaner operations and strain on skilled labor pools — is accelerating the shift to AI-driven production. The question is no longer whether to adopt AI, but how fast and at what [&#8230;]",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "id": "5a4ee13e",
+      "date": "2026-04-25",
+      "sourceId": "nvidia_blog",
+      "sourceName": "NVIDIA Blog",
+      "sourceReliability": "high",
+      "title": "No Need for Space Gear — Capcom’s ‘PRAGMATA’ Joins GeForce NOW on Launch Day",
+      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-pragmata/",
+      "publishedAt": "Thu, 16 Apr 2026 13:00:11 +0000",
+      "summary": "Head straight for orbit with GeForce NOW — no space helmet required. PRAGMATA, Capcom’s long-awaited sci-fi action adventure, touches down on GeForce NOW the same day it launches worldwide. The futuristic journey through a cold lunar station in the near future can be streamed instantly from the cloud to almost any device, no console or [&#8230;]",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "id": "6660bed5",
+      "date": "2026-04-25",
+      "sourceId": "nvidia_blog",
+      "sourceName": "NVIDIA Blog",
+      "sourceReliability": "high",
+      "title": "Rethinking AI TCO: Why Cost per Token Is the Only Metric That Matters",
+      "url": "https://blogs.nvidia.com/blog/lowest-token-cost-ai-factories/",
+      "publishedAt": "Wed, 15 Apr 2026 15:00:26 +0000",
+      "summary": "Traditional data centers only stored, retrieved and processed data. In the generative and agentic AI era, these facilities have evolved into AI token factories. With AI inference becoming their primary workload, their primary output is intelligence manufactured in the form of tokens. This transformation demands a corresponding shift in how the economics of AI infrastructure, [&#8230;]",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "keywords": [
+        "ai",
+        "inference",
+        "data center"
+      ]
+    },
+    {
+      "id": "9574d35e",
+      "date": "2026-04-25",
+      "sourceId": "nvidia_blog",
+      "sourceName": "NVIDIA Blog",
+      "sourceReliability": "high",
+      "title": "New Adobe Premiere Color Grading Mode Accelerated on NVIDIA GPUs",
+      "url": "https://blogs.nvidia.com/blog/rtx-ai-garage-nab-adobe-premiere-color-mode/",
+      "publishedAt": "Wed, 15 Apr 2026 13:00:38 +0000",
+      "summary": "The NAB Show 2026 trade show, running April 18-22 in Las Vegas, is set to showcase a wave of new features and optimizations for top video editing applications. Bringing together over 60,000 content professionals from across the broadcast and media and entertainment industries, the event highlights how video editors, livestreamers and professional creators are exploring [&#8230;]",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "keywords": [
+        "ai",
+        "rate"
+      ]
+    },
+    {
+      "id": "5369f336",
+      "date": "2026-04-25",
+      "sourceId": "nvidia_blog",
+      "sourceName": "NVIDIA Blog",
+      "sourceReliability": "high",
+      "title": "National Robotics Week — Latest Physical AI Research, Breakthroughs and Resources",
+      "url": "https://blogs.nvidia.com/blog/national-robotics-week-2026/",
+      "publishedAt": "Fri, 10 Apr 2026 19:40:59 +0000",
+      "summary": "This National Robotics Week, NVIDIA is highlighting the breakthroughs that are bringing AI into the physical world — as well as the growing wave of robots transforming industries, from agricultural and manufacturing to energy and beyond. Advancements in robot learning, simulation and foundation models are accelerating development, enabling robots to move from training in virtual [&#8230;]",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "keywords": [
+        "ai",
+        "energy",
+        "robot"
+      ]
+    },
+    {
+      "id": "9a764624",
+      "date": "2026-04-25",
+      "sourceId": "nvidia_blog",
+      "sourceName": "NVIDIA Blog",
+      "sourceReliability": "high",
+      "title": "Strength and Destiny Collide: ‘Samson: A Tyndalston Story’ Arrives in the Cloud",
+      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-samson-a-tyndalston-story/",
+      "publishedAt": "Thu, 09 Apr 2026 13:00:57 +0000",
+      "summary": "A timeless story of grit, faith and rebellion takes center stage as Samson: A Tyndalston Story joins the GeForce NOW library today. The highly anticipated release from Liquid Swords can now be streamed on nearly any device with GeForce NOW bringing cinematic intensity and mythic storytelling to the cloud. Catch it as part of four [&#8230;]",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "id": "857ad9ff",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "Ukraine to field 25,000 ground robots in push to replace soldiers for frontline logistics",
+      "url": "https://www.defensenews.com/unmanned/2026/04/24/ukraine-to-field-25000-ground-robots-in-push-to-replace-soldiers-for-frontline-logistics/",
+      "publishedAt": "Fri, 24 Apr 2026 18:19:15 +0000",
+      "summary": "Ground robots ran more than 9,000 frontline missions in March, triple November's count, and captured their first Russian position last summer.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "ai",
+        "robot"
+      ]
+    },
+    {
+      "id": "3723e31a",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "US Air Force aims to double F-15EX Eagle fleet",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/04/24/us-air-force-aims-to-double-f-15ex-eagle-fleet/",
+      "publishedAt": "Fri, 24 Apr 2026 18:04:20 +0000",
+      "summary": "The U.S. Air Force plans to boost the number of F-15EX Eagle II aircraft in its inventory to 267.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "id": "269454bb",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "Why the US Marine Corps wants a new anti-tank loitering munition",
+      "url": "https://www.defensenews.com/news/your-military/2026/04/24/why-the-us-marine-corps-wants-a-new-anti-tank-loitering-munition/",
+      "publishedAt": "Fri, 24 Apr 2026 16:33:26 +0000",
+      "summary": "The service wants the kamikaze drone to have a range of at least around 15 miles and be light enough to be carried by two dismounted Marines.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "drone"
+      ]
+    },
+    {
+      "id": "7b45e619",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "The US military wants a fleet of missile-killing laser drones",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/04/24/the-us-military-wants-a-fleet-of-missile-killing-laser-drones/",
+      "publishedAt": "Fri, 24 Apr 2026 16:00:27 +0000",
+      "summary": "The U.S. military is once again pursuing flying directed energy weapons to counter threats to American airspace.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "ai",
+        "missile",
+        "drone",
+        "energy"
+      ]
+    },
+    {
+      "id": "d89cc8ec",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "Italy forgoes $14 billion deficit spending on defense amid wobbling economy",
+      "url": "https://www.defensenews.com/global/europe/2026/04/24/italy-forgoes-14-billion-deficit-spending-on-defense-amid-wobbling-economy/",
+      "publishedAt": "Fri, 24 Apr 2026 15:16:48 +0000",
+      "summary": "“Today we have other priorities. I have the priority of energy costs and the priority of responding to the needs of citizens,\" said the prime minister.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "ai",
+        "defense",
+        "energy"
+      ]
+    },
+    {
+      "id": "77f89122",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "Three’s company: Trio of US carriers operating in Middle East for first time in decades",
+      "url": "https://www.defensenews.com/news/your-military/2026/04/24/threes-company-trio-of-us-carriers-operating-in-middle-east-for-first-time-in-decades/",
+      "publishedAt": "Fri, 24 Apr 2026 14:47:39 +0000",
+      "summary": "Three U.S. aircraft carriers are operating in Central Command's area of responsibility for the first time since 2003.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "id": "a0b1d88f",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "ArianeGroup studying ballistic-missile production in Germany: Les Echos",
+      "url": "https://www.defensenews.com/global/europe/2026/04/24/arianegroup-studying-ballistic-missile-production-in-germany-les-echos/",
+      "publishedAt": "Fri, 24 Apr 2026 13:10:39 +0000",
+      "summary": "“Everyone in Europe is convinced that we need options for conventional ballistic missile for deep strike given the expansion of conflicts,” Bruneau said.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "ai",
+        "missile"
+      ]
+    },
+    {
+      "id": "aa19a92b",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "NATO eyes Swedish-Canadian jet for AWACS role in shift away from Boeing",
+      "url": "https://www.defensenews.com/global/europe/2026/04/24/nato-eyes-swedish-canadian-jet-for-awacs-role-in-shift-away-from-boeing/",
+      "publishedAt": "Fri, 24 Apr 2026 10:26:42 +0000",
+      "summary": "The political momentum behind the GlobalEye had been building for a while.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "d02ba4eb",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "Australia awards contracts for counter-drone tech based on lasers, interceptors",
+      "url": "https://www.defensenews.com/global/asia-pacific/2026/04/24/australia-awards-contracts-for-counter-drone-tech-based-on-lasers-interceptors/",
+      "publishedAt": "Fri, 24 Apr 2026 09:59:41 +0000",
+      "summary": "Both products will eventually integrate into a command-and-control system developed under the Army’s umbrella Land 156 counter-unmanned aerial system push.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "drone",
+        "rate"
+      ]
+    },
+    {
+      "id": "af4c9bcd",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "US Navy is reviewing cost of future Ford-class carriers to ensure they ‘make sense’",
+      "url": "https://www.defensenews.com/news/your-navy/2026/04/23/us-navy-is-reviewing-cost-of-future-ford-class-carriers-to-ensure-they-make-sense/",
+      "publishedAt": "Thu, 23 Apr 2026 19:01:05 +0000",
+      "summary": "The service is looking at how superior Ford-class carriers are to Nimitz-class carriers, said the recently ousted Navy Secretary John Phelan.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "id": "f7ede032",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "In first, Ukrainian unmanned vessel launches interceptor to knock out Shahed drone",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/04/23/in-first-ukrainian-unmanned-vessel-launches-interceptor-to-knock-out-shahed-drone/",
+      "publishedAt": "Thu, 23 Apr 2026 18:17:26 +0000",
+      "summary": "Ukraine unleashed a powerful new defense against Shahed drones that could blunt Russia's ability to force concessions in future negotiations.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "ai",
+        "power",
+        "defense",
+        "drone"
+      ]
+    },
+    {
+      "id": "3a4ce0b3",
+      "date": "2026-04-25",
+      "sourceId": "defense_news",
+      "sourceName": "Defense News",
+      "sourceReliability": "medium",
+      "title": "US Marine Corps, Navy join forces to combat insufficient amphibious fleet size",
+      "url": "https://www.defensenews.com/news/your-military/2026/04/23/us-marine-corps-navy-join-forces-to-combat-insufficient-amphibious-fleet-size/",
+      "publishedAt": "Thu, 23 Apr 2026 15:27:18 +0000",
+      "summary": "The two services will work together to boost the country's amphibious fleet size and availability after the readiness rate of its ships dropped in 2025.",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "keywords": [
+        "ai",
+        "rate"
+      ]
+    },
+    {
+      "id": "dc19bf5f",
+      "date": "2026-04-25",
+      "sourceId": "eia_today_in_energy",
+      "sourceName": "EIA Today in Energy",
+      "sourceReliability": "high",
+      "title": "Brent crude oil spot prices surge past futures price in April",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=",
+      "publishedAt": "Fri, 24 Apr 2026 09:00:00 EST",
+      "summary": "The Dated Brent spot price increased to a premium of more than $25 per barrel (b) compared with the front-month Brent futures contract in early April. Brent crude oil price benchmarks are widely used by commodities traders, financial market participants, economists, and others to assess changes in global petroleum prices more broadly.",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "c490df46",
+      "date": "2026-04-25",
+      "sourceId": "eia_today_in_energy",
+      "sourceName": "EIA Today in Energy",
+      "sourceReliability": "high",
+      "title": "The 10th U.S. liquefied natural gas export terminal, Golden Pass, ships first cargo",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=67564",
+      "publishedAt": "Thu, 23 Apr 2026  09:00:00 EST",
+      "summary": "On April 22, 2026, Golden Pass LNG-the 10th liquefied natural gas (LNG) terminal in the United States-shipped its first cargo from Train 1, according to the project developer. The shipment left port 23 days after achieving first LNG production in March 2026. The terminal began shipping as geopolitical developments in the Strait of Hormuz have affected over 10 billion cubic feet per day (Bcf/d), or approximately 20%, of global supply. Golden Pass LNG is the only new U.S. LNG export terminal currently expected to begin LNG shipments in 2026.",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "id": "6f677d49",
+      "date": "2026-04-25",
+      "sourceId": "eia_today_in_energy",
+      "sourceName": "EIA Today in Energy",
+      "sourceReliability": "high",
+      "title": "Natural gas inventories at the end of winter heating season were near five-year average",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=67524",
+      "publishedAt": "Tue, 21 Apr 2026 09:00:00 EST",
+      "summary": "We estimate the Lower 48 U.S. states began this natural gas injection season (April&#8211;October) with 1,890 billion cubic feet (Bcf) of working natural gas in storage, based on interpolated data from our Weekly Natural Gas Storage Report. This level was 3% above the previous five-year (2021&#8211;25) average and 3% above last year's end-of-season storage volume.",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "f2c1db7f",
+      "date": "2026-04-25",
+      "sourceId": "eia_today_in_energy",
+      "sourceName": "EIA Today in Energy",
+      "sourceReliability": "high",
+      "title": "China, the United States, and Japan hold most strategic oil inventories in 2025",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=67504",
+      "publishedAt": "Mon, 20 Apr 2026 09:00:00 EST",
+      "summary": "In the 1970s, the United States and other OECD countries established strategic oil stocks aimed at mitigating the impact of supply disruptions. In March 2026, the United States, along with other members of the International Energy Agency, agreed to a coordinated emergency release of strategic oil stocks following the effective closure of the Strait of Hormuz.",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "keywords": [
+        "ai",
+        "china",
+        "rate",
+        "energy"
+      ]
+    },
+    {
+      "id": "b1cfcb75",
+      "date": "2026-04-25",
+      "sourceId": "eia_today_in_energy",
+      "sourceName": "EIA Today in Energy",
+      "sourceReliability": "high",
+      "title": "U.S. natural gas exports to grow nearly 30% by 2027 as LNG facilities ramp up",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=67484",
+      "publishedAt": "Thu, 16 Apr 2026  09:00:00 EST",
+      "summary": "In our latest Short-Term Energy Outlook (STEO), we forecast that U.S. liquefied natural gas (LNG) exports will continue to increase as five LNG export projects start operations and ramp up production by the end of 2027. We also forecast increased natural gas pipeline exports, mainly to Mexico. In our forecast, net exports of U.S. natural gas (exports minus imports) grow 18% to 18.7 billion cubic feet per day (Bcf/d) in 2026. In 2027, net exports increase another 10% to 20.5 Bcf/d.",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "keywords": [
+        "ai",
+        "energy"
+      ]
+    },
+    {
+      "id": "d64246e9",
+      "date": "2026-04-25",
+      "sourceId": "eia_today_in_energy",
+      "sourceName": "EIA Today in Energy",
+      "sourceReliability": "high",
+      "title": "What's in your gasoline? Understanding U.S. motor gasoline formulations",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=67464",
+      "publishedAt": "Wed, 15 Apr 2026 15:00:00 EST",
+      "summary": "Motor gasoline in the United States is a blend of hydrocarbons and chemicals, with specific formulas varying by region and season. To meet federal air quality standards, the U.S. Environmental Protection Agency (EPA) and state regulators require different formulations, depending on air quality and location, which affect performance, cost, and emissions. In addition, warmer summer months require a different gasoline formulation than cooler winter months. Key differences between formulations include octane rating, volatility-commonly measured as Reid vapor pressure (RVP)-and emissions. This year, the EPA will relax federal enforcement of summer RVP standards to help reduce gasoline prices.",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "id": "11d303af",
+      "date": "2026-04-25",
+      "sourceId": "eia_today_in_energy",
+      "sourceName": "EIA Today in Energy",
+      "sourceReliability": "high",
+      "title": "Hydropower generation expected to recover despite snow drought in the West",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=67444",
+      "publishedAt": "Tue, 14 Apr 2026 15:00:00 EST",
+      "summary": "In our April Short-Term Energy Outlook (STEO), we expect U.S. hydropower generation will increase by 5% in 2026 but remain 1.8% below the 10-year average following snow drought conditions in some states. Hydropower generation in 2025 increased to 245 billion kilowatthours (BkWh), about 4 BkWh more than the record-low generation year 2024. In 2026, we expect generation will be 259 BkWh, which would represent 6% of U.S. electricity generation.",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "keywords": [
+        "ai",
+        "power",
+        "energy"
+      ]
+    },
+    {
+      "id": "562f8398",
+      "date": "2026-04-25",
+      "sourceId": "eia_today_in_energy",
+      "sourceName": "EIA Today in Energy",
+      "sourceReliability": "high",
+      "title": "U.S. coal-fired generating capacity retired in 2025 was the least in 15 years",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=67427",
+      "publishedAt": "Mon, 13 Apr 2026 15:00:00 EST",
+      "summary": "During 2025, the U.S. electric power sector retired 2.6 gigawatts (GW) of coal-fired generating capacity at four power plants, the least since 2010. At the beginning of 2025, coal plant operators had planned to retire 8.5 GW of capacity; however, 4.8 GW of planned retirements were delayed to a future year, and the operators of two coal plants (1.1 GW) cancelled plans to retire. In addition, the operators of 1.2 GW of capacity planned for retirement in 2027 cancelled their closure plans, and a facility slated to retire in 2026 has delayed its closure until 2029.",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "keywords": [
+        "power"
+      ]
+    },
+    {
+      "id": "377a710a",
+      "date": "2026-04-25",
+      "sourceId": "eia_today_in_energy",
+      "sourceName": "EIA Today in Energy",
+      "sourceReliability": "high",
+      "title": "Increasing fuel efficiency leads to decreasing gasoline consumption",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=67426",
+      "publishedAt": "Fri, 10 Apr 2026 15:00:00 EST",
+      "summary": "Annual motor gasoline consumption in the United States decreased in 2025 even as vehicle miles traveled (VMT) increased because of increasing fuel efficiency, a trend we forecast will continue in 2026 and 2027. U.S. motor gasoline consumption averaged 8.9 million barrels per day (b/d) in 2025, 1% less than 2024 and 4% less than pre-pandemic demand in 2019. In our April Short-Term Energy Outlook (STEO), we estimate that motor gasoline consumption will continue to decline as forecast fuel efficiency increases and VMT growth slows.",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "keywords": [
+        "energy"
+      ]
+    },
+    {
+      "id": "b7ae8bef",
+      "date": "2026-04-25",
+      "sourceId": "eia_today_in_energy",
+      "sourceName": "EIA Today in Energy",
+      "sourceReliability": "high",
+      "title": "Domestic and international demand drive natural gas production growth",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=67425",
+      "publishedAt": "Wed, 08 Apr 2026 15:00:00 EST",
+      "summary": "In our Annual Energy Outlook 2026 (AEO2026), we project U.S. dry natural gas production, which accounted for 38% of total U.S. energy production in 2025, will increase significantly over the next several decades, meeting growing domestic and international natural gas demand.",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "keywords": [
+        "energy"
+      ]
+    },
+    {
+      "id": "b2a50652",
+      "date": "2026-04-25",
+      "sourceId": "eia_today_in_energy",
+      "sourceName": "EIA Today in Energy",
+      "sourceReliability": "high",
+      "title": "Crude oil and petroleum product prices increased sharply in the first quarter of 2026",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=67424",
+      "publishedAt": "Tue, 07 Apr 2026 09:00:00 EST",
+      "summary": "Crude oil and petroleum product prices increased significantly in the first quarter of 2026 (1Q26), particularly following military action in the Middle East on February 28 and the subsequent de facto closure of the Strait of Hormuz. In this quarterly update, we review petroleum markets price developments in 1Q26, covering crude oil prices, petroleum product prices, and refinery inputs.",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "keywords": [
+        "ai"
+      ]
+    },
+    {
+      "id": "fa47be41",
+      "date": "2026-04-25",
+      "sourceId": "eia_today_in_energy",
+      "sourceName": "EIA Today in Energy",
+      "sourceReliability": "high",
+      "title": "The Middle East Gulf was source for 8% of 2025 U.S. crude oil imports",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=67407",
+      "publishedAt": "Mon, 06 Apr 2026 09:00:00 EST",
+      "summary": "In 2025, the United States imported an average of 490,000 barrels per day (b/d) of crude oil from the Middle East Gulf region&#8212;Bahrain, Iraq, Kuwait, Oman, Qatar, Saudi Arabia, and the United Arab Emirates (UAE). Crude oil imports from the region are primarily medium sour grades of crude oil and flow mainly into the West Coast and Gulf Coast of the United States.",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "keywords": [
+        "ai",
+        "rate"
+      ]
+    },
+    {
+      "id": "284aaf78",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Federal Reserve Board announces approval of application by OceanFirst Financial Corp.",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260424a.htm",
+      "publishedAt": "Fri, 24 Apr 2026 20:00:00 GMT",
+      "summary": "Federal Reserve Board announces approval of application by OceanFirst Financial Corp.",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "2ce93c41",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Federal Reserve Board announces approval of application by Banco de Credito del Peru",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260424b.htm",
+      "publishedAt": "Fri, 24 Apr 2026 20:00:00 GMT",
+      "summary": "Federal Reserve Board announces approval of application by Banco de Credito del Peru",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "e95be044",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Agencies finalize changes to enhance community bank leverage ratio",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20260423a.htm",
+      "publishedAt": "Thu, 23 Apr 2026 19:30:00 GMT",
+      "summary": "Agencies finalize changes to enhance community bank leverage ratio",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "874343fc",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Federal Reserve Board issues enforcement action with former employee of First Financial Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260422a.htm",
+      "publishedAt": "Wed, 22 Apr 2026 15:00:00 GMT",
+      "summary": "Federal Reserve Board issues enforcement action with former employee of First Financial Bank",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "ffd96bcd",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Federal Reserve Board issues enforcement action with Community Bankshares, Inc.",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260416a.htm",
+      "publishedAt": "Thu, 16 Apr 2026 15:00:00 GMT",
+      "summary": "Federal Reserve Board issues enforcement action with Community Bankshares, Inc.",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "9ddfb173",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Minutes of the Board’s discount rate meetings on February 9 and March 18, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260414a.htm",
+      "publishedAt": "Tue, 14 Apr 2026 18:00:00 GMT",
+      "summary": "Minutes of the Board’s discount rate meetings on February 9 and March 18, 2026",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": [
+        "rate"
+      ]
+    },
+    {
+      "id": "724fa97c",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Federal Reserve Board announces approval of application by Burke & Herbert Financial Services Corp.",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260410a.htm",
+      "publishedAt": "Fri, 10 Apr 2026 20:15:00 GMT",
+      "summary": "Federal Reserve Board announces approval of application by Burke & Herbert Financial Services Corp.",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "2d225951",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Federal Reserve Board announces termination of enforcement actions with Crédit Agricole S.A. and Crédit Agricole Corporate and Investment Bank, Mega International Commercial Bank Co., Ltd, and the Goldman Sachs Group, Inc.",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260409a.htm",
+      "publishedAt": "Thu, 9 Apr 2026 15:00:00 GMT",
+      "summary": "Federal Reserve Board announces termination of enforcement actions with Cr&eacute;dit Agricole S.A. and Cr&eacute;dit Agricole Corporate and Investment Bank, Mega International Commercial Bank Co., Ltd, and the Goldman Sachs Group, Inc.",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": [
+        "rate"
+      ]
+    },
+    {
+      "id": "cb48a739",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Minutes of the Federal Open Market Committee, March 17–18, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260408a.htm",
+      "publishedAt": "Wed, 8 Apr 2026 18:00:00 GMT",
+      "summary": "Minutes of the Federal Open Market Committee, March 17–18, 2026",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "2043742d",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Federal Reserve Board invites public comment on proposal that would allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20260408a.htm",
+      "publishedAt": "Wed, 8 Apr 2026 15:30:00 GMT",
+      "summary": "Federal Reserve Board invites public comment on proposal that would allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "1aa48f47",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Federal Reserve Board issues enforcement action with former employee of United Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20260403a.htm",
+      "publishedAt": "Fri, 3 Apr 2026 15:00:00 GMT",
+      "summary": "Federal Reserve Board issues enforcement action with former employee of United Bank",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    },
+    {
+      "id": "8feb19ae",
+      "date": "2026-04-25",
+      "sourceId": "fed_press",
+      "sourceName": "Federal Reserve Press Releases",
+      "sourceReliability": "high",
+      "title": "Federal Reserve Board announces it has made the joint findings with the Office of the Comptroller of the Currency required for the OCC to approve a request by Morgan Stanley Bank, N.A., for an exemption under section 23A of the Federal Reserve Act",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20260326a.htm",
+      "publishedAt": "Thu, 26 Mar 2026 21:00:00 GMT",
+      "summary": "Federal Reserve Board announces it has made the joint findings with the Office of the Comptroller of the Currency required for the OCC to approve a request by Morgan Stanley Bank, N.A., for an exemption under section 23A of the Federal Reserve Act",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "keywords": []
+    }
+  ],
+  "sourceErrors": [],
+  "signals": [
+    {
+      "newsId": "6660bed5",
+      "title": "Rethinking AI TCO: Why Cost per Token Is the Only Metric That Matters",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "changeDirection": "AI value creation is shifting toward lower-cost inference, custom silicon, networking, and energy efficiency.",
+      "horizon": "structural",
+      "affectedIndustries": [
+        "AI accelerators",
+        "cloud infrastructure",
+        "data-center networking",
+        "data centers",
+        "power equipment",
+        "cooling"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers",
+        "electrical equipment",
+        "cooling systems",
+        "utilities"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "importance": 10
+    },
+    {
+      "newsId": "7b45e619",
+      "title": "The US military wants a fleet of missile-killing laser drones",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Security competition is pushing defense spending toward distributed systems, air defense, sensors, and munitions.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "missile defense",
+        "radars",
+        "munitions",
+        "unmanned systems",
+        "sensors",
+        "defense electronics"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers",
+        "defense primes",
+        "munitions suppliers",
+        "sensor and radar vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements"
+      ],
+      "importance": 10
+    },
+    {
+      "newsId": "d02ba4eb",
+      "title": "Australia awards contracts for counter-drone tech based on lasers, interceptors",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Security competition is pushing defense spending toward distributed systems, air defense, sensors, and munitions.",
+      "horizon": "cyclical",
+      "affectedIndustries": [
+        "unmanned systems",
+        "sensors",
+        "defense electronics",
+        "banks",
+        "real estate",
+        "long-duration growth"
+      ],
+      "beneficiaries": [
+        "defense primes",
+        "munitions suppliers",
+        "sensor and radar vendors"
+      ],
+      "pressuredGroups": [
+        "long-duration growth assets",
+        "leveraged balance sheets"
+      ],
+      "followUpMetrics": [
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements"
+      ],
+      "importance": 10
+    },
+    {
+      "newsId": "f7ede032",
+      "title": "In first, Ukrainian unmanned vessel launches interceptor to knock out Shahed drone",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Compute growth is turning electricity, cooling, and grid access into strategic bottlenecks.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "utilities",
+        "electrical equipment",
+        "grid infrastructure",
+        "defense primes",
+        "aerospace",
+        "munitions",
+        "unmanned systems",
+        "sensors",
+        "defense electronics"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers",
+        "electrical equipment",
+        "cooling systems",
+        "utilities",
+        "defense primes",
+        "munitions suppliers",
+        "sensor and radar vendors"
+      ],
+      "pressuredGroups": [
+        "data-center developers without secured power"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "importance": 10
+    },
+    {
+      "newsId": "f2c1db7f",
+      "title": "China, the United States, and Japan hold most strategic oil inventories in 2025",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "cyclical",
+      "affectedIndustries": [
+        "banks",
+        "real estate",
+        "long-duration growth"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "long-duration growth assets",
+        "leveraged balance sheets"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 10
+    },
+    {
+      "newsId": "11d303af",
+      "title": "Hydropower generation expected to recover despite snow drought in the West",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "changeDirection": "Compute growth is turning electricity, cooling, and grid access into strategic bottlenecks.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "utilities",
+        "electrical equipment",
+        "grid infrastructure"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers",
+        "electrical equipment",
+        "cooling systems",
+        "utilities"
+      ],
+      "pressuredGroups": [
+        "data-center developers without secured power"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "importance": 10
+    },
+    {
+      "newsId": "615117e3",
+      "title": "OpenAI’s New GPT-5.5 Powers Codex on NVIDIA Infrastructure — and NVIDIA Is Already Putting It to Work",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "changeDirection": "Compute growth is turning electricity, cooling, and grid access into strategic bottlenecks.",
+      "horizon": "structural",
+      "affectedIndustries": [
+        "utilities",
+        "electrical equipment",
+        "grid infrastructure"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers",
+        "electrical equipment",
+        "cooling systems",
+        "utilities"
+      ],
+      "pressuredGroups": [
+        "data-center developers without secured power"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "importance": 9
+    },
+    {
+      "newsId": "920aa618",
+      "title": "NVIDIA and Google Cloud Collaborate to Advance Agentic and Physical AI",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "cyclical",
+      "affectedIndustries": [
+        "banks",
+        "real estate",
+        "long-duration growth"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "long-duration growth assets",
+        "leveraged balance sheets"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 9
+    },
+    {
+      "newsId": "24e03193",
+      "title": "Autonomous AI at Scale: Adobe Agents Unlock Breakthrough Creative Intelligence With NVIDIA and WPP",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "cyclical",
+      "affectedIndustries": [
+        "banks",
+        "real estate",
+        "long-duration growth"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "long-duration growth assets",
+        "leveraged balance sheets",
+        "general-purpose accelerator incumbents if substitution accelerates"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 9
+    },
+    {
+      "newsId": "9574d35e",
+      "title": "New Adobe Premiere Color Grading Mode Accelerated on NVIDIA GPUs",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "cyclical",
+      "affectedIndustries": [
+        "banks",
+        "real estate",
+        "long-duration growth"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "long-duration growth assets",
+        "leveraged balance sheets"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 9
+    },
+    {
+      "newsId": "d89cc8ec",
+      "title": "Italy forgoes $14 billion deficit spending on defense amid wobbling economy",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Security competition is pushing defense spending toward distributed systems, air defense, sensors, and munitions.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "defense primes",
+        "aerospace",
+        "munitions"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers",
+        "defense primes",
+        "munitions suppliers",
+        "sensor and radar vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements"
+      ],
+      "importance": 9
+    },
+    {
+      "newsId": "fa47be41",
+      "title": "The Middle East Gulf was source for 8% of 2025 U.S. crude oil imports",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "cyclical",
+      "affectedIndustries": [
+        "banks",
+        "real estate",
+        "long-duration growth"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "long-duration growth assets",
+        "leveraged balance sheets"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 9
+    },
+    {
+      "newsId": "f84d30c0",
+      "title": "Tag, You’re It: GeForce NOW Levels Up Game Discovery With Xbox Game Pass and Ubisoft+ Labels",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "changeDirection": "Compute growth is turning electricity, cooling, and grid access into strategic bottlenecks.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "utilities",
+        "electrical equipment",
+        "grid infrastructure"
+      ],
+      "beneficiaries": [
+        "electrical equipment",
+        "cooling systems",
+        "utilities"
+      ],
+      "pressuredGroups": [
+        "data-center developers without secured power"
+      ],
+      "followUpMetrics": [
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "importance": 8
+    },
+    {
+      "newsId": "a0b1d88f",
+      "title": "ArianeGroup studying ballistic-missile production in Germany: Les Echos",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Security competition is pushing defense spending toward distributed systems, air defense, sensors, and munitions.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "missile defense",
+        "radars",
+        "munitions"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers",
+        "defense primes",
+        "munitions suppliers",
+        "sensor and radar vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements"
+      ],
+      "importance": 8
+    },
+    {
+      "newsId": "3a4ce0b3",
+      "title": "US Marine Corps, Navy join forces to combat insufficient amphibious fleet size",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Security competition is pushing defense spending toward distributed systems, air defense, sensors, and munitions.",
+      "horizon": "cyclical",
+      "affectedIndustries": [
+        "banks",
+        "real estate",
+        "long-duration growth"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "long-duration growth assets",
+        "leveraged balance sheets"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 8
+    },
+    {
+      "newsId": "562f8398",
+      "title": "U.S. coal-fired generating capacity retired in 2025 was the least in 15 years",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "changeDirection": "Compute growth is turning electricity, cooling, and grid access into strategic bottlenecks.",
+      "horizon": "structural",
+      "affectedIndustries": [
+        "utilities",
+        "electrical equipment",
+        "grid infrastructure"
+      ],
+      "beneficiaries": [
+        "electrical equipment",
+        "cooling systems",
+        "utilities"
+      ],
+      "pressuredGroups": [
+        "data-center developers without secured power"
+      ],
+      "followUpMetrics": [
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "importance": 8
+    },
+    {
+      "newsId": "9ddfb173",
+      "title": "Minutes of the Board’s discount rate meetings on February 9 and March 18, 2026",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "cyclical",
+      "affectedIndustries": [
+        "banks",
+        "real estate",
+        "long-duration growth"
+      ],
+      "beneficiaries": [
+        "companies with pricing power or policy support"
+      ],
+      "pressuredGroups": [
+        "long-duration growth assets",
+        "leveraged balance sheets"
+      ],
+      "followUpMetrics": [],
+      "importance": 8
+    },
+    {
+      "newsId": "2d225951",
+      "title": "Federal Reserve Board announces termination of enforcement actions with Crédit Agricole S.A. and Crédit Agricole Corporate and Investment Bank, Mega International Commercial Bank Co., Ltd, and the Goldman Sachs Group, Inc.",
+      "domains": [
+        "macro",
+        "policy"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "cyclical",
+      "affectedIndustries": [
+        "banks",
+        "real estate",
+        "long-duration growth"
+      ],
+      "beneficiaries": [
+        "companies with pricing power or policy support"
+      ],
+      "pressuredGroups": [
+        "long-duration growth assets",
+        "leveraged balance sheets"
+      ],
+      "followUpMetrics": [],
+      "importance": 8
+    },
+    {
+      "newsId": "5369f336",
+      "title": "National Robotics Week — Latest Physical AI Research, Breakthroughs and Resources",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "changeDirection": "This item may affect sector expectations, policy incentives, or capital allocation.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 7
+    },
+    {
+      "newsId": "269454bb",
+      "title": "Why the US Marine Corps wants a new anti-tank loitering munition",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Security competition is pushing defense spending toward distributed systems, air defense, sensors, and munitions.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "unmanned systems",
+        "sensors",
+        "defense electronics"
+      ],
+      "beneficiaries": [
+        "defense primes",
+        "munitions suppliers",
+        "sensor and radar vendors"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements"
+      ],
+      "importance": 7
+    },
+    {
+      "newsId": "b1cfcb75",
+      "title": "U.S. natural gas exports to grow nearly 30% by 2027 as LNG facilities ramp up",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 6
+    },
+    {
+      "newsId": "d6375c06",
+      "title": "Making Sense of the Early Universe",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "changeDirection": "This item may affect sector expectations, policy incentives, or capital allocation.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 5
+    },
+    {
+      "newsId": "cfcf8d02",
+      "title": "From Rainforests to Recycling Plants: 5 Ways NVIDIA AI Is Protecting the Planet",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "changeDirection": "This item may affect sector expectations, policy incentives, or capital allocation.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 5
+    },
+    {
+      "newsId": "4c4a0619",
+      "title": "NVIDIA and Partners Showcase the Future of AI-Driven Manufacturing at Hannover Messe 2026",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "changeDirection": "This item may affect sector expectations, policy incentives, or capital allocation.",
+      "horizon": "cyclical",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 5
+    },
+    {
+      "newsId": "5a4ee13e",
+      "title": "No Need for Space Gear — Capcom’s ‘PRAGMATA’ Joins GeForce NOW on Launch Day",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "changeDirection": "This item may affect sector expectations, policy incentives, or capital allocation.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 5
+    },
+    {
+      "newsId": "9a764624",
+      "title": "Strength and Destiny Collide: ‘Samson: A Tyndalston Story’ Arrives in the Cloud",
+      "domains": [
+        "technology",
+        "ai",
+        "semiconductors"
+      ],
+      "changeDirection": "This item may affect sector expectations, policy incentives, or capital allocation.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 5
+    },
+    {
+      "newsId": "857ad9ff",
+      "title": "Ukraine to field 25,000 ground robots in push to replace soldiers for frontline logistics",
+      "domains": [
+        "defense",
+        "geopolitics"
+      ],
+      "changeDirection": "Security competition is pushing defense spending toward distributed systems, air defense, sensors, and munitions.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 5
+    },
+    {
+      "newsId": "c490df46",
+      "title": "The 10th U.S. liquefied natural gas export terminal, Golden Pass, ships first cargo",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 5
+    },
+    {
+      "newsId": "d64246e9",
+      "title": "What's in your gasoline? Understanding U.S. motor gasoline formulations",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "AI compute suppliers",
+        "cloud platforms",
+        "networking suppliers"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "importance": 5
+    },
+    {
+      "newsId": "377a710a",
+      "title": "Increasing fuel efficiency leads to decreasing gasoline consumption",
+      "domains": [
+        "energy",
+        "macro"
+      ],
+      "changeDirection": "Macro policy is changing discount rates, liquidity conditions, and sector leadership.",
+      "horizon": "event",
+      "affectedIndustries": [
+        "broad market"
+      ],
+      "beneficiaries": [
+        "companies with pricing power or policy support"
+      ],
+      "pressuredGroups": [
+        "businesses relying on yesterday's cost assumptions"
+      ],
+      "followUpMetrics": [],
+      "importance": 5
+    }
+  ],
+  "themes": [
+    {
+      "id": "ai_inference_infrastructure",
+      "name": "AI Inference Infrastructure",
+      "status": "active",
+      "conviction": "strong",
+      "horizon": "structural",
+      "keyClaim": "As AI usage scales, value shifts toward cheaper inference, accelerators, networking, memory, and software that lower serving cost.",
+      "relatedDomains": [
+        "technology",
+        "ai",
+        "semiconductors",
+        "defense",
+        "geopolitics",
+        "energy",
+        "macro"
+      ],
+      "supportingNewsIds": [
+        "7b45e619",
+        "d02ba4eb",
+        "f7ede032",
+        "d89cc8ec",
+        "a0b1d88f",
+        "3a4ce0b3",
+        "269454bb",
+        "857ad9ff",
+        "3723e31a",
+        "77f89122",
+        "af4c9bcd",
+        "aa19a92b",
+        "6660bed5",
+        "f2c1db7f",
+        "11d303af",
+        "615117e3",
+        "920aa618",
+        "24e03193",
+        "9574d35e",
+        "fa47be41",
+        "5369f336",
+        "b1cfcb75",
+        "d6375c06",
+        "cfcf8d02",
+        "4c4a0619",
+        "5a4ee13e",
+        "9a764624",
+        "c490df46",
+        "d64246e9"
+      ],
+      "relatedEtfs": [
+        "SMH",
+        "SOXX",
+        "VGT",
+        "AIQ"
+      ],
+      "relatedStocks": [
+        "NVDA",
+        "AVGO",
+        "AMD",
+        "TSM",
+        "ASML",
+        "MU",
+        "MRVL"
+      ],
+      "risks": [
+        "Hyperscaler capex slows",
+        "custom ASICs pressure margins",
+        "valuation already discounts strong growth"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue",
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements"
+      ],
+      "lastUpdated": "2026-04-25"
+    },
+    {
+      "id": "data_center_power_cooling",
+      "name": "Data-Center Power and Cooling Bottleneck",
+      "status": "active",
+      "conviction": "strong",
+      "horizon": "structural",
+      "keyClaim": "AI and cloud growth are making secured power, cooling, transformers, and grid interconnection scarce strategic assets.",
+      "relatedDomains": [
+        "technology",
+        "ai",
+        "semiconductors",
+        "defense",
+        "geopolitics",
+        "energy",
+        "macro",
+        "policy"
+      ],
+      "supportingNewsIds": [
+        "f7ede032",
+        "9ddfb173",
+        "2d225951",
+        "284aaf78",
+        "2ce93c41",
+        "e95be044",
+        "874343fc",
+        "ffd96bcd",
+        "724fa97c",
+        "cb48a739",
+        "2043742d",
+        "1aa48f47",
+        "8feb19ae",
+        "aa19a92b",
+        "6660bed5",
+        "11d303af",
+        "615117e3",
+        "f84d30c0",
+        "562f8398",
+        "377a710a"
+      ],
+      "relatedEtfs": [
+        "VGT",
+        "SMH",
+        "GRID"
+      ],
+      "relatedStocks": [
+        "VRT",
+        "ETN",
+        "PWR",
+        "CEG",
+        "NEE"
+      ],
+      "risks": [
+        "Permitting delays",
+        "project cancellations",
+        "equipment backlogs normalize"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "lastUpdated": "2026-04-25"
+    },
+    {
+      "id": "defense_rearmament",
+      "name": "Defense Rearmament and Distributed Warfare",
+      "status": "active",
+      "conviction": "strong",
+      "horizon": "event",
+      "keyClaim": "Geopolitical competition is increasing demand for air defense, missiles, drones, sensors, cyber, and resilient supply chains.",
+      "relatedDomains": [
+        "defense",
+        "geopolitics"
+      ],
+      "supportingNewsIds": [
+        "7b45e619",
+        "d02ba4eb",
+        "f7ede032",
+        "d89cc8ec",
+        "a0b1d88f",
+        "3a4ce0b3",
+        "269454bb",
+        "857ad9ff",
+        "3723e31a",
+        "77f89122",
+        "af4c9bcd",
+        "aa19a92b"
+      ],
+      "relatedEtfs": [
+        "ITA",
+        "XAR",
+        "PPA"
+      ],
+      "relatedStocks": [
+        "LMT",
+        "RTX",
+        "NOC",
+        "GD",
+        "LHX"
+      ],
+      "risks": [
+        "Budget delays",
+        "peace negotiations reduce urgency",
+        "program execution failures"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times",
+        "defense budget authorization",
+        "munitions backlog",
+        "NATO procurement announcements",
+        "data-center power contracts",
+        "electrical equipment backlog",
+        "utility interconnection queue"
+      ],
+      "lastUpdated": "2026-04-25"
+    },
+    {
+      "id": "macro_policy_regime",
+      "name": "Macro and Policy Regime Shift",
+      "status": "active",
+      "conviction": "strong",
+      "horizon": "cyclical",
+      "keyClaim": "Rates, industrial policy, tariffs, and export controls can redirect capital flows and change sector leadership.",
+      "relatedDomains": [
+        "energy",
+        "macro",
+        "technology",
+        "ai",
+        "semiconductors",
+        "policy"
+      ],
+      "supportingNewsIds": [
+        "f7ede032",
+        "9ddfb173",
+        "2d225951",
+        "284aaf78",
+        "2ce93c41",
+        "e95be044",
+        "874343fc",
+        "ffd96bcd",
+        "724fa97c",
+        "cb48a739",
+        "2043742d",
+        "1aa48f47",
+        "8feb19ae",
+        "aa19a92b",
+        "f2c1db7f",
+        "920aa618",
+        "24e03193",
+        "9574d35e",
+        "fa47be41",
+        "5369f336",
+        "b1cfcb75",
+        "d6375c06",
+        "cfcf8d02",
+        "4c4a0619",
+        "5a4ee13e",
+        "9a764624",
+        "c490df46",
+        "d64246e9",
+        "377a710a"
+      ],
+      "relatedEtfs": [
+        "XLI",
+        "XLF",
+        "IWM",
+        "TLT"
+      ],
+      "relatedStocks": [
+        "JPM",
+        "CAT",
+        "DE",
+        "HON"
+      ],
+      "risks": [
+        "Policy reversals",
+        "market overreaction",
+        "macro data contradicts the policy narrative"
+      ],
+      "followUpMetrics": [
+        "hyperscaler capex",
+        "AI inference cost per token",
+        "accelerator lead times"
+      ],
+      "lastUpdated": "2026-04-25"
+    }
+  ],
+  "mappings": [
+    {
+      "themeId": "ai_inference_infrastructure",
+      "themeName": "AI Inference Infrastructure",
+      "etfs": [
+        {
+          "ticker": "SMH",
+          "name": "VanEck Semiconductor ETF",
+          "assetType": "ETF",
+          "category": "core",
+          "themes": [
+            "ai_inference_infrastructure",
+            "semiconductors"
+          ],
+          "reason": "Broad semiconductor exposure tied to AI compute, inference, HBM, foundry, and equipment demand.",
+          "risk": "High valuation sensitivity, semiconductor cycle risk, export-control shocks.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "VGT",
+          "name": "Vanguard Information Technology ETF",
+          "assetType": "ETF",
+          "category": "core",
+          "themes": [
+            "software_platforms",
+            "ai_productivity"
+          ],
+          "reason": "Low-cost broad US information-technology exposure for platform and software monetization themes.",
+          "risk": "Mega-cap concentration and sensitivity to rate-driven multiple compression.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "stocks": [
+        {
+          "ticker": "NVDA",
+          "name": "NVIDIA",
+          "assetType": "Stock",
+          "category": "core",
+          "themes": [
+            "ai_inference_infrastructure",
+            "semiconductors"
+          ],
+          "reason": "Central supplier of accelerated compute, networking, and software stack for AI training and inference.",
+          "risk": "Expectations are high; hyperscaler capex slowdown or ASIC substitution could pressure growth.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "AVGO",
+          "name": "Broadcom",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "custom_ai_asic",
+            "networking"
+          ],
+          "reason": "Custom silicon and networking exposure as hyperscalers optimize inference cost and throughput.",
+          "risk": "Customer concentration and execution risk around custom accelerator programs.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "exposureNote": "Core names provide direct exposure, but position sizing should reflect valuation and capex-cycle risk."
+    },
+    {
+      "themeId": "data_center_power_cooling",
+      "themeName": "Data-Center Power and Cooling Bottleneck",
+      "etfs": [
+        {
+          "ticker": "SMH",
+          "name": "VanEck Semiconductor ETF",
+          "assetType": "ETF",
+          "category": "core",
+          "themes": [
+            "ai_inference_infrastructure",
+            "semiconductors"
+          ],
+          "reason": "Broad semiconductor exposure tied to AI compute, inference, HBM, foundry, and equipment demand.",
+          "risk": "High valuation sensitivity, semiconductor cycle risk, export-control shocks.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "VGT",
+          "name": "Vanguard Information Technology ETF",
+          "assetType": "ETF",
+          "category": "core",
+          "themes": [
+            "software_platforms",
+            "ai_productivity"
+          ],
+          "reason": "Low-cost broad US information-technology exposure for platform and software monetization themes.",
+          "risk": "Mega-cap concentration and sensitivity to rate-driven multiple compression.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "stocks": [
+        {
+          "ticker": "VRT",
+          "name": "Vertiv",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "data_center_power_cooling"
+          ],
+          "reason": "Power and thermal infrastructure supplier for high-density data centers.",
+          "risk": "Backlog quality, supply constraints, and valuation risk if data-center buildout expectations cool.",
+          "lastReviewed": "2026-04-25"
+        },
+        {
+          "ticker": "ETN",
+          "name": "Eaton",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "electrification",
+            "grid_infrastructure"
+          ],
+          "reason": "Electrical equipment exposure to grid upgrades, data centers, industrial electrification, and resilience spending.",
+          "risk": "Industrial cycle sensitivity and margin risk if order growth normalizes.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "exposureNote": "This theme is less about model quality and more about physical bottlenecks: power, cooling, grid access, and equipment backlog."
+    },
+    {
+      "themeId": "defense_rearmament",
+      "themeName": "Defense Rearmament and Distributed Warfare",
+      "etfs": [],
+      "stocks": [
+        {
+          "ticker": "LMT",
+          "name": "Lockheed Martin",
+          "assetType": "Stock",
+          "category": "satellite",
+          "themes": [
+            "defense_rearmament",
+            "missile_defense"
+          ],
+          "reason": "Prime defense exposure to missile defense, aircraft, space, and allied rearmament spending.",
+          "risk": "Budget timing, program execution, and political procurement risk.",
+          "lastReviewed": "2026-04-25"
+        }
+      ],
+      "exposureNote": "ETF exposure can reduce program-specific risk; single names require monitoring budget timing and backlog quality."
+    }
+  ],
+  "risks": [
+    {
+      "themeId": "ai_inference_infrastructure",
+      "themeName": "AI Inference Infrastructure",
+      "counterArguments": [
+        "The narrative may already be reflected in prices.",
+        "Revenue exposure may be weaker than the headline theme suggests.",
+        "Hyperscalers may optimize capex faster than suppliers expect.",
+        "Custom ASICs could redistribute profit pools."
+      ],
+      "overheatingSignals": [
+        "Theme conviction is strong; compare that with price momentum before adding exposure.",
+        "ETF inflows accelerate while earnings revisions stop improving.",
+        "Companies start using the theme heavily in marketing without matching order or margin evidence."
+      ],
+      "waitFor": [
+        "Evidence in hyperscaler capex",
+        "Evidence in AI inference cost per token",
+        "Evidence in accelerator lead times",
+        "Evidence in data-center power contracts",
+        "Evidence in electrical equipment backlog"
+      ]
+    },
+    {
+      "themeId": "data_center_power_cooling",
+      "themeName": "Data-Center Power and Cooling Bottleneck",
+      "counterArguments": [
+        "The narrative may already be reflected in prices.",
+        "Revenue exposure may be weaker than the headline theme suggests.",
+        "Power constraints can delay projects rather than immediately increase supplier revenue.",
+        "Backlogs may normalize after a buildout surge."
+      ],
+      "overheatingSignals": [
+        "Theme conviction is strong; compare that with price momentum before adding exposure.",
+        "ETF inflows accelerate while earnings revisions stop improving.",
+        "Companies start using the theme heavily in marketing without matching order or margin evidence."
+      ],
+      "waitFor": [
+        "Evidence in hyperscaler capex",
+        "Evidence in AI inference cost per token",
+        "Evidence in accelerator lead times",
+        "Evidence in data-center power contracts",
+        "Evidence in electrical equipment backlog"
+      ]
+    },
+    {
+      "themeId": "defense_rearmament",
+      "themeName": "Defense Rearmament and Distributed Warfare",
+      "counterArguments": [
+        "The narrative may already be reflected in prices.",
+        "Revenue exposure may be weaker than the headline theme suggests.",
+        "Budget authorization does not always translate into timely procurement.",
+        "Program-specific execution risk can overwhelm the macro thesis."
+      ],
+      "overheatingSignals": [
+        "Theme conviction is strong; compare that with price momentum before adding exposure.",
+        "ETF inflows accelerate while earnings revisions stop improving.",
+        "Companies start using the theme heavily in marketing without matching order or margin evidence."
+      ],
+      "waitFor": [
+        "Evidence in hyperscaler capex",
+        "Evidence in AI inference cost per token",
+        "Evidence in accelerator lead times",
+        "Evidence in defense budget authorization",
+        "Evidence in munitions backlog"
+      ]
+    },
+    {
+      "themeId": "macro_policy_regime",
+      "themeName": "Macro and Policy Regime Shift",
+      "counterArguments": [
+        "The narrative may already be reflected in prices.",
+        "Revenue exposure may be weaker than the headline theme suggests."
+      ],
+      "overheatingSignals": [
+        "Theme conviction is strong; compare that with price momentum before adding exposure.",
+        "ETF inflows accelerate while earnings revisions stop improving.",
+        "Companies start using the theme heavily in marketing without matching order or margin evidence."
+      ],
+      "waitFor": [
+        "Evidence in hyperscaler capex",
+        "Evidence in AI inference cost per token",
+        "Evidence in accelerator lead times"
+      ]
+    }
+  ],
+  "predictionsOpened": [],
+  "feedback": [],
+  "reportPath": "/Users/indegser/Github/investement/memory/daily_briefs/2026-04-25.md"
+}
