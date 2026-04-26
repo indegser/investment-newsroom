@@ -1,0 +1,359 @@
+{
+  "id": "social_image_2026-04-25T06-53-21-929Z",
+  "createdAt": "2026-04-25T06:53:21.930Z",
+  "input": {
+    "text": "# 데일리 브리프: 2026-04-25 - 데이터센터 전력/냉각 병목\n작성 시각: 2026-04-25T05:33:03.686Z\n## 오늘의 요약\n\n오늘 가장 중요한 변화 신호는 **데이터센터 전력/냉각 병목**다. 관련 뉴스는 [1](?hash=fn-1), [2](?hash=fn-2), [3](?hash=fn-3), [4](?hash=fn-4)에서 확인되며, 단일 사건보다 같은 방향의 신호가 반복되는지가 중요하다.\n\n관찰된 주요 테마는 데이터센터 전력/냉각 병목이다. 데이터센터 전력/냉각 병목의 시간축은 **구조적 변화, 보통 3년 이상 지속될 수 있는 방향성**로 본다. 즉, 오늘의 가격 반응보다 산업 구조와 예산 배분이 어떻게 바뀌는지 추적해야 한다.\n\n투자 후보는 ETF로는 [SMH](https://finance.yahoo.com/quote/SMH), [VGT](https://finance.yahoo.com/quote/VGT), [GRID](https://finance.yahoo.com/quote/GRID), 개별주로는 [ETN](https://finance.yahoo.com/quote/ETN), [VRT](https://finance.yahoo.com/quote/VRT)이다.\n\n가장 중요한 반론은 전력 제약은 공급사 매출 증가보다 데이터센터 프로젝트 지연으로 먼저 나타날 수 있다. 당분간 봐야 할 지표는 데이터센터 전력 계약, 전력 장비 수주잔고, 전력망 접속 대기열이다.\n\n## 주요 테마\n\n### 데이터센터 전력/냉각 병목\n\nAI와 클라우드 성장은 확보된 전력, 냉각, 변압기, 전력망 접속을 희소한 전략 자산으로 만들고 있다. 데이터센터를 더 짓고 싶어도 전력과 냉각이 부족하면 성장이 막히므로, 물리 인프라 기업이 핵심 병목이 될 수 있다는 뜻이다. 이 판단의 확신도는 **강함**이고, 시간축은 **구조적 변화, 보통 3년 이상 지속될 수 있는 방향성**이다. 근거로 삼은 주요 뉴스는 [1](?hash=fn-1), [2](?hash=fn-2), [3](?hash=fn-3), [4](?hash=fn-4)이다.\n\n투자 후보는 ETF [SMH](https://finance.yahoo.com/quote/SMH), [VGT](https://finance.yahoo.com/quote/VGT), [GRID](https://finance.yahoo.com/quote/GRID), 개별주 [ETN](https://finance.yahoo.com/quote/ETN), [VRT](https://finance.yahoo.com/quote/VRT)이다. 이 테마의 핵심은 모델 성능보다 물리적 병목이다. 전력, 냉각, 전력망 접속, 장비 수주잔고를 봐야 한다.\n\n반론은 전력 제약은 공급사 매출 증가보다 데이터센터 프로젝트 지연으로 먼저 나타날 수 있다. 전력 장비와 냉각 설비 수요가 선주문으로 당겨진 뒤 수주잔고가 정상화될 수 있다. 인허가, 전력망 접속, 주민 반발이 설비 투자 속도를 늦출 수 있다. 이 테마는 데이터센터 전력 계약에서 확인 가능한 증거, 전력 장비 수주잔고에서 확인 가능한 증거, 전력망 접속 대기열에서 확인 가능한 증거를 확인하면서 추적한다.\n\n## 체크포인트\n\n- [데이터센터 전력 계약](../../checkpoint_reviews/2026-04-25/chk_e61f264e.md): 데이터센터 전력 확보가 실제 계약으로 이어지는지 본다. 매주 확인하며, 다음 업데이트 예정일은 2026-05-02이다.\n- [전력 장비 수주잔고](../../checkpoint_reviews/2026-04-25/chk_fa785403.md): 전력 장비 수주잔고가 물리 인프라 병목을 보여주는지 본다. 매월 확인하며, 다음 업데이트 예정일은 2026-05-25이다.\n- [전력망 접속 대기열](../../checkpoint_reviews/2026-04-25/chk_ee261cc7.md): 전력망 접속 대기열이 데이터센터 확장의 제약으로 남는지 본다. 매주 확인하며, 다음 업데이트 예정일은 2026-05-02이다.\n\n## 각주\n\n- [1] NVIDIA Blog, [Rethinking AI TCO: Why Cost per Token Is the Only Metric That Matters](https://blogs.nvidia.com/blog/lowest-token-cost-ai-factories/) - AI 사용량 증가가 칩, 메모리, 네트워킹, 추론 비용 절감 경쟁으로 이어지는지 확인할 수 있다.\n- [2] Google News: Quantum Computing, [Nvidia’s Quantum Strategy Is Shifting Market Power Toward A Lesser‑Known Player - Forbes](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOFg4dGRlWmhUNmN1ZW9NdG1oZEVRR1RHUUh2VG9lb285U3VqTmpDRHdnZUFkbHptc196RkpiRGRya2EzYU1ld2ptRWNRLVQ3MHpkQnhjbXNBbEpHTEN1UC1xanBhS1Z6U0NDWktOUW9pd3lpdFFCUFVXMENMTW9vcnl1VVBJNHBSaUpqajY0TUFjRHZZQ3BjclNJOWh3eV9ENWo0Rjk0Z3pUSTZGTnBwbXR3Y3BhUGdOT2JuZm5XRjhmVnhIMmlyYw?oc=5) - AI와 클라우드의 병목이 소프트웨어가 아니라 전력, 냉각, 전력망 같은 물리 인프라로 옮겨가는 신호일 수 있다.\n- [3] Google News: AI Inference Infrastructure, [Inference pushes AI out of the data center - TechRadar](https://news.google.com/rss/articles/CBMifEFVX3lxTE9UQ2d4cGY5ZFZJYXk2NVROMzNpcTcyVWNaU0llbkt4eW5RZEdpMkNHWnd5N3BjRU9oQXJfTFNDQjBZOUpOTHR3QVhoc3dJMXYxeHpyTC14QUg3cUFzS1JJQUFrMW8xQV8zTU5vUUtFMEU2ZG10RWpBcEhwNHE?oc=5) - AI 사용량 증가가 칩, 메모리, 네트워킹, 추론 비용 절감 경쟁으로 이어지는지 확인할 수 있다.\n- [4] Google News: AI Inference Infrastructure, [Small, connected data centers will power AI, a builder says - Facilities Dive](https://news.google.com/rss/articles/CBMiowFBVV95cUxNSi1GeXNtdmNCcG9IM2phQktCWWJJcGlLanhJSTVNSW5DZUthdkpzT0hLX3BLRDd3RFZSLXBsaFdkYkVwR0JCX2pwanZnZlM3YnVyQjJBOE5rdEQzTGlIMFBWV1Z4QXNMRG9GT00tTlZQVk5QZlBqREtNN2k0dVBPYVQzZHlIWm1aSDhmNlRqcXZmN1lwb1VQbUtWOEZ4Z2gzTUxj?oc=5) - AI와 클라우드의 병목이 소프트웨어가 아니라 전력, 냉각, 전력망 같은 물리 인프라로 옮겨가는 신호일 수 있다.\n- [5] EIA Today in Energy, [U.S. coal-fired generating capacity retired in 2025 was the least in 15 years](https://www.eia.gov/todayinenergy/detail.php?id=67427) - AI와 클라우드의 병목이 소프트웨어가 아니라 전력, 냉각, 전력망 같은 물리 인프라로 옮겨가는 신호일 수 있다.",
+    "platform": "instagram",
+    "aspect": "portrait",
+    "generate": false,
+    "model": "gpt-image-1.5",
+    "quality": "low",
+    "variants": 4,
+    "mode": "direction"
+  },
+  "insight": {
+    "subject": "data center power, cooling, and grid bottlenecks",
+    "tension": "large capital spending chasing uncertain returns",
+    "audience": "fast-scrolling social readers who need one strong visual hook",
+    "mood": "intellectual, modern, clear, quietly technological",
+    "keywords": [
+      "가장",
+      "중요한",
+      "변화",
+      "신호는",
+      "데이터센터",
+      "전력",
+      "냉각",
+      "병목",
+      "에서",
+      "확인되며",
+      "단일",
+      "사건보다"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "metaphor_bca6da00",
+      "title": "Newsprint Evidence",
+      "metaphor": "a concrete editorial evidence collage built from server rack fragment, power transformer, thick cable and one supporting object from cooling pipe, utility pole, substation component",
+      "composition": "close-cropped documentary still life, tactile real-world fragments, strong asymmetry, magazine evidence board feel; tall portrait crop with strong vertical drama",
+      "palette": [
+        "olive primary",
+        "aged newsprint gray",
+        "charcoal",
+        "warm ivory",
+        "restrained wine accent"
+      ],
+      "texture": [
+        "newspaper grain",
+        "soft halftone",
+        "photo cutout edges"
+      ],
+      "avoid": [
+        "no text",
+        "no letters",
+        "no headline",
+        "no logo",
+        "no watermark",
+        "not a stock photo",
+        "no smiling office workers",
+        "no corporate handshake",
+        "no glossy 3d render",
+        "no generic laptop scene",
+        "no cinematic fantasy",
+        "no dystopian scene",
+        "no apocalyptic mood",
+        "no disaster imagery",
+        "no smoky dark atmosphere",
+        "no dense machinery",
+        "no crowded composition",
+        "no horror mood",
+        "no aggressive red warning graphics",
+        "no plain white empty background",
+        "no sterile product mockup background",
+        "literal article screenshot",
+        "photorealistic portrait",
+        "overly detailed background",
+        "busy infographic",
+        "flat icon-only poster",
+        "abstract symbols only"
+      ],
+      "conceptCritique": [
+        "Pass 1 relevance: uses multiple concrete objects tied to the article instead of a generic investing metaphor.",
+        "Pass 2 failure modes: explicitly blocks the most likely weak generic outputs for this lane.",
+        "Pass 3 brand fit: keeps olive primary with restrained burgundy/wine accent.",
+        "Pass 4 mobile read: has a dominant composition that should read at social size."
+      ]
+    },
+    {
+      "id": "metaphor_ef19b753",
+      "title": "Infrastructure Bottleneck Still Life",
+      "metaphor": "a physical bottleneck still life where server rack fragment, power transformer, thick cable press against cooling pipe, utility pole, substation component to show capacity limits, waiting queues, and constrained growth",
+      "composition": "close top-down still life, one compressed object cluster, visible tension between cable, pipe, metal, paper, and grid fragments, calm empty area for later typography; tall portrait crop with strong vertical drama",
+      "palette": [
+        "olive field",
+        "moss shadow",
+        "warm ivory",
+        "soft graphite",
+        "small burgundy constraint marker"
+      ],
+      "texture": [
+        "brushed metal",
+        "rubber cable",
+        "aged paper",
+        "light xerox grain",
+        "clean magazine clipping edges"
+      ],
+      "avoid": [
+        "no text",
+        "no letters",
+        "no headline",
+        "no logo",
+        "no watermark",
+        "not a stock photo",
+        "no smiling office workers",
+        "no corporate handshake",
+        "no glossy 3d render",
+        "no generic laptop scene",
+        "no cinematic fantasy",
+        "no dystopian scene",
+        "no apocalyptic mood",
+        "no disaster imagery",
+        "no smoky dark atmosphere",
+        "no dense machinery",
+        "no crowded composition",
+        "no horror mood",
+        "no aggressive red warning graphics",
+        "no plain white empty background",
+        "no sterile product mockup background",
+        "literal article screenshot",
+        "photorealistic portrait",
+        "overly detailed background",
+        "busy infographic",
+        "generic financial desk",
+        "paperwork-only composition",
+        "battlefield scene",
+        "factory scene",
+        "landscape horizon"
+      ],
+      "conceptCritique": [
+        "Pass 1 relevance: uses multiple concrete objects tied to the article instead of a generic investing metaphor.",
+        "Pass 2 failure modes: explicitly blocks the most likely weak generic outputs for this lane.",
+        "Pass 3 brand fit: keeps olive primary with restrained burgundy/wine accent.",
+        "Pass 4 mobile read: has a dominant composition that should read at social size."
+      ]
+    },
+    {
+      "id": "metaphor_d71ad674",
+      "title": "Human Scale Surrealism",
+      "metaphor": "a restrained human-scale metaphor where one cropped hand or sleeve interacts with an oversized server rack fragment beside a tiny cooling pipe",
+      "composition": "one human gesture crop, surreal scale contrast, minimal props, strong cover-like silhouette, no full face; tall portrait crop with strong vertical drama",
+      "palette": [
+        "sage olive background",
+        "warm paper",
+        "charcoal",
+        "restrained wine accent"
+      ],
+      "texture": [
+        "soft photo cutout",
+        "subtle screenprint",
+        "paper grain"
+      ],
+      "avoid": [
+        "no text",
+        "no letters",
+        "no headline",
+        "no logo",
+        "no watermark",
+        "not a stock photo",
+        "no smiling office workers",
+        "no corporate handshake",
+        "no glossy 3d render",
+        "no generic laptop scene",
+        "no cinematic fantasy",
+        "no dystopian scene",
+        "no apocalyptic mood",
+        "no disaster imagery",
+        "no smoky dark atmosphere",
+        "no dense machinery",
+        "no crowded composition",
+        "no horror mood",
+        "no aggressive red warning graphics",
+        "no plain white empty background",
+        "no sterile product mockup background",
+        "literal article screenshot",
+        "photorealistic portrait",
+        "overly detailed background",
+        "busy infographic",
+        "full face portrait",
+        "celebrity likeness",
+        "crowded scene"
+      ],
+      "conceptCritique": [
+        "Pass 1 relevance: uses multiple concrete objects tied to the article instead of a generic investing metaphor.",
+        "Pass 2 failure modes: explicitly blocks the most likely weak generic outputs for this lane.",
+        "Pass 3 brand fit: keeps olive primary with restrained burgundy/wine accent.",
+        "Pass 4 mobile read: has a dominant composition that should read at social size."
+      ]
+    },
+    {
+      "id": "metaphor_2af29aaa",
+      "title": "Graphic System Poster",
+      "metaphor": "a mostly graphic poster translating server rack fragment, physical bottleneck, grid queue into three simplified shapes with one dominant relationship",
+      "composition": "bold abstracted poster layout, large colored field, sparse silhouettes, strong geometry, closest to modern magazine explainer art; tall portrait crop with strong vertical drama",
+      "palette": [
+        "deep olive background",
+        "ink black",
+        "aged paper",
+        "muted burgundy accent"
+      ],
+      "texture": [
+        "risograph grain",
+        "subtle halftone",
+        "flat cutout edges"
+      ],
+      "avoid": [
+        "no text",
+        "no letters",
+        "no headline",
+        "no logo",
+        "no watermark",
+        "not a stock photo",
+        "no smiling office workers",
+        "no corporate handshake",
+        "no glossy 3d render",
+        "no generic laptop scene",
+        "no cinematic fantasy",
+        "no dystopian scene",
+        "no apocalyptic mood",
+        "no disaster imagery",
+        "no smoky dark atmosphere",
+        "no dense machinery",
+        "no crowded composition",
+        "no horror mood",
+        "no aggressive red warning graphics",
+        "no plain white empty background",
+        "no sterile product mockup background",
+        "literal article screenshot",
+        "photorealistic portrait",
+        "overly detailed background",
+        "busy infographic",
+        "photorealistic still life",
+        "busy infographic",
+        "readable UI"
+      ],
+      "conceptCritique": [
+        "Pass 1 relevance: uses multiple concrete objects tied to the article instead of a generic investing metaphor.",
+        "Pass 2 failure modes: explicitly blocks the most likely weak generic outputs for this lane.",
+        "Pass 3 brand fit: keeps olive primary with restrained burgundy/wine accent.",
+        "Pass 4 mobile read: has a dominant composition that should read at social size."
+      ]
+    }
+  ],
+  "selectedConcept": {
+    "id": "metaphor_bca6da00",
+    "title": "Newsprint Evidence",
+    "metaphor": "a concrete editorial evidence collage built from server rack fragment, power transformer, thick cable and one supporting object from cooling pipe, utility pole, substation component",
+    "composition": "close-cropped documentary still life, tactile real-world fragments, strong asymmetry, magazine evidence board feel; tall portrait crop with strong vertical drama",
+    "palette": [
+      "olive primary",
+      "aged newsprint gray",
+      "charcoal",
+      "warm ivory",
+      "restrained wine accent"
+    ],
+    "texture": [
+      "newspaper grain",
+      "soft halftone",
+      "photo cutout edges"
+    ],
+    "avoid": [
+      "no text",
+      "no letters",
+      "no headline",
+      "no logo",
+      "no watermark",
+      "not a stock photo",
+      "no smiling office workers",
+      "no corporate handshake",
+      "no glossy 3d render",
+      "no generic laptop scene",
+      "no cinematic fantasy",
+      "no dystopian scene",
+      "no apocalyptic mood",
+      "no disaster imagery",
+      "no smoky dark atmosphere",
+      "no dense machinery",
+      "no crowded composition",
+      "no horror mood",
+      "no aggressive red warning graphics",
+      "no plain white empty background",
+      "no sterile product mockup background",
+      "literal article screenshot",
+      "photorealistic portrait",
+      "overly detailed background",
+      "busy infographic",
+      "flat icon-only poster",
+      "abstract symbols only"
+    ],
+    "conceptCritique": [
+      "Pass 1 relevance: uses multiple concrete objects tied to the article instead of a generic investing metaphor.",
+      "Pass 2 failure modes: explicitly blocks the most likely weak generic outputs for this lane.",
+      "Pass 3 brand fit: keeps olive primary with restrained burgundy/wine accent.",
+      "Pass 4 mobile read: has a dominant composition that should read at social size."
+    ]
+  },
+  "prompt": {
+    "conceptId": "metaphor_bca6da00",
+    "prompt": "Create a single square 2x2 contact sheet for art direction selection. The image must contain four distinct rough visual directions in four quadrants, separated only by clean white gutters. Each quadrant should be a meaningfully different composition of the same editorial concept, suitable to later develop into a final social image. Vary camera distance, crop, object scale, background color, and layout rhythm across the four quadrants. Do not solve every quadrant by repeating the same subject matter; vary the visual argument and style. Keep every quadrant grounded and readable: use recognizable real-world objects, one main object group, one optional supporting object, lots of quiet negative space. Do not include captions, labels, numbers, letters, panel names, or any typography in the grid. Editorial magazine illustration for a business and technology article. Conceptual photo collage, not a literal photo. Subject: data center power, cooling, and grid bottlenecks. Core tension: large capital spending chasing uncertain returns. Visual metaphor: a concrete editorial evidence collage built from server rack fragment, power transformer, thick cable and one supporting object from cooling pipe, utility pole, substation component. Composition: close-cropped documentary still life, tactile real-world fragments, strong asymmetry, magazine evidence board feel; tall portrait crop with strong vertical drama. Mood: intellectual, modern, clear, quietly technological. Palette: olive primary, aged newsprint gray, charcoal, warm ivory, restrained wine accent. Texture: newspaper grain, soft halftone, photo cutout edges. Brand tone: thoughtful, editorial, premium, calm, restrained symbolism, not sensational. Do not default to a plain white background. Use olive as the primary color system, supported by sage, moss, warm ivory, charcoal, aged newsprint gray, subtle paper texture, and restrained burgundy or wine accents. Use moderate contrast, clean hierarchy, grounded real-world objects, sparse collage, minimal objects, and a clear area for later typography. This concept's style lane is: Newsprint Evidence. Keep it visually distinct from the other lanes. The concept must use a distinct visual argument and a distinct style system, not just the same literal subject matter rearranged. The concept should be understandable at a glance without becoming a literal stock photo. The reference feeling is modern editorial illustration for technology and investing, not dystopian sci-fi and not a busy news disaster collage. The image itself must contain no written text, no labels, no UI, no numbers, no headline.",
+    "negativePrompt": "no text, no letters, no headline, no logo, no watermark, not a stock photo, no smiling office workers, no corporate handshake, no glossy 3d render, no generic laptop scene, no cinematic fantasy, no dystopian scene, no apocalyptic mood, no disaster imagery, no smoky dark atmosphere, no dense machinery, no crowded composition, no horror mood, no aggressive red warning graphics, no plain white empty background, no sterile product mockup background, literal article screenshot, photorealistic portrait, overly detailed background, busy infographic, flat icon-only poster, abstract symbols only",
+    "size": "1024x1024"
+  },
+  "prompts": [
+    {
+      "conceptId": "metaphor_bca6da00",
+      "prompt": "Create a single square 2x2 contact sheet for art direction selection. The image must contain four distinct rough visual directions in four quadrants, separated only by clean white gutters. Each quadrant should be a meaningfully different composition of the same editorial concept, suitable to later develop into a final social image. Vary camera distance, crop, object scale, background color, and layout rhythm across the four quadrants. Do not solve every quadrant by repeating the same subject matter; vary the visual argument and style. Keep every quadrant grounded and readable: use recognizable real-world objects, one main object group, one optional supporting object, lots of quiet negative space. Do not include captions, labels, numbers, letters, panel names, or any typography in the grid. Editorial magazine illustration for a business and technology article. Conceptual photo collage, not a literal photo. Subject: data center power, cooling, and grid bottlenecks. Core tension: large capital spending chasing uncertain returns. Visual metaphor: a concrete editorial evidence collage built from server rack fragment, power transformer, thick cable and one supporting object from cooling pipe, utility pole, substation component. Composition: close-cropped documentary still life, tactile real-world fragments, strong asymmetry, magazine evidence board feel; tall portrait crop with strong vertical drama. Mood: intellectual, modern, clear, quietly technological. Palette: olive primary, aged newsprint gray, charcoal, warm ivory, restrained wine accent. Texture: newspaper grain, soft halftone, photo cutout edges. Brand tone: thoughtful, editorial, premium, calm, restrained symbolism, not sensational. Do not default to a plain white background. Use olive as the primary color system, supported by sage, moss, warm ivory, charcoal, aged newsprint gray, subtle paper texture, and restrained burgundy or wine accents. Use moderate contrast, clean hierarchy, grounded real-world objects, sparse collage, minimal objects, and a clear area for later typography. This concept's style lane is: Newsprint Evidence. Keep it visually distinct from the other lanes. The concept must use a distinct visual argument and a distinct style system, not just the same literal subject matter rearranged. The concept should be understandable at a glance without becoming a literal stock photo. The reference feeling is modern editorial illustration for technology and investing, not dystopian sci-fi and not a busy news disaster collage. The image itself must contain no written text, no labels, no UI, no numbers, no headline.",
+      "negativePrompt": "no text, no letters, no headline, no logo, no watermark, not a stock photo, no smiling office workers, no corporate handshake, no glossy 3d render, no generic laptop scene, no cinematic fantasy, no dystopian scene, no apocalyptic mood, no disaster imagery, no smoky dark atmosphere, no dense machinery, no crowded composition, no horror mood, no aggressive red warning graphics, no plain white empty background, no sterile product mockup background, literal article screenshot, photorealistic portrait, overly detailed background, busy infographic, flat icon-only poster, abstract symbols only",
+      "size": "1024x1024"
+    },
+    {
+      "conceptId": "metaphor_ef19b753",
+      "prompt": "Create a single square 2x2 contact sheet for art direction selection. The image must contain four distinct rough visual directions in four quadrants, separated only by clean white gutters. Each quadrant should be a meaningfully different composition of the same editorial concept, suitable to later develop into a final social image. Vary camera distance, crop, object scale, background color, and layout rhythm across the four quadrants. Do not solve every quadrant by repeating the same subject matter; vary the visual argument and style. Keep every quadrant grounded and readable: use recognizable real-world objects, one main object group, one optional supporting object, lots of quiet negative space. Do not include captions, labels, numbers, letters, panel names, or any typography in the grid. Editorial magazine illustration for a business and technology article. Conceptual photo collage, not a literal photo. Subject: data center power, cooling, and grid bottlenecks. Core tension: large capital spending chasing uncertain returns. Visual metaphor: a physical bottleneck still life where server rack fragment, power transformer, thick cable press against cooling pipe, utility pole, substation component to show capacity limits, waiting queues, and constrained growth. Composition: close top-down still life, one compressed object cluster, visible tension between cable, pipe, metal, paper, and grid fragments, calm empty area for later typography; tall portrait crop with strong vertical drama. Mood: intellectual, modern, clear, quietly technological. Palette: olive field, moss shadow, warm ivory, soft graphite, small burgundy constraint marker. Texture: brushed metal, rubber cable, aged paper, light xerox grain, clean magazine clipping edges. Brand tone: thoughtful, editorial, premium, calm, restrained symbolism, not sensational. Do not default to a plain white background. Use olive as the primary color system, supported by sage, moss, warm ivory, charcoal, aged newsprint gray, subtle paper texture, and restrained burgundy or wine accents. Use moderate contrast, clean hierarchy, grounded real-world objects, sparse collage, minimal objects, and a clear area for later typography. This concept's style lane is: Infrastructure Bottleneck Still Life. Keep it visually distinct from the other lanes. The concept must use a distinct visual argument and a distinct style system, not just the same literal subject matter rearranged. The concept should be understandable at a glance without becoming a literal stock photo. The reference feeling is modern editorial illustration for technology and investing, not dystopian sci-fi and not a busy news disaster collage. The image itself must contain no written text, no labels, no UI, no numbers, no headline.",
+      "negativePrompt": "no text, no letters, no headline, no logo, no watermark, not a stock photo, no smiling office workers, no corporate handshake, no glossy 3d render, no generic laptop scene, no cinematic fantasy, no dystopian scene, no apocalyptic mood, no disaster imagery, no smoky dark atmosphere, no dense machinery, no crowded composition, no horror mood, no aggressive red warning graphics, no plain white empty background, no sterile product mockup background, literal article screenshot, photorealistic portrait, overly detailed background, busy infographic, generic financial desk, paperwork-only composition, battlefield scene, factory scene, landscape horizon",
+      "size": "1024x1024"
+    },
+    {
+      "conceptId": "metaphor_d71ad674",
+      "prompt": "Create a single square 2x2 contact sheet for art direction selection. The image must contain four distinct rough visual directions in four quadrants, separated only by clean white gutters. Each quadrant should be a meaningfully different composition of the same editorial concept, suitable to later develop into a final social image. Vary camera distance, crop, object scale, background color, and layout rhythm across the four quadrants. Do not solve every quadrant by repeating the same subject matter; vary the visual argument and style. Keep every quadrant grounded and readable: use recognizable real-world objects, one main object group, one optional supporting object, lots of quiet negative space. Do not include captions, labels, numbers, letters, panel names, or any typography in the grid. Editorial magazine illustration for a business and technology article. Conceptual photo collage, not a literal photo. Subject: data center power, cooling, and grid bottlenecks. Core tension: large capital spending chasing uncertain returns. Visual metaphor: a restrained human-scale metaphor where one cropped hand or sleeve interacts with an oversized server rack fragment beside a tiny cooling pipe. Composition: one human gesture crop, surreal scale contrast, minimal props, strong cover-like silhouette, no full face; tall portrait crop with strong vertical drama. Mood: intellectual, modern, clear, quietly technological. Palette: sage olive background, warm paper, charcoal, restrained wine accent. Texture: soft photo cutout, subtle screenprint, paper grain. Brand tone: thoughtful, editorial, premium, calm, restrained symbolism, not sensational. Do not default to a plain white background. Use olive as the primary color system, supported by sage, moss, warm ivory, charcoal, aged newsprint gray, subtle paper texture, and restrained burgundy or wine accents. Use moderate contrast, clean hierarchy, grounded real-world objects, sparse collage, minimal objects, and a clear area for later typography. This concept's style lane is: Human Scale Surrealism. Keep it visually distinct from the other lanes. The concept must use a distinct visual argument and a distinct style system, not just the same literal subject matter rearranged. The concept should be understandable at a glance without becoming a literal stock photo. The reference feeling is modern editorial illustration for technology and investing, not dystopian sci-fi and not a busy news disaster collage. The image itself must contain no written text, no labels, no UI, no numbers, no headline.",
+      "negativePrompt": "no text, no letters, no headline, no logo, no watermark, not a stock photo, no smiling office workers, no corporate handshake, no glossy 3d render, no generic laptop scene, no cinematic fantasy, no dystopian scene, no apocalyptic mood, no disaster imagery, no smoky dark atmosphere, no dense machinery, no crowded composition, no horror mood, no aggressive red warning graphics, no plain white empty background, no sterile product mockup background, literal article screenshot, photorealistic portrait, overly detailed background, busy infographic, full face portrait, celebrity likeness, crowded scene",
+      "size": "1024x1024"
+    },
+    {
+      "conceptId": "metaphor_2af29aaa",
+      "prompt": "Create a single square 2x2 contact sheet for art direction selection. The image must contain four distinct rough visual directions in four quadrants, separated only by clean white gutters. Each quadrant should be a meaningfully different composition of the same editorial concept, suitable to later develop into a final social image. Vary camera distance, crop, object scale, background color, and layout rhythm across the four quadrants. Do not solve every quadrant by repeating the same subject matter; vary the visual argument and style. Keep every quadrant grounded and readable: use recognizable real-world objects, one main object group, one optional supporting object, lots of quiet negative space. Do not include captions, labels, numbers, letters, panel names, or any typography in the grid. Editorial magazine illustration for a business and technology article. Conceptual photo collage, not a literal photo. Subject: data center power, cooling, and grid bottlenecks. Core tension: large capital spending chasing uncertain returns. Visual metaphor: a mostly graphic poster translating server rack fragment, physical bottleneck, grid queue into three simplified shapes with one dominant relationship. Composition: bold abstracted poster layout, large colored field, sparse silhouettes, strong geometry, closest to modern magazine explainer art; tall portrait crop with strong vertical drama. Mood: intellectual, modern, clear, quietly technological. Palette: deep olive background, ink black, aged paper, muted burgundy accent. Texture: risograph grain, subtle halftone, flat cutout edges. Brand tone: thoughtful, editorial, premium, calm, restrained symbolism, not sensational. Do not default to a plain white background. Use olive as the primary color system, supported by sage, moss, warm ivory, charcoal, aged newsprint gray, subtle paper texture, and restrained burgundy or wine accents. Use moderate contrast, clean hierarchy, grounded real-world objects, sparse collage, minimal objects, and a clear area for later typography. This concept's style lane is: Graphic System Poster. Keep it visually distinct from the other lanes. The concept must use a distinct visual argument and a distinct style system, not just the same literal subject matter rearranged. The concept should be understandable at a glance without becoming a literal stock photo. The reference feeling is modern editorial illustration for technology and investing, not dystopian sci-fi and not a busy news disaster collage. The image itself must contain no written text, no labels, no UI, no numbers, no headline.",
+      "negativePrompt": "no text, no letters, no headline, no logo, no watermark, not a stock photo, no smiling office workers, no corporate handshake, no glossy 3d render, no generic laptop scene, no cinematic fantasy, no dystopian scene, no apocalyptic mood, no disaster imagery, no smoky dark atmosphere, no dense machinery, no crowded composition, no horror mood, no aggressive red warning graphics, no plain white empty background, no sterile product mockup background, literal article screenshot, photorealistic portrait, overly detailed background, busy infographic, photorealistic still life, busy infographic, readable UI",
+      "size": "1024x1024"
+    }
+  ],
+  "critique": {
+    "score": 92,
+    "checks": [
+      "Text-free image: prompt explicitly bans generated letters, headlines, labels, logos, and watermarks.",
+      "Editorial tone: prompt asks for conceptual magazine illustration and photo collage rather than stock photography.",
+      "Brand tone: prompt asks for calm, premium, bright-paper editorial direction instead of dystopian drama.",
+      "Metaphor clarity: one dominant symbolic object or sparse system is specified.",
+      "Post-production fit: composition reserves negative space for later typography."
+    ],
+    "regenerationTriggers": [
+      "Any visible letters, numbers, logos, charts with readable labels, or watermark-like artifacts.",
+      "A generic office, handshake, laptop, conference room, or smiling corporate stock scene.",
+      "A clean glossy 3D render without print grain, halftone, collage, or analog texture.",
+      "A dystopian, smoky, disaster-like, horror, cyberpunk, or apocalyptic atmosphere.",
+      "Too many machines, cables, buildings, graphs, or tiny details competing for attention.",
+      "The visual metaphor is not recognizable as: a concrete editorial evidence collage built from server rack fragment, power transformer, thick cable and one supporting object from cooling pipe, utility pole, substation component."
+    ]
+  },
+  "imagePaths": [],
+  "outputMarkdownPath": "/Users/indegser/Github/investement/memory/social_images/social_image_2026-04-25T06-53-21-929Z/brief.md",
+  "outputJsonPath": "/Users/indegser/Github/investement/memory/social_images/social_image_2026-04-25T06-53-21-929Z/plan.json"
+}

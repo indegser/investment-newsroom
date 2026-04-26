@@ -1,0 +1,256 @@
+{
+  "id": "social_image_2026-04-25T05-47-58-985Z",
+  "createdAt": "2026-04-25T05:49:27.283Z",
+  "input": {
+    "text": "AI 데이터센터 전력 병목은 GPU보다 전력망과 냉각 장비를 더 희소한 자산으로 만들고 있다. 하이퍼스케일러의 CAPEX는 커지지만 실제 제약은 토큰이 아니라 변압기, 냉각 인프라, 전력 계약이다.",
+    "platform": "instagram",
+    "aspect": "portrait",
+    "generate": true,
+    "model": "gpt-image-1.5",
+    "quality": "low",
+    "variants": 3,
+    "mode": "direction"
+  },
+  "insight": {
+    "subject": "AI strategy, capital intensity, and institutional power",
+    "tension": "large capital spending chasing uncertain returns",
+    "audience": "fast-scrolling social readers who need one strong visual hook",
+    "mood": "intellectual, modern, clear, quietly technological",
+    "keywords": [
+      "ai",
+      "데이터센터",
+      "전력",
+      "병목은",
+      "gpu보다",
+      "전력망과",
+      "냉각",
+      "장비를",
+      "희소한",
+      "자산으로",
+      "만들고",
+      "있다"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "metaphor_980ad052",
+      "title": "Quiet Balance",
+      "metaphor": "a simplified balancing object between two abstract symbols of AI strategy, capital intensity, and institutional power",
+      "composition": "one simple central metaphor, generous off-white negative space, no more than two supporting objects; tall portrait crop with strong vertical drama",
+      "palette": [
+        "warm white",
+        "charcoal",
+        "soft sage",
+        "muted coral"
+      ],
+      "texture": [
+        "subtle newspaper grain",
+        "soft halftone",
+        "clean cut-paper collage"
+      ],
+      "avoid": [
+        "no text",
+        "no letters",
+        "no headline",
+        "no logo",
+        "no watermark",
+        "not a stock photo",
+        "no smiling office workers",
+        "no corporate handshake",
+        "no glossy 3d render",
+        "no generic laptop scene",
+        "no cinematic fantasy",
+        "no dystopian scene",
+        "no apocalyptic mood",
+        "no disaster imagery",
+        "no smoky dark atmosphere",
+        "no dense machinery",
+        "no crowded composition",
+        "no horror mood",
+        "no aggressive red warning graphics",
+        "literal article screenshot",
+        "photorealistic portrait",
+        "overly detailed background",
+        "busy infographic"
+      ]
+    },
+    {
+      "id": "metaphor_32f2f55a",
+      "title": "Simple System",
+      "metaphor": "a minimal paper-cut system diagram made of ai, one cable, one block, and one quiet signal shape",
+      "composition": "simple object arrangement with clear hierarchy, mostly empty background, minimal visual parts; tall portrait crop with strong vertical drama",
+      "palette": [
+        "paper white",
+        "ink black",
+        "teal",
+        "pale yellow"
+      ],
+      "texture": [
+        "screenprint softness",
+        "light ink grain",
+        "paper edges"
+      ],
+      "avoid": [
+        "no text",
+        "no letters",
+        "no headline",
+        "no logo",
+        "no watermark",
+        "not a stock photo",
+        "no smiling office workers",
+        "no corporate handshake",
+        "no glossy 3d render",
+        "no generic laptop scene",
+        "no cinematic fantasy",
+        "no dystopian scene",
+        "no apocalyptic mood",
+        "no disaster imagery",
+        "no smoky dark atmosphere",
+        "no dense machinery",
+        "no crowded composition",
+        "no horror mood",
+        "no aggressive red warning graphics",
+        "literal article screenshot",
+        "photorealistic portrait",
+        "overly detailed background",
+        "busy infographic"
+      ]
+    },
+    {
+      "id": "metaphor_96af8820",
+      "title": "Directional Shift",
+      "metaphor": "a restrained directional shape gently redirecting two simplified AI strategy, capital intensity, and institutional power symbols",
+      "composition": "one diagonal shape with two sparse collage elements, calm movement, large blank areas; tall portrait crop with strong vertical drama",
+      "palette": [
+        "aged paper",
+        "charcoal",
+        "dusty blue",
+        "muted terracotta"
+      ],
+      "texture": [
+        "light xerox grain",
+        "aged magazine paper",
+        "clean collage edges"
+      ],
+      "avoid": [
+        "no text",
+        "no letters",
+        "no headline",
+        "no logo",
+        "no watermark",
+        "not a stock photo",
+        "no smiling office workers",
+        "no corporate handshake",
+        "no glossy 3d render",
+        "no generic laptop scene",
+        "no cinematic fantasy",
+        "no dystopian scene",
+        "no apocalyptic mood",
+        "no disaster imagery",
+        "no smoky dark atmosphere",
+        "no dense machinery",
+        "no crowded composition",
+        "no horror mood",
+        "no aggressive red warning graphics",
+        "literal article screenshot",
+        "photorealistic portrait",
+        "overly detailed background",
+        "busy infographic"
+      ]
+    }
+  ],
+  "selectedConcept": {
+    "id": "metaphor_980ad052",
+    "title": "Quiet Balance",
+    "metaphor": "a simplified balancing object between two abstract symbols of AI strategy, capital intensity, and institutional power",
+    "composition": "one simple central metaphor, generous off-white negative space, no more than two supporting objects; tall portrait crop with strong vertical drama",
+    "palette": [
+      "warm white",
+      "charcoal",
+      "soft sage",
+      "muted coral"
+    ],
+    "texture": [
+      "subtle newspaper grain",
+      "soft halftone",
+      "clean cut-paper collage"
+    ],
+    "avoid": [
+      "no text",
+      "no letters",
+      "no headline",
+      "no logo",
+      "no watermark",
+      "not a stock photo",
+      "no smiling office workers",
+      "no corporate handshake",
+      "no glossy 3d render",
+      "no generic laptop scene",
+      "no cinematic fantasy",
+      "no dystopian scene",
+      "no apocalyptic mood",
+      "no disaster imagery",
+      "no smoky dark atmosphere",
+      "no dense machinery",
+      "no crowded composition",
+      "no horror mood",
+      "no aggressive red warning graphics",
+      "literal article screenshot",
+      "photorealistic portrait",
+      "overly detailed background",
+      "busy infographic"
+    ]
+  },
+  "prompt": {
+    "conceptId": "metaphor_980ad052",
+    "prompt": "Create a single square 2x2 contact sheet for art direction selection. The image must contain four distinct rough visual directions in four quadrants, separated only by clean white gutters. Each quadrant should be a different composition of the same editorial concept, suitable to later develop into a final social image. Keep every quadrant sparse and readable: one main symbol, one optional supporting symbol, lots of quiet negative space. Do not include captions, labels, numbers, letters, panel names, or any typography in the grid. Editorial magazine illustration for a business and technology article. Conceptual photo collage, not a literal photo. Subject: AI strategy, capital intensity, and institutional power. Core tension: large capital spending chasing uncertain returns. Visual metaphor: a simplified balancing object between two abstract symbols of AI strategy, capital intensity, and institutional power. Composition: one simple central metaphor, generous off-white negative space, no more than two supporting objects; tall portrait crop with strong vertical drama. Mood: intellectual, modern, clear, quietly technological. Palette: warm white, charcoal, soft sage, muted coral. Texture: subtle newspaper grain, soft halftone, clean cut-paper collage. Brand tone: thoughtful, editorial, premium, calm, bright paper background, restrained symbolism, not sensational. Use moderate contrast, clean hierarchy, simple shapes, sparse collage, minimal objects, and generous white or warm off-white space. The reference feeling is modern editorial illustration for technology and investing, not dystopian sci-fi and not a busy news disaster collage. The image itself must contain no written text, no labels, no UI, no numbers, no headline.",
+    "negativePrompt": "no text, no letters, no headline, no logo, no watermark, not a stock photo, no smiling office workers, no corporate handshake, no glossy 3d render, no generic laptop scene, no cinematic fantasy, no dystopian scene, no apocalyptic mood, no disaster imagery, no smoky dark atmosphere, no dense machinery, no crowded composition, no horror mood, no aggressive red warning graphics, literal article screenshot, photorealistic portrait, overly detailed background, busy infographic",
+    "size": "1024x1024"
+  },
+  "prompts": [
+    {
+      "conceptId": "metaphor_980ad052",
+      "prompt": "Create a single square 2x2 contact sheet for art direction selection. The image must contain four distinct rough visual directions in four quadrants, separated only by clean white gutters. Each quadrant should be a different composition of the same editorial concept, suitable to later develop into a final social image. Keep every quadrant sparse and readable: one main symbol, one optional supporting symbol, lots of quiet negative space. Do not include captions, labels, numbers, letters, panel names, or any typography in the grid. Editorial magazine illustration for a business and technology article. Conceptual photo collage, not a literal photo. Subject: AI strategy, capital intensity, and institutional power. Core tension: large capital spending chasing uncertain returns. Visual metaphor: a simplified balancing object between two abstract symbols of AI strategy, capital intensity, and institutional power. Composition: one simple central metaphor, generous off-white negative space, no more than two supporting objects; tall portrait crop with strong vertical drama. Mood: intellectual, modern, clear, quietly technological. Palette: warm white, charcoal, soft sage, muted coral. Texture: subtle newspaper grain, soft halftone, clean cut-paper collage. Brand tone: thoughtful, editorial, premium, calm, bright paper background, restrained symbolism, not sensational. Use moderate contrast, clean hierarchy, simple shapes, sparse collage, minimal objects, and generous white or warm off-white space. The reference feeling is modern editorial illustration for technology and investing, not dystopian sci-fi and not a busy news disaster collage. The image itself must contain no written text, no labels, no UI, no numbers, no headline.",
+      "negativePrompt": "no text, no letters, no headline, no logo, no watermark, not a stock photo, no smiling office workers, no corporate handshake, no glossy 3d render, no generic laptop scene, no cinematic fantasy, no dystopian scene, no apocalyptic mood, no disaster imagery, no smoky dark atmosphere, no dense machinery, no crowded composition, no horror mood, no aggressive red warning graphics, literal article screenshot, photorealistic portrait, overly detailed background, busy infographic",
+      "size": "1024x1024"
+    },
+    {
+      "conceptId": "metaphor_32f2f55a",
+      "prompt": "Create a single square 2x2 contact sheet for art direction selection. The image must contain four distinct rough visual directions in four quadrants, separated only by clean white gutters. Each quadrant should be a different composition of the same editorial concept, suitable to later develop into a final social image. Keep every quadrant sparse and readable: one main symbol, one optional supporting symbol, lots of quiet negative space. Do not include captions, labels, numbers, letters, panel names, or any typography in the grid. Editorial magazine illustration for a business and technology article. Conceptual photo collage, not a literal photo. Subject: AI strategy, capital intensity, and institutional power. Core tension: large capital spending chasing uncertain returns. Visual metaphor: a minimal paper-cut system diagram made of ai, one cable, one block, and one quiet signal shape. Composition: simple object arrangement with clear hierarchy, mostly empty background, minimal visual parts; tall portrait crop with strong vertical drama. Mood: intellectual, modern, clear, quietly technological. Palette: paper white, ink black, teal, pale yellow. Texture: screenprint softness, light ink grain, paper edges. Brand tone: thoughtful, editorial, premium, calm, bright paper background, restrained symbolism, not sensational. Use moderate contrast, clean hierarchy, simple shapes, sparse collage, minimal objects, and generous white or warm off-white space. The reference feeling is modern editorial illustration for technology and investing, not dystopian sci-fi and not a busy news disaster collage. The image itself must contain no written text, no labels, no UI, no numbers, no headline.",
+      "negativePrompt": "no text, no letters, no headline, no logo, no watermark, not a stock photo, no smiling office workers, no corporate handshake, no glossy 3d render, no generic laptop scene, no cinematic fantasy, no dystopian scene, no apocalyptic mood, no disaster imagery, no smoky dark atmosphere, no dense machinery, no crowded composition, no horror mood, no aggressive red warning graphics, literal article screenshot, photorealistic portrait, overly detailed background, busy infographic",
+      "size": "1024x1024"
+    },
+    {
+      "conceptId": "metaphor_96af8820",
+      "prompt": "Create a single square 2x2 contact sheet for art direction selection. The image must contain four distinct rough visual directions in four quadrants, separated only by clean white gutters. Each quadrant should be a different composition of the same editorial concept, suitable to later develop into a final social image. Keep every quadrant sparse and readable: one main symbol, one optional supporting symbol, lots of quiet negative space. Do not include captions, labels, numbers, letters, panel names, or any typography in the grid. Editorial magazine illustration for a business and technology article. Conceptual photo collage, not a literal photo. Subject: AI strategy, capital intensity, and institutional power. Core tension: large capital spending chasing uncertain returns. Visual metaphor: a restrained directional shape gently redirecting two simplified AI strategy, capital intensity, and institutional power symbols. Composition: one diagonal shape with two sparse collage elements, calm movement, large blank areas; tall portrait crop with strong vertical drama. Mood: intellectual, modern, clear, quietly technological. Palette: aged paper, charcoal, dusty blue, muted terracotta. Texture: light xerox grain, aged magazine paper, clean collage edges. Brand tone: thoughtful, editorial, premium, calm, bright paper background, restrained symbolism, not sensational. Use moderate contrast, clean hierarchy, simple shapes, sparse collage, minimal objects, and generous white or warm off-white space. The reference feeling is modern editorial illustration for technology and investing, not dystopian sci-fi and not a busy news disaster collage. The image itself must contain no written text, no labels, no UI, no numbers, no headline.",
+      "negativePrompt": "no text, no letters, no headline, no logo, no watermark, not a stock photo, no smiling office workers, no corporate handshake, no glossy 3d render, no generic laptop scene, no cinematic fantasy, no dystopian scene, no apocalyptic mood, no disaster imagery, no smoky dark atmosphere, no dense machinery, no crowded composition, no horror mood, no aggressive red warning graphics, literal article screenshot, photorealistic portrait, overly detailed background, busy infographic",
+      "size": "1024x1024"
+    }
+  ],
+  "critique": {
+    "score": 92,
+    "checks": [
+      "Text-free image: prompt explicitly bans generated letters, headlines, labels, logos, and watermarks.",
+      "Editorial tone: prompt asks for conceptual magazine illustration and photo collage rather than stock photography.",
+      "Brand tone: prompt asks for calm, premium, bright-paper editorial direction instead of dystopian drama.",
+      "Metaphor clarity: one dominant symbolic object or sparse system is specified.",
+      "Post-production fit: composition reserves negative space for later typography."
+    ],
+    "regenerationTriggers": [
+      "Any visible letters, numbers, logos, charts with readable labels, or watermark-like artifacts.",
+      "A generic office, handshake, laptop, conference room, or smiling corporate stock scene.",
+      "A clean glossy 3D render without print grain, halftone, collage, or analog texture.",
+      "A dystopian, smoky, disaster-like, horror, cyberpunk, or apocalyptic atmosphere.",
+      "Too many machines, cables, buildings, graphs, or tiny details competing for attention.",
+      "The visual metaphor is not recognizable as: a simplified balancing object between two abstract symbols of AI strategy, capital intensity, and institutional power."
+    ]
+  },
+  "imagePaths": [
+    "/Users/indegser/Github/investement/memory/social_images/social_image_2026-04-25T05-47-58-985Z/01-quiet-balance.png",
+    "/Users/indegser/Github/investement/memory/social_images/social_image_2026-04-25T05-47-58-985Z/02-simple-system.png",
+    "/Users/indegser/Github/investement/memory/social_images/social_image_2026-04-25T05-47-58-985Z/03-directional-shift.png"
+  ],
+  "outputImagePath": "/Users/indegser/Github/investement/memory/social_images/social_image_2026-04-25T05-47-58-985Z/01-quiet-balance.png",
+  "outputMarkdownPath": "/Users/indegser/Github/investement/memory/social_images/social_image_2026-04-25T05-47-58-985Z/brief.md",
+  "outputJsonPath": "/Users/indegser/Github/investement/memory/social_images/social_image_2026-04-25T05-47-58-985Z/plan.json"
+}

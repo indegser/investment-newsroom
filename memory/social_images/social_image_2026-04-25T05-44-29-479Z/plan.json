@@ -1,0 +1,213 @@
+{
+  "id": "social_image_2026-04-25T05-44-29-479Z",
+  "createdAt": "2026-04-25T05:45:57.781Z",
+  "input": {
+    "text": "AI 데이터센터 전력 병목은 GPU보다 전력망과 냉각 장비를 더 희소한 자산으로 만들고 있다. 하이퍼스케일러의 CAPEX는 커지지만 실제 제약은 토큰이 아니라 변압기, 냉각 인프라, 전력 계약이다.",
+    "platform": "instagram",
+    "aspect": "portrait",
+    "generate": true,
+    "model": "gpt-image-1.5",
+    "quality": "low",
+    "variants": 3,
+    "mode": "direction"
+  },
+  "insight": {
+    "subject": "AI strategy, capital intensity, and institutional power",
+    "tension": "large capital spending chasing uncertain returns",
+    "audience": "fast-scrolling social readers who need one strong visual hook",
+    "mood": "intellectual, technological, slightly uncanny",
+    "keywords": [
+      "ai",
+      "데이터센터",
+      "전력",
+      "병목은",
+      "gpu보다",
+      "전력망과",
+      "냉각",
+      "장비를",
+      "희소한",
+      "자산으로",
+      "만들고",
+      "있다"
+    ]
+  },
+  "concepts": [
+    {
+      "id": "metaphor_980ad052",
+      "title": "High-Wire Pressure",
+      "metaphor": "a lone executive figure balancing above a symbolic AI strategy, capital intensity, and institutional power landscape",
+      "composition": "central figure on a rope, large negative space for later typography, dramatic scale contrast; tall portrait crop with strong vertical drama",
+      "palette": [
+        "black",
+        "warm white",
+        "deep charcoal",
+        "muted red"
+      ],
+      "texture": [
+        "grainy newspaper print",
+        "halftone shadows",
+        "cut-paper photo collage"
+      ],
+      "avoid": [
+        "no text",
+        "no letters",
+        "no headline",
+        "no logo",
+        "no watermark",
+        "not a stock photo",
+        "no smiling office workers",
+        "no corporate handshake",
+        "no glossy 3d render",
+        "no generic laptop scene",
+        "no cinematic fantasy",
+        "literal article screenshot",
+        "photorealistic portrait"
+      ]
+    },
+    {
+      "id": "metaphor_32f2f55a",
+      "title": "Machine Under Strain",
+      "metaphor": "a surreal machine made of ai, market charts, cables, and institutional architecture",
+      "composition": "one dominant symbolic object, cropped close, clean empty corner for overlay text; tall portrait crop with strong vertical drama",
+      "palette": [
+        "black and white",
+        "cyan",
+        "acid yellow",
+        "faded magenta"
+      ],
+      "texture": [
+        "screenprint",
+        "glitch fragments",
+        "rough ink edges"
+      ],
+      "avoid": [
+        "no text",
+        "no letters",
+        "no headline",
+        "no logo",
+        "no watermark",
+        "not a stock photo",
+        "no smiling office workers",
+        "no corporate handshake",
+        "no glossy 3d render",
+        "no generic laptop scene",
+        "no cinematic fantasy",
+        "literal article screenshot",
+        "photorealistic portrait"
+      ]
+    },
+    {
+      "id": "metaphor_96af8820",
+      "title": "Red Arrow Collision",
+      "metaphor": "a bold red directional force cutting through a collage of AI strategy, capital intensity, and institutional power symbols",
+      "composition": "diagonal red graphic shape crossing analog photo fragments, no embedded typography; tall portrait crop with strong vertical drama",
+      "palette": [
+        "aged paper",
+        "black",
+        "desaturated green",
+        "signal red"
+      ],
+      "texture": [
+        "xerox grain",
+        "aged magazine paper",
+        "visible collage seams"
+      ],
+      "avoid": [
+        "no text",
+        "no letters",
+        "no headline",
+        "no logo",
+        "no watermark",
+        "not a stock photo",
+        "no smiling office workers",
+        "no corporate handshake",
+        "no glossy 3d render",
+        "no generic laptop scene",
+        "no cinematic fantasy",
+        "literal article screenshot",
+        "photorealistic portrait"
+      ]
+    }
+  ],
+  "selectedConcept": {
+    "id": "metaphor_980ad052",
+    "title": "High-Wire Pressure",
+    "metaphor": "a lone executive figure balancing above a symbolic AI strategy, capital intensity, and institutional power landscape",
+    "composition": "central figure on a rope, large negative space for later typography, dramatic scale contrast; tall portrait crop with strong vertical drama",
+    "palette": [
+      "black",
+      "warm white",
+      "deep charcoal",
+      "muted red"
+    ],
+    "texture": [
+      "grainy newspaper print",
+      "halftone shadows",
+      "cut-paper photo collage"
+    ],
+    "avoid": [
+      "no text",
+      "no letters",
+      "no headline",
+      "no logo",
+      "no watermark",
+      "not a stock photo",
+      "no smiling office workers",
+      "no corporate handshake",
+      "no glossy 3d render",
+      "no generic laptop scene",
+      "no cinematic fantasy",
+      "literal article screenshot",
+      "photorealistic portrait"
+    ]
+  },
+  "prompt": {
+    "conceptId": "metaphor_980ad052",
+    "prompt": "Create a single square 2x2 contact sheet for art direction selection. The image must contain four distinct rough visual directions in four quadrants, separated only by clean white gutters. Each quadrant should be a different composition of the same editorial concept, suitable to later develop into a final social image. Do not include captions, labels, numbers, letters, panel names, or any typography in the grid. Editorial magazine illustration for a business and technology article. Conceptual photo collage, not a literal photo. Subject: AI strategy, capital intensity, and institutional power. Core tension: large capital spending chasing uncertain returns. Visual metaphor: a lone executive figure balancing above a symbolic AI strategy, capital intensity, and institutional power landscape. Composition: central figure on a rope, large negative space for later typography, dramatic scale contrast; tall portrait crop with strong vertical drama. Mood: intellectual, technological, slightly uncanny. Palette: black, warm white, deep charcoal, muted red. Texture: grainy newspaper print, halftone shadows, cut-paper photo collage. High contrast, intelligent, serious, surreal but plausible, New York Times style opinion art direction, Bloomberg Businessweek style collage energy. The image itself must contain no written text, no labels, no UI, no numbers, no headline.",
+    "negativePrompt": "no text, no letters, no headline, no logo, no watermark, not a stock photo, no smiling office workers, no corporate handshake, no glossy 3d render, no generic laptop scene, no cinematic fantasy, literal article screenshot, photorealistic portrait",
+    "size": "1024x1024"
+  },
+  "prompts": [
+    {
+      "conceptId": "metaphor_980ad052",
+      "prompt": "Create a single square 2x2 contact sheet for art direction selection. The image must contain four distinct rough visual directions in four quadrants, separated only by clean white gutters. Each quadrant should be a different composition of the same editorial concept, suitable to later develop into a final social image. Do not include captions, labels, numbers, letters, panel names, or any typography in the grid. Editorial magazine illustration for a business and technology article. Conceptual photo collage, not a literal photo. Subject: AI strategy, capital intensity, and institutional power. Core tension: large capital spending chasing uncertain returns. Visual metaphor: a lone executive figure balancing above a symbolic AI strategy, capital intensity, and institutional power landscape. Composition: central figure on a rope, large negative space for later typography, dramatic scale contrast; tall portrait crop with strong vertical drama. Mood: intellectual, technological, slightly uncanny. Palette: black, warm white, deep charcoal, muted red. Texture: grainy newspaper print, halftone shadows, cut-paper photo collage. High contrast, intelligent, serious, surreal but plausible, New York Times style opinion art direction, Bloomberg Businessweek style collage energy. The image itself must contain no written text, no labels, no UI, no numbers, no headline.",
+      "negativePrompt": "no text, no letters, no headline, no logo, no watermark, not a stock photo, no smiling office workers, no corporate handshake, no glossy 3d render, no generic laptop scene, no cinematic fantasy, literal article screenshot, photorealistic portrait",
+      "size": "1024x1024"
+    },
+    {
+      "conceptId": "metaphor_32f2f55a",
+      "prompt": "Create a single square 2x2 contact sheet for art direction selection. The image must contain four distinct rough visual directions in four quadrants, separated only by clean white gutters. Each quadrant should be a different composition of the same editorial concept, suitable to later develop into a final social image. Do not include captions, labels, numbers, letters, panel names, or any typography in the grid. Editorial magazine illustration for a business and technology article. Conceptual photo collage, not a literal photo. Subject: AI strategy, capital intensity, and institutional power. Core tension: large capital spending chasing uncertain returns. Visual metaphor: a surreal machine made of ai, market charts, cables, and institutional architecture. Composition: one dominant symbolic object, cropped close, clean empty corner for overlay text; tall portrait crop with strong vertical drama. Mood: intellectual, technological, slightly uncanny. Palette: black and white, cyan, acid yellow, faded magenta. Texture: screenprint, glitch fragments, rough ink edges. High contrast, intelligent, serious, surreal but plausible, New York Times style opinion art direction, Bloomberg Businessweek style collage energy. The image itself must contain no written text, no labels, no UI, no numbers, no headline.",
+      "negativePrompt": "no text, no letters, no headline, no logo, no watermark, not a stock photo, no smiling office workers, no corporate handshake, no glossy 3d render, no generic laptop scene, no cinematic fantasy, literal article screenshot, photorealistic portrait",
+      "size": "1024x1024"
+    },
+    {
+      "conceptId": "metaphor_96af8820",
+      "prompt": "Create a single square 2x2 contact sheet for art direction selection. The image must contain four distinct rough visual directions in four quadrants, separated only by clean white gutters. Each quadrant should be a different composition of the same editorial concept, suitable to later develop into a final social image. Do not include captions, labels, numbers, letters, panel names, or any typography in the grid. Editorial magazine illustration for a business and technology article. Conceptual photo collage, not a literal photo. Subject: AI strategy, capital intensity, and institutional power. Core tension: large capital spending chasing uncertain returns. Visual metaphor: a bold red directional force cutting through a collage of AI strategy, capital intensity, and institutional power symbols. Composition: diagonal red graphic shape crossing analog photo fragments, no embedded typography; tall portrait crop with strong vertical drama. Mood: intellectual, technological, slightly uncanny. Palette: aged paper, black, desaturated green, signal red. Texture: xerox grain, aged magazine paper, visible collage seams. High contrast, intelligent, serious, surreal but plausible, New York Times style opinion art direction, Bloomberg Businessweek style collage energy. The image itself must contain no written text, no labels, no UI, no numbers, no headline.",
+      "negativePrompt": "no text, no letters, no headline, no logo, no watermark, not a stock photo, no smiling office workers, no corporate handshake, no glossy 3d render, no generic laptop scene, no cinematic fantasy, literal article screenshot, photorealistic portrait",
+      "size": "1024x1024"
+    }
+  ],
+  "critique": {
+    "score": 92,
+    "checks": [
+      "Text-free image: prompt explicitly bans generated letters, headlines, labels, logos, and watermarks.",
+      "Editorial tone: prompt asks for conceptual magazine illustration and photo collage rather than stock photography.",
+      "Metaphor clarity: one dominant symbolic object or scene is specified.",
+      "Post-production fit: composition reserves negative space for later typography."
+    ],
+    "regenerationTriggers": [
+      "Any visible letters, numbers, logos, charts with readable labels, or watermark-like artifacts.",
+      "A generic office, handshake, laptop, conference room, or smiling corporate stock scene.",
+      "A clean glossy 3D render without print grain, halftone, collage, or analog texture.",
+      "The visual metaphor is not recognizable as: a lone executive figure balancing above a symbolic AI strategy, capital intensity, and institutional power landscape."
+    ]
+  },
+  "imagePaths": [
+    "/Users/indegser/Github/investement/memory/social_images/social_image_2026-04-25T05-44-29-479Z/01-high-wire-pressure.png",
+    "/Users/indegser/Github/investement/memory/social_images/social_image_2026-04-25T05-44-29-479Z/02-machine-under-strain.png",
+    "/Users/indegser/Github/investement/memory/social_images/social_image_2026-04-25T05-44-29-479Z/03-red-arrow-collision.png"
+  ],
+  "outputImagePath": "/Users/indegser/Github/investement/memory/social_images/social_image_2026-04-25T05-44-29-479Z/01-high-wire-pressure.png",
+  "outputMarkdownPath": "/Users/indegser/Github/investement/memory/social_images/social_image_2026-04-25T05-44-29-479Z/brief.md",
+  "outputJsonPath": "/Users/indegser/Github/investement/memory/social_images/social_image_2026-04-25T05-44-29-479Z/plan.json"
+}
